@@ -1,0 +1,56 @@
+{
+  "customFolders": [],
+  "items": [
+    {
+      "id": "builtin-doc-cv",
+      "title": "السيرة الذاتية — خالد عبد الواحد (CV)",
+      "description": "ملف السيرة الذاتية والمؤهلات العلمية والخبرات العملية للأستاذ خالد عبد الواحد.",
+      "sectionGroup": "media_hub",
+      "sectionId": "folder-cv",
+      "fileType": "pdf",
+      "fileName": "khaled-cv.pdf",
+      "fileSize": 42461,
+      "mimeType": "application/pdf",
+      "downloadUrl": "files/khaled-cv.pdf",
+      "storagePath": "",
+      "youtubeUrl": "",
+      "sourceKind": "repo_static",
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-06T09:00:00.000Z"
+    },
+    {
+      "id": "builtin-doc-cycle",
+      "title": "الدليل العملي للدورة المحاسبية (Accounting Cycle Guide)",
+      "description": "مرجع تطبيقي شامل يشرح خطوات الدورة المحاسبية من قيود اليومية حتى القوائم المالية.",
+      "sectionGroup": "media_hub",
+      "sectionId": "folder-cycle",
+      "fileType": "pdf",
+      "fileName": "accounting-cycle-guide.pdf.pdf",
+      "fileSize": 13383855,
+      "mimeType": "application/pdf",
+      "downloadUrl": "files/accounting-cycle-guide.pdf.pdf",
+      "storagePath": "",
+      "youtubeUrl": "",
+      "sourceKind": "repo_static",
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-06T09:00:00.000Z"
+    },
+    {
+      "id": "builtin-doc-analysis",
+      "title": "دليل تحليل القوائم المالية (Financial Analysis Guide)",
+      "description": "دليل عملي لقراءة وتحليل القوائم المالية وحساب النسب المالية وتقييم الأداء.",
+      "sectionGroup": "media_hub",
+      "sectionId": "folder-analysis",
+      "fileType": "pdf",
+      "fileName": "financial-analysis-guide.pdf.pdf",
+      "fileSize": 851410,
+      "mimeType": "application/pdf",
+      "downloadUrl": "files/financial-analysis-guide.pdf.pdf",
+      "storagePath": "",
+      "youtubeUrl": "",
+      "sourceKind": "repo_static",
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-06T09:00:00.000Z"
+    }
+  ]
+}

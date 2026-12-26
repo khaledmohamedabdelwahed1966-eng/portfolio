@@ -1,25 +1,26 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" data-theme="dark">
+<html lang="ar" dir="rtl" data-theme="dark">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Portfolio of Khaled Abd Elwahed — Financial Accountant, Accounting Trainer, and aspiring Data Analyst based in Qena Governorate, Egypt."
-  />
+  <meta name="description"
+    content="Accounting Training Academy — منصة خالد عبد الواحد للتدريب والتطوير المحاسبي — Learn Accounting • Practice • Develop • Succeed. Financial Accountant, Accounting Trainer, and practical accounting resources." />
   <meta name="author" content="Khaled Abd Elwahed" />
-  <title>Khaled Abd Elwahed | Financial Accountant &amp; Accounting Trainer</title>
+  <title>Accounting Training Academy | منصة خالد عبد الواحد للتدريب والتطوير المحاسبي</title>
+  <link rel="icon" type="image/jpeg" href="images/site-logo.jpg" />
+  <link rel="apple-touch-icon" href="images/site-logo.jpg" />
 
   <!-- Google Fonts: Inter, Poppins (Latin) & Cairo (Arabic readability) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
 
   <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body id="top">
   <!-- Accessible Skip Link -->
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -27,37 +28,92 @@
   <!-- ==================== HEADER & NAVIGATION ==================== -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="#home" class="brand" aria-label="Khaled Abd Elwahed - Home">
-        <span class="brand-monogram" aria-hidden="true">KAE</span>
+      <a href="#home" class="brand" aria-label="Accounting Training Academy - Home">
+        <img src="images/site-logo.jpg" alt="KAE — Khaled Abd Elwahed Logo" class="brand-logo-img" />
         <span class="brand-text">
-          <span class="brand-name">Khaled Abd Elwahed</span>
-          <span class="brand-role">Financial Accountant</span>
+          <span class="brand-name">Accounting Training Academy</span>
+          <span class="brand-role" lang="ar" dir="rtl">منصة خالد عبد الواحد للتدريب المحاسبي</span>
         </span>
       </a>
 
       <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li><a href="#home" class="nav-link is-active">Home</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#training" class="nav-link">Training</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
-          <li><a href="#services" class="nav-link">Services</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="#home" class="nav-link is-active" data-i18n="nav_home">الرئيسية</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="nav_about">من أنا</a></li>
+          <li><a href="#skills" class="nav-link" data-i18n="nav_skills">المهارات</a></li>
+          <li><a href="#training" class="nav-link" data-i18n="nav_training">التدريب</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="nav_projects">المشاريع</a></li>
+          <li class="nav-dropdown" id="accounts-dropdown">
+            <button type="button" class="nav-link nav-dropdown-trigger" id="accounts-dropdown-btn" aria-expanded="false"
+              aria-haspopup="true">
+              <span>Financial Accounting and Auditing Accounts</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <ul class="nav-dropdown-menu" id="accounts-dropdown-menu" role="menu">
+              <li><button type="button" class="dropdown-section-btn" data-account-section="financial-accounting">1.
+                  Financial Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="intermediate-accounting">2.
+                  Intermediate Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="advanced-accounting">3.
+                  Advanced Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="tax-accounting">4. Tax
+                  Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="specialized-accounting">5.
+                  Specialized Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-jobs">6.
+                  Accounting Jobs</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-interviews">7.
+                  Accounting Interviews</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="finance-and-accounting">8.
+                  Finance and Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-systems">9.
+                  Accounting Systems</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-dictionaries">10.
+                  Accounting Dictionaries</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="auditing">11.
+                  Auditing</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="chartered-accountant">12.
+                  Chartered Accountant</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-books">13.
+                  Accounting Books</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="newly-graduated-library">14.
+                  Library for Newly Graduated Accountants</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="various-files">15. Various
+                  Files</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="visitors-files">16. Files for
+                  website Visitors</button></li>
+            </ul>
+          </li>
+          <li><a href="#resources" class="nav-link" data-i18n="nav_media">مكتبة الوسائط</a></li>
+          <li><a href="#experience" class="nav-link" data-i18n="nav_experience">الخبرات</a></li>
+          <li><a href="#services" class="nav-link" data-i18n="nav_services">الخدمات</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav_contact">تواصل معي</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <button
-          type="button"
-          class="theme-toggle"
-          id="theme-toggle"
-          aria-label="Switch to light mode"
-          aria-pressed="false"
-          title="Toggle Dark / Light Theme"
-        >
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <button type="button" class="members-access-btn" id="open-members-portal"
+          title="دخول الأعضاء — تصفح جميع الملفات والصور والفيديوهات">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span data-i18n="btn_members_portal">دخول الأعضاء</span>
+        </button>
+
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language to English"
+          title="التحويل إلى الإنجليزية / Switch Language">
+          EN
+        </button>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode"
+          aria-pressed="false" title="Toggle Dark / Light Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2"></path>
             <path d="M12 20v2"></path>
@@ -68,20 +124,15 @@
             <path d="m6.34 17.66-1.41 1.41"></path>
             <path d="m19.07 4.93-1.41 1.41"></path>
           </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
           </svg>
           <span class="theme-label">Light</span>
         </button>
 
-        <button
-          type="button"
-          class="nav-toggle"
-          id="nav-toggle"
-          aria-controls="mobile-menu"
-          aria-expanded="false"
-          aria-label="Open navigation menu"
-        >
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-controls="mobile-menu" aria-expanded="false"
+          aria-label="Open navigation menu">
           <span class="hamburger-line" aria-hidden="true"></span>
           <span class="hamburger-line" aria-hidden="true"></span>
           <span class="hamburger-line" aria-hidden="true"></span>
@@ -93,20 +144,164 @@
     <div class="mobile-menu" id="mobile-menu" hidden>
       <nav aria-label="Mobile Navigation">
         <ul class="mobile-nav-list">
-          <li><a href="#home" class="mobile-nav-link is-active">Home</a></li>
-          <li><a href="#about" class="mobile-nav-link">About</a></li>
-          <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
-          <li><a href="#training" class="mobile-nav-link">Training</a></li>
-          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
-          <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
-          <li><a href="#services" class="mobile-nav-link">Services</a></li>
-          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+          <li><a href="#home" class="mobile-nav-link is-active" data-i18n="nav_home">الرئيسية</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-i18n="nav_about">من أنا</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-i18n="nav_skills">المهارات</a></li>
+          <li><a href="#training" class="mobile-nav-link" data-i18n="nav_training">التدريب</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-i18n="nav_projects">المشاريع</a></li>
+          <li class="mobile-dropdown">
+            <button type="button" class="mobile-nav-link mobile-dropdown-toggle" id="mobile-accounts-toggle"
+              aria-expanded="false">
+              <span>Financial Accounting and Auditing Accounts</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <ul class="mobile-dropdown-list" id="mobile-accounts-list" hidden>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="financial-accounting">1.
+                  Financial Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="intermediate-accounting">2.
+                  Intermediate Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="advanced-accounting">3.
+                  Advanced Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="tax-accounting">4. Tax
+                  Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="specialized-accounting">5.
+                  Specialized Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-jobs">6.
+                  Accounting Jobs</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-interviews">7.
+                  Accounting Interviews</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="finance-and-accounting">8.
+                  Finance and Accounting</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-systems">9.
+                  Accounting Systems</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-dictionaries">10.
+                  Accounting Dictionaries</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="auditing">11.
+                  Auditing</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="chartered-accountant">12.
+                  Chartered Accountant</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-books">13.
+                  Accounting Books</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="newly-graduated-library">14.
+                  Library for Newly Graduated Accountants</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="various-files">15. Various
+                  Files</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="visitors-files">16. Files for
+                  website Visitors</button></li>
+            </ul>
+          </li>
+          <li><a href="#resources" class="mobile-nav-link" data-i18n="nav_media">مكتبة الوسائط</a></li>
+          <li><a href="#experience" class="mobile-nav-link" data-i18n="nav_experience">الخبرات</a></li>
+          <li><a href="#services" class="mobile-nav-link" data-i18n="nav_services">الخدمات</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-i18n="nav_contact">تواصل معي</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
+    <!-- ==================== DEDICATED PDF SECTION PAGE (16 ACCOUNTS DROPDOWN) ==================== -->
+    <section class="section account-section-view" id="account-section-view" hidden
+      aria-labelledby="account-section-title">
+      <div class="container">
+        <div class="account-section-topbar">
+          <button type="button" class="btn btn-secondary btn-sm" id="account-section-back">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M19 12H5"></path>
+              <path d="m12 19-7-7 7-7"></path>
+            </svg>
+            <span data-i18n="btn_back_home">العودة للرئيسية</span>
+          </button>
+          <span class="account-breadcrumb" id="account-section-breadcrumb">Financial Accounting and Auditing
+            Accounts</span>
+        </div>
+
+        <div class="account-section-hero">
+          <div>
+            <span class="section-eyebrow" id="account-section-eyebrow" data-i18n="eyebrow_pdf_section">مكتبة ملفات PDF
+              المتخصصة</span>
+            <h2 class="section-title" id="account-section-title">Financial Accounting</h2>
+            <p class="section-subtitle" id="account-section-subtitle"></p>
+          </div>
+          <div class="account-section-stats">
+            <span class="folder-count-pill" id="account-section-count">0 ملف PDF</span>
+            <button type="button" class="btn btn-secondary btn-sm visitor-owner-hint" data-open-owner-login="true"
+              data-i18n="btn_owner_login_short">
+              دخول المالك لإدارة القسم
+            </button>
+          </div>
+        </div>
+
+        <!-- Owner-Only Multi-PDF Upload Bar inside each section -->
+        <div class="owner-control-bar account-owner-upload-bar" id="account-owner-upload-bar" hidden>
+          <div class="owner-status-info">
+            <span class="owner-active-pill" data-i18n="owner_section_pill">شريط رفع ملفات PDF للمالك (بدون حد لعدد
+              الملفات)</span>
+            <p class="owner-status-note" data-i18n="owner_section_note">
+              يمكنك رفع ملف PDF واحد أو عشرات الملفات دفعة واحدة من جهازك أو استيرادها من Google Drive لتُحفظ في تخزين
+              الموقع وتظهر لجميع الزوار.
+            </p>
+          </div>
+          <form class="contact-form account-pdf-upload-form" id="account-pdf-upload-form">
+            <input type="hidden" id="account-edit-item-id" value="" />
+            <div class="account-upload-grid">
+              <div class="form-group">
+                <label for="account-pdf-title" data-i18n="lbl_pdf_title">عنوان الملف (اختياري عند رفع عدة ملفات)</label>
+                <input type="text" id="account-pdf-title"
+                  placeholder="يُستخدم اسم الملف تلقائياً عند اختيار عدة ملفات" />
+              </div>
+              <div class="form-group">
+                <label for="account-pdf-desc" data-i18n="lbl_pdf_desc">وصف مختصر</label>
+                <input type="text" id="account-pdf-desc" placeholder="وصف مختصر يظهر للزوار" />
+              </div>
+            </div>
+
+            <div class="account-upload-grid">
+              <div class="form-group">
+                <label for="account-pdf-files" data-i18n="lbl_pdf_files">اختيار ملفات PDF من جهازك (PDF فقط - عدد غير
+                  محدود)</label>
+                <input type="file" id="account-pdf-files" accept=".pdf,application/pdf" multiple />
+                <div class="upload-selection-info" id="account-files-selection-info" hidden></div>
+              </div>
+              <div class="form-group">
+                <label for="account-drive-links" data-i18n="lbl_drive_links">أو روابط Google Drive لملفات PDF (رابط في
+                  كل سطر)</label>
+                <textarea id="account-drive-links" rows="2"
+                  placeholder="https://drive.google.com/file/d/.../view?usp=sharing"></textarea>
+              </div>
+            </div>
+
+            <div class="account-upload-actions">
+              <button type="submit" class="btn btn-primary" id="account-pdf-submit" data-i18n="btn_upload_pdfs">
+                رفع ونشر ملفات PDF للقسم
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" id="account-cancel-replace-btn" hidden
+                data-i18n="btn_cancel_replace">
+                إلغاء الاستبدال
+              </button>
+              <button type="button" class="btn btn-danger btn-sm owner-logout-trigger" data-i18n="btn_owner_logout">
+                تسجيل خروج المالك
+              </button>
+            </div>
+            <div class="upload-progress-wrap" id="account-upload-progress-wrap" hidden>
+              <div class="upload-progress-bar" id="account-upload-progress-bar"></div>
+            </div>
+            <p class="form-feedback" id="account-upload-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- Search inside Section -->
+        <div class="account-section-search-bar">
+          <input type="search" id="account-section-search" class="folder-search-input"
+            placeholder="ابحث داخل ملفات PDF في هذا القسم..." aria-label="Search PDF files in this section" />
+        </div>
+
+        <div class="pdf-grid" id="account-section-grid"></div>
+      </div>
+    </section>
+
     <!-- ==================== HERO SECTION ==================== -->
     <section class="hero section" id="home" aria-labelledby="hero-name">
       <div class="hero-backdrop" aria-hidden="true"></div>
@@ -123,20 +318,32 @@
             <span class="arabic-name-pill" lang="ar" dir="rtl">خالد عبد الواحد</span>
           </div>
 
+          <figure class="hero-brand-logo">
+            <img src="images/site-logo.jpg" alt="KAE — Khaled Abd Elwahed Official Logo" />
+          </figure>
+
+          <div class="hero-academy-badge">
+            <span class="academy-pill">Accounting Training Academy</span>
+            <span class="academy-tagline">Learn Accounting &bull; Practice &bull; Develop &bull; Succeed</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-name">Accounting Training Academy</h1>
+          <p class="hero-platform-ar" lang="ar" dir="rtl">منصة خالد عبد الواحد للتدريب والتطوير المحاسبي</p>
+
           <p class="hero-role-line">
+            Khaled Abd Elwahed <span class="separator" aria-hidden="true">|</span>
             Financial Accountant <span class="separator" aria-hidden="true">|</span>
             Accounting Trainer <span class="separator" aria-hidden="true">|</span>
             Financial Analysis
           </p>
-
-          <h1 class="hero-title" id="hero-name">Khaled Abd Elwahed</h1>
 
           <p class="hero-headline">
             Turning Accounting Knowledge into Practical Skills and Better Financial Decisions.
           </p>
 
           <p class="hero-description">
-            I am a Financial Accountant at an auditing firm with a formal academic foundation in accounting and auditing,
+            I am a Financial Accountant at an auditing firm with a formal academic foundation in accounting and
+            auditing,
             committed to bridging classical accounting standards with real-world business operations, practical graduate
             training, financial statement interpretation, and emerging data analytics and AI-assisted workflows.
           </p>
@@ -150,6 +357,21 @@
               </svg>
             </a>
             <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <div class="whatsapp-cta-pair" aria-label="Direct WhatsApp Contact">
+            <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="whatsapp-rect-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12.04 2a9.93 9.93 0 0 0-8.48 15.14L2 22l5-1.31A9.94 9.94 0 1 0 12.04 2Zm5.8 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.18 0 .44-.07.68.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43Z">
+                </path>
+              </svg>
+              <span>WhatsApp: 01001128864</span>
+            </a>
+            <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="whatsapp-rect-label"
+              lang="ar" dir="rtl">
+              تواصل مع الاستاذ / خالد عبد الواحد
+            </a>
           </div>
 
           <!-- Verified Structural Highlights (strictly reflects exact items presented on this portfolio) -->
@@ -173,12 +395,9 @@
         <aside class="hero-visual reveal" aria-label="Professional Profile Visual">
           <div class="visual-frame">
             <figure class="portrait-frame">
-              <img
-                src="images/khaled-portrait.jpg"
-                alt="Khaled Abd Elwahed — Financial Accountant and Accounting Trainer"
-                class="portrait-img"
-                loading="eager"
-              />
+              <img src="images/khaled-portrait.jpg"
+                alt="Khaled Abd Elwahed — Financial Accountant and Accounting Trainer" class="portrait-img"
+                loading="eager" />
             </figure>
 
             <!-- Structured Financial Practice Snapshot -->
@@ -218,7 +437,8 @@
           <span class="section-eyebrow">Profile &amp; Credentials</span>
           <h2 class="section-title" id="about-heading">About Me</h2>
           <p class="section-subtitle">
-            Combining sound accounting fundamentals, disciplined auditing exposure, and continuous digital skill development.
+            Combining sound accounting fundamentals, disciplined auditing exposure, and continuous digital skill
+            development.
           </p>
         </div>
 
@@ -226,12 +446,9 @@
           <!-- About Portrait / Identity Summary Card -->
           <div class="about-profile-card reveal">
             <figure class="about-portrait-box">
-              <img
-                src="images/khaled-portrait.jpg"
-                alt="Khaled Abd Elwahed — Financial Accountant and Accounting Trainer"
-                class="about-portrait-img"
-                loading="lazy"
-              />
+              <img src="images/khaled-portrait.jpg"
+                alt="Khaled Abd Elwahed — Financial Accountant and Accounting Trainer" class="about-portrait-img"
+                loading="lazy" />
             </figure>
 
             <div class="about-identity">
@@ -257,21 +474,31 @@
           <!-- About Narrative -->
           <div class="about-narrative reveal">
             <p class="lead-paragraph">
-              I currently work as a <strong>Financial Accountant at an auditing firm</strong> in Qena Governorate, Egypt,
-              where accuracy, structured documentation, and adherence to accounting principles guide daily financial work.
+              I currently work as a <strong>Financial Accountant at an auditing firm</strong> in Qena Governorate,
+              Egypt,
+              where accuracy, structured documentation, and adherence to accounting principles guide daily financial
+              work.
             </p>
             <p>
-              My academic and professional preparation is anchored in a <strong>Bachelor's degree in Accounting and Auditing</strong>,
-              a <strong>Diploma in Auditing</strong>, completion of a structured <strong>Trainee Accountant Qualification Program</strong>,
-              and specialized <strong>training in financial analysis and financial statement interpretation</strong>. Alongside
-              practical accounting duties, I maintain comprehensive knowledge of international and professional accounting
+              My academic and professional preparation is anchored in a <strong>Bachelor's degree in Accounting and
+                Auditing</strong>,
+              a <strong>Diploma in Auditing</strong>, completion of a structured <strong>Trainee Accountant
+                Qualification Program</strong>,
+              and specialized <strong>training in financial analysis and financial statement interpretation</strong>.
+              Alongside
+              practical accounting duties, I maintain comprehensive knowledge of international and professional
+              accounting
               frameworks—including <strong>IFRS, CMA, CPA, and SIF</strong>—as vital areas of professional knowledge.
             </p>
             <p>
-              Recognizing that modern accounting extends beyond manual ledgers, I am actively expanding my analytical toolkit.
-              I am proficient in <strong>Microsoft Office applications</strong>, utilize <strong>PivotTables</strong> for
-              structured data review, and am currently developing applied data analytics capabilities in <strong>Microsoft Excel,
-              Power Query, and Power BI</strong>. I also study how <strong>artificial intelligence tools</strong> can responsibly
+              Recognizing that modern accounting extends beyond manual ledgers, I am actively expanding my analytical
+              toolkit.
+              I am proficient in <strong>Microsoft Office applications</strong>, utilize <strong>PivotTables</strong>
+              for
+              structured data review, and am currently developing applied data analytics capabilities in
+              <strong>Microsoft Excel,
+                Power Query, and Power BI</strong>. I also study how <strong>artificial intelligence tools</strong> can
+              responsibly
               support accounting workflows, improve efficiency, and empower clearer financial decision-making.
             </p>
 
@@ -313,7 +540,8 @@
               </div>
               <span class="qual-tag">Academic Degree</span>
               <h4>Bachelor's Degree in Accounting and Auditing</h4>
-              <p>Core academic foundation covering financial accounting, cost principles, auditing theory, and commercial accounting standards.</p>
+              <p>Core academic foundation covering financial accounting, cost principles, auditing theory, and
+                commercial accounting standards.</p>
             </article>
 
             <article class="qual-card">
@@ -326,7 +554,8 @@
               </div>
               <span class="qual-tag">Postgraduate Diploma</span>
               <h4>Diploma in Auditing</h4>
-              <p>Specialized postgraduate study focused on auditing methodology, internal controls, verification procedures, and financial review.</p>
+              <p>Specialized postgraduate study focused on auditing methodology, internal controls, verification
+                procedures, and financial review.</p>
             </article>
 
             <article class="qual-card">
@@ -339,7 +568,8 @@
               </div>
               <span class="qual-tag">Qualification Program</span>
               <h4>Trainee Accountant Qualification Program</h4>
-              <p>Structured practical preparation translating theoretical accounting concepts into real-world bookkeeping and ledger operations.</p>
+              <p>Structured practical preparation translating theoretical accounting concepts into real-world
+                bookkeeping and ledger operations.</p>
             </article>
 
             <article class="qual-card">
@@ -351,7 +581,8 @@
               </div>
               <span class="qual-tag">Specialized Training</span>
               <h4>Financial Analysis &amp; Statement Interpretation</h4>
-              <p>Focused training on evaluating financial statements, interpreting ratios, and understanding business financial performance.</p>
+              <p>Focused training on evaluating financial statements, interpreting ratios, and understanding business
+                financial performance.</p>
             </article>
           </div>
         </div>
@@ -365,7 +596,8 @@
           <span class="section-eyebrow">Core Competencies</span>
           <h2 class="section-title" id="skills-heading">Accounting, Financial &amp; Digital Skills</h2>
           <p class="section-subtitle">
-            Organized across practical accounting operations, standards knowledge, financial analysis, data tools, and modern AI literacy.
+            Organized across practical accounting operations, standards knowledge, financial analysis, data tools, and
+            modern AI literacy.
           </p>
         </div>
 
@@ -410,7 +642,8 @@
               </div>
             </div>
             <p class="skill-note">
-              IFRS, CMA, CPA, and SIF represent areas of structured professional study and knowledge, not held certifications.
+              IFRS, CMA, CPA, and SIF represent areas of structured professional study and knowledge, not held
+              certifications.
             </p>
             <ul class="skill-list">
               <li>Auditing Fundamentals</li>
@@ -462,7 +695,8 @@
               </div>
             </div>
             <p class="skill-note">
-              Proficient in Microsoft Office and PivotTables; actively advancing skills in Excel analytics, Power Query, and Power BI.
+              Proficient in Microsoft Office and PivotTables; actively advancing skills in Excel analytics, Power Query,
+              and Power BI.
             </p>
             <ul class="skill-list">
               <li>Microsoft Excel <span class="tag-inline">Developing</span></li>
@@ -481,7 +715,9 @@
             <div class="skill-card-head">
               <div class="skill-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-1v1a4 4 0 0 1-8 0v-1H7a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h1V6a4 4 0 0 1 4-4Z"></path>
+                  <path
+                    d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-1v1a4 4 0 0 1-8 0v-1H7a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h1V6a4 4 0 0 1 4-4Z">
+                  </path>
                   <path d="M9 11h.01"></path>
                   <path d="M15 11h.01"></path>
                 </svg>
@@ -492,7 +728,8 @@
               </div>
             </div>
             <p class="skill-note">
-              Focused on practical understanding of how AI tools support accounting productivity, documentation review, and continuous learning.
+              Focused on practical understanding of how AI tools support accounting productivity, documentation review,
+              and continuous learning.
             </p>
             <ul class="skill-list skill-list-inline">
               <li>AI-Assisted Accounting Workflows</li>
@@ -523,7 +760,8 @@
           <div class="workflow-intro">
             <h3>The Practical 10-Step Accounting Cycle Curriculum</h3>
             <p>
-              A step-by-step hands-on workflow guiding trainees from initial transaction entry through final financial statements.
+              A step-by-step hands-on workflow guiding trainees from initial transaction entry through final financial
+              statements.
             </p>
           </div>
 
@@ -607,30 +845,43 @@
             <span class="section-eyebrow">Training Philosophy</span>
             <h3>Preparing Graduates for Real Accounting Environments</h3>
             <p>
-              Academic study introduces theory, yet employers expect graduates who can handle actual ledgers, reconciliations,
-              and period-end closings with discipline. My training approach focuses on building genuine operational competence
+              Academic study introduces theory, yet employers expect graduates who can handle actual ledgers,
+              reconciliations,
+              and period-end closings with discipline. My training approach focuses on building genuine operational
+              competence
               and professional confidence rather than rote memorization.
             </p>
           </div>
           <ul class="philosophy-points">
             <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 5 5L20 7"></path></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m5 12 5 5L20 7"></path>
+              </svg>
               <span><strong>Practical Learning:</strong> Hands-on execution over passive theory.</span>
             </li>
             <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 5 5L20 7"></path></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m5 12 5 5L20 7"></path>
+              </svg>
               <span><strong>Realistic Exercises:</strong> Case scenarios reflecting daily business transactions.</span>
             </li>
             <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 5 5L20 7"></path></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m5 12 5 5L20 7"></path>
+              </svg>
               <span><strong>Cycle Mastery:</strong> Understanding how every entry affects final statements.</span>
             </li>
             <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 5 5L20 7"></path></svg>
-              <span><strong>Professional Confidence:</strong> Developing workplace readiness and attention to detail.</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m5 12 5 5L20 7"></path>
+              </svg>
+              <span><strong>Professional Confidence:</strong> Developing workplace readiness and attention to
+                detail.</span>
             </li>
             <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 5 5L20 7"></path></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m5 12 5 5L20 7"></path>
+              </svg>
               <span><strong>Business Alignment:</strong> Connecting accounting standards to employer needs.</span>
             </li>
           </ul>
@@ -645,7 +896,8 @@
           <span class="section-eyebrow">Portfolio Concepts &amp; Frameworks</span>
           <h2 class="section-title" id="projects-heading">Projects &amp; Professional Work</h2>
           <p class="section-subtitle">
-            Practice frameworks, learning initiatives, and portfolio concepts demonstrating applied accounting, financial analysis, and analytics development.
+            Practice frameworks, learning initiatives, and portfolio concepts demonstrating applied accounting,
+            financial analysis, and analytics development.
           </p>
         </div>
 
@@ -657,7 +909,8 @@
           </svg>
           <p>
             <strong>Transparency Note:</strong> The items below represent structured <em>Practice Projects</em>,
-            <em>Learning Projects</em>, and <em>Portfolio Concepts</em> designed to showcase methodology and ongoing skill
+            <em>Learning Projects</em>, and <em>Portfolio Concepts</em> designed to showcase methodology and ongoing
+            skill
             development rather than completed client deliverables.
           </p>
         </div>
@@ -671,7 +924,8 @@
             </div>
             <h3>Accounting Cycle Practical Training</h3>
             <p>
-              A comprehensive practical learning framework covering opening and daily journal entries, general ledger posting,
+              A comprehensive practical learning framework covering opening and daily journal entries, general ledger
+              posting,
               trial balance verification, adjusting and closing entries, and financial statement preparation.
             </p>
             <ul class="project-tags" aria-label="Relevant skills">
@@ -681,13 +935,9 @@
               <li>Financial Statements</li>
             </ul>
             <div class="project-footer">
-              <a
-                href="#project-1"
-                class="project-link"
-                data-project-title="Accounting Cycle Practical Training"
+              <a href="#project-1" class="project-link" data-project-title="Accounting Cycle Practical Training"
                 data-project-type="Practice Project / Training Framework"
-                data-project-desc="A structured curriculum model built to help trainee and newly graduated accountants trace transactions from initial source documents through adjusted trial balances and financial statements."
-              >
+                data-project-desc="A structured curriculum model built to help trainee and newly graduated accountants trace transactions from initial source documents through adjusted trial balances and financial statements.">
                 View Project
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M5 12h14"></path>
@@ -705,7 +955,8 @@
             </div>
             <h3>Financial Statement Analysis</h3>
             <p>
-              A financial analysis framework demonstrating how balance sheets, income statements, and cash flow indicators
+              A financial analysis framework demonstrating how balance sheets, income statements, and cash flow
+              indicators
               can be systematically interpreted using ratio analysis to evaluate business performance.
             </p>
             <ul class="project-tags" aria-label="Relevant skills">
@@ -714,13 +965,9 @@
               <li>Performance Evaluation</li>
             </ul>
             <div class="project-footer">
-              <a
-                href="#project-2"
-                class="project-link"
-                data-project-title="Financial Statement Analysis"
+              <a href="#project-2" class="project-link" data-project-title="Financial Statement Analysis"
                 data-project-type="Portfolio Concept / Learning Framework"
-                data-project-desc="An analytical framework organizing liquidity, profitability, solvency, and efficiency ratios to translate raw accounting statements into clear management insights."
-              >
+                data-project-desc="An analytical framework organizing liquidity, profitability, solvency, and efficiency ratios to translate raw accounting statements into clear management insights.">
                 View Project
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M5 12h14"></path>
@@ -738,7 +985,8 @@
             </div>
             <h3>Excel Accounting Dashboard</h3>
             <p>
-              An accounting data analysis concept leveraging Microsoft Excel, PivotTables, structured tables, and dynamic
+              An accounting data analysis concept leveraging Microsoft Excel, PivotTables, structured tables, and
+              dynamic
               summaries to organize ledger data and support cleaner financial reporting.
             </p>
             <ul class="project-tags" aria-label="Relevant tools">
@@ -747,13 +995,9 @@
               <li>Financial Reporting</li>
             </ul>
             <div class="project-footer">
-              <a
-                href="#project-3"
-                class="project-link"
-                data-project-title="Excel Accounting Dashboard"
+              <a href="#project-3" class="project-link" data-project-title="Excel Accounting Dashboard"
                 data-project-type="Learning Project / Practice Concept"
-                data-project-desc="A spreadsheet reporting concept applying PivotTables, structured accounting categories, and variance views to transform trial balance exports into digestible summaries."
-              >
+                data-project-desc="A spreadsheet reporting concept applying PivotTables, structured accounting categories, and variance views to transform trial balance exports into digestible summaries.">
                 View Project
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M5 12h14"></path>
@@ -780,13 +1024,9 @@
               <li>Data Visualization</li>
             </ul>
             <div class="project-footer">
-              <a
-                href="#project-4"
-                class="project-link"
-                data-project-title="Power BI Financial Dashboard"
+              <a href="#project-4" class="project-link" data-project-title="Power BI Financial Dashboard"
                 data-project-type="Learning Project / Ongoing Training Concept"
-                data-project-desc="A visual analytics study focused on cleaning accounting datasets with Power Query and designing clear executive financial views in Power BI."
-              >
+                data-project-desc="A visual analytics study focused on cleaning accounting datasets with Power Query and designing clear executive financial views in Power BI.">
                 View Project
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M5 12h14"></path>
@@ -813,13 +1053,9 @@
               <li>Productivity</li>
             </ul>
             <div class="project-footer">
-              <a
-                href="#project-5"
-                class="project-link"
-                data-project-title="AI in Accounting"
+              <a href="#project-5" class="project-link" data-project-title="AI in Accounting"
                 data-project-type="Research &amp; Learning Concept"
-                data-project-desc="An ongoing exploration of practical, ethical ways AI tools can complement financial accountants—accelerating routine analysis while preserving professional judgment."
-              >
+                data-project-desc="An ongoing exploration of practical, ethical ways AI tools can complement financial accountants—accelerating routine analysis while preserving professional judgment.">
                 View Project
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M5 12h14"></path>
@@ -832,8 +1068,233 @@
       </div>
     </section>
 
+    <!-- ==================== MEMBERS KNOWLEDGE & MEDIA HUB (PDF, WORD, EXCEL, PHOTOS, VIDEOS) ==================== -->
+    <section class="section section-alt" id="resources" aria-labelledby="resources-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Accounting Training Academy &bull; Knowledge Center</span>
+          <h2 class="section-title" id="resources-heading">المكتبة العلمية، الصور والفيديوهات</h2>
+          <p class="section-subtitle">
+            Browse, preview, filter, and download PDF, Word, and Excel training materials, workshop activity photos,
+            and free YouTube accounting lessons.
+          </p>
+        </div>
+
+        <!-- Prominent Members Access Banner & Owner Access -->
+        <div class="members-banner reveal">
+          <div class="members-banner-text">
+            <span class="members-badge">Open Access for Members &amp; Trainees</span>
+            <h3>Explore All Added Materials &amp; Updates</h3>
+            <p>
+              Enter the Members Reading Room to access every PDF, Word, and Excel guide, activity photo, and YouTube
+              video—or sign in as the site owner to add, delete, and replace materials.
+            </p>
+          </div>
+          <div class="members-banner-actions">
+            <button type="button" class="btn btn-primary" id="banner-members-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+                <polyline points="10 17 15 12 10 7"></polyline>
+                <line x1="15" x2="3" y1="12" y2="12"></line>
+              </svg>
+              Enter Members Portal
+            </button>
+            <button type="button" class="btn btn-secondary" id="owner-login-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <span id="owner-login-btn-label" lang="ar" dir="rtl">دخول المالك (إدارة المحتوى)</span>
+            </button>
+            <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12.04 2a9.93 9.93 0 0 0-8.48 15.14L2 22l5-1.31A9.94 9.94 0 1 0 12.04 2Zm5.8 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.18 0 .44-.07.68.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43Z">
+                </path>
+              </svg>
+              WhatsApp: 01001128864
+            </a>
+          </div>
+        </div>
+
+        <!-- Status Notice (used only for file:// local mode or post-upload GitHub Pages sync info) -->
+        <div class="form-demo-notice firebase-setup-banner" id="firebase-setup-banner" hidden role="note" lang="ar" dir="rtl"></div>
+
+        <!-- Owner-Only Control Bar (visible only after Owner GitHub Token sign-in) -->
+        <div class="owner-control-bar" id="owner-control-bar" hidden>
+          <div class="owner-status-info">
+            <span class="owner-active-pill" lang="ar" dir="rtl">وضع مالك الموقع مفعّل (التخزين الدائم على GitHub) &bull; صلاحية الإضافة والاستبدال والحذف</span>
+            <p class="owner-status-note" lang="ar" dir="rtl">
+              أي ملف PDF أو Word أو Excel أو صورة أو فيديو ترفعه الآن يُحفظ تلقائياً ودائماً في مستودعك على GitHub ويظهر لجميع الزوار خلال ثوانٍ.
+            </p>
+          </div>
+          <div class="owner-toolbar-actions">
+            <button type="button" class="btn btn-primary btn-sm open-upload-trigger" data-upload-type="pdf">
+              + رفع ملفات PDF متعددة
+            </button>
+            <button type="button" class="btn btn-primary btn-sm open-upload-trigger" data-upload-type="word">
+              + رفع ملفات Word متعددة
+            </button>
+            <button type="button" class="btn btn-primary btn-sm open-upload-trigger" data-upload-type="excel">
+              + رفع ملفات Excel متعددة
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" id="create-folder-btn">
+              + مجلد جديد
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm open-upload-trigger" data-upload-type="photo">
+              + رفع صور متعددة
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm open-upload-trigger" data-upload-type="video">
+              + إضافة فيديوهات متعددة
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" id="owner-migrate-local-btn">
+              نقل الملفات المحلية القديمة
+            </button>
+            <button type="button" class="btn btn-danger btn-sm owner-logout-trigger" id="owner-logout-btn">
+              تسجيل خروج المالك
+            </button>
+          </div>
+        </div>
+
+        <div class="media-filter-bar reveal" role="tablist" aria-label="Filter media library">
+          <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">
+            All Materials
+          </button>
+          <button type="button" class="filter-tab" data-filter="pdf" role="tab" aria-selected="false">
+            PDF / Word / Excel
+          </button>
+          <button type="button" class="filter-tab" data-filter="photo" role="tab" aria-selected="false">
+            Activity Photos
+          </button>
+          <button type="button" class="filter-tab" data-filter="video" role="tab" aria-selected="false">
+            YouTube &amp; Videos
+          </button>
+        </div>
+
+        <!-- 1. SCIENTIFIC MATERIALS LIBRARY (MULTI-FILE FOLDERS: PDF, WORD, EXCEL) -->
+        <div class="media-subsection" id="pdf-library" data-media-group="pdf">
+          <div class="subsection-toolbar reveal">
+            <div>
+              <h3>مجلدات المادة العلمية &bull; PDF, Word &amp; Excel Folders</h3>
+              <p>كل مجلد يقبل عدداً غير محدود من ملفات PDF و Word و Excel. افتح أي مجلد لعرض وتحميل كافة الملفات بداخله.
+              </p>
+            </div>
+            <div class="subsection-actions">
+              <button type="button" class="btn btn-primary btn-sm open-upload-trigger owner-only" data-upload-type="pdf"
+                hidden>
+                + رفع ملفات PDF متعددة
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm open-upload-trigger owner-only"
+                data-upload-type="word" hidden>
+                + رفع ملفات Word متعددة
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm open-upload-trigger owner-only"
+                data-upload-type="excel" hidden>
+                + رفع ملفات Excel متعددة
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm owner-only" id="toolbar-create-folder-btn" hidden>
+                + إنشاء مجلد جديد
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm visitor-owner-hint" data-open-owner-login="true">
+                دخول المالك للتعديل والحذف
+              </button>
+            </div>
+          </div>
+
+          <!-- Document Format Filter Pills -->
+          <div class="sub-filter-bar reveal" id="doc-filter-bar" role="group" aria-label="Filter documents by format">
+            <span class="sub-filter-label" lang="ar" dir="rtl">فلترة الملفات:</span>
+            <button type="button" class="sub-filter-btn is-active" data-doc-filter="all">الكل | All</button>
+            <button type="button" class="sub-filter-btn" data-doc-filter="pdf">PDF</button>
+            <button type="button" class="sub-filter-btn" data-doc-filter="word">Word (.docx)</button>
+            <button type="button" class="sub-filter-btn" data-doc-filter="excel">Excel (.xlsx)</button>
+          </div>
+
+          <div class="pdf-grid" id="pdf-grid"></div>
+        </div>
+
+        <!-- 2. ACTIVITY & WORKSHOP PHOTOS -->
+        <div class="media-subsection" id="activity-photos" data-media-group="photo">
+          <div class="subsection-toolbar reveal">
+            <div>
+              <h3>صور الأنشطة والتدريب &bull; Activity &amp; Workshop Photos</h3>
+              <p>Visual highlights of practical accounting training sessions, workshops, and professional activities.
+              </p>
+            </div>
+            <div class="subsection-actions">
+              <button type="button" class="btn btn-primary btn-sm open-upload-trigger owner-only"
+                data-upload-type="photo" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect>
+                  <circle cx="9" cy="9" r="2"></circle>
+                  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path>
+                </svg>
+                + رفع صور متعددة
+              </button>
+              <button type="button" class="btn btn-danger btn-sm owner-only" id="photo-delete-mode-btn"
+                aria-pressed="false" hidden>
+                حذف الصور (وضع الحذف)
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm visitor-owner-hint" data-open-owner-login="true">
+                دخول المالك للحذف
+              </button>
+            </div>
+          </div>
+
+          <!-- Photo Filter Buttons -->
+          <div class="sub-filter-bar reveal" id="photo-filter-bar" role="group" aria-label="Filter activity photos">
+            <span class="sub-filter-label" lang="ar" dir="rtl">فلترة الصور:</span>
+            <button type="button" class="sub-filter-btn is-active" data-photo-filter="all">الكل | All</button>
+            <button type="button" class="sub-filter-btn" data-photo-filter="training">التدريب العملي</button>
+            <button type="button" class="sub-filter-btn" data-photo-filter="workshops">ورش العمل</button>
+            <button type="button" class="sub-filter-btn" data-photo-filter="analytics">الإكسل والتحليل</button>
+          </div>
+
+          <div class="photo-grid" id="photo-grid"></div>
+        </div>
+
+        <!-- 3. TRAINING VIDEOS (YOUTUBE DIRECT LINKS & LOCAL VIDEO) -->
+        <div class="media-subsection" id="videos" data-media-group="video">
+          <div class="subsection-toolbar reveal">
+            <div>
+              <h3>فيديوهات التدريب و YouTube &bull; Training &amp; Educational Videos</h3>
+              <p>Watch practical accounting lessons directly via free YouTube links or training video files.</p>
+            </div>
+            <div class="subsection-actions">
+              <button type="button" class="btn btn-primary btn-sm open-upload-trigger owner-only"
+                data-upload-type="video" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                  <rect width="15" height="14" x="1" y="5" rx="2" ry="2"></rect>
+                </svg>
+                + إضافة فيديوهات YouTube أو ملفات متعددة
+              </button>
+              <button type="button" class="btn btn-danger btn-sm owner-only" id="video-delete-mode-btn"
+                aria-pressed="false" hidden>
+                حذف الفيديوهات (وضع الحذف)
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm visitor-owner-hint" data-open-owner-login="true">
+                دخول المالك للحذف
+              </button>
+            </div>
+          </div>
+
+          <!-- Video Filter Buttons -->
+          <div class="sub-filter-bar reveal" id="video-filter-bar" role="group" aria-label="Filter training videos">
+            <span class="sub-filter-label" lang="ar" dir="rtl">فلترة الفيديوهات:</span>
+            <button type="button" class="sub-filter-btn is-active" data-video-filter="all">الكل | All</button>
+            <button type="button" class="sub-filter-btn" data-video-filter="youtube">YouTube</button>
+            <button type="button" class="sub-filter-btn" data-video-filter="accounting-cycle">الدورة المحاسبية</button>
+            <button type="button" class="sub-filter-btn" data-video-filter="financial-analysis">التحليل المالي</button>
+          </div>
+
+          <div class="video-grid" id="video-grid"></div>
+        </div>
+      </div>
+    </section>
+
     <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
-    <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+    <section class="section" id="experience" aria-labelledby="experience-heading">
       <div class="container">
         <div class="section-header reveal">
           <span class="section-eyebrow">Career Background</span>
@@ -856,7 +1317,8 @@
               </div>
               <p>
                 Performing core financial accounting responsibilities within an auditing firm environment. Focused on
-                maintaining organized financial records, executing structured accounting procedures, verifying transaction
+                maintaining organized financial records, executing structured accounting procedures, verifying
+                transaction
                 documentation, preparing ledger reconciliations, and upholding accuracy across the accounting cycle in
                 alignment with established accounting principles.
               </p>
@@ -886,13 +1348,14 @@
     </section>
 
     <!-- ==================== PROFESSIONAL SERVICES ==================== -->
-    <section class="section" id="services" aria-labelledby="services-heading">
+    <section class="section section-alt" id="services" aria-labelledby="services-heading">
       <div class="container">
         <div class="section-header reveal">
           <span class="section-eyebrow">How I Contribute</span>
           <h2 class="section-title" id="services-heading">Professional Services</h2>
           <p class="section-subtitle">
-            Clear distinction between core accounting and training services I currently provide and analytical capabilities I am actively developing.
+            Clear distinction between core accounting and training services I currently provide and analytical
+            capabilities I am actively developing.
           </p>
         </div>
 
@@ -956,7 +1419,9 @@
             <div class="service-head">
               <div class="service-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <path
+                    d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                  </path>
                   <path d="M3.27 6.96 12 12.01l8.73-5.05"></path>
                   <path d="M12 22.08V12"></path>
                 </svg>
@@ -965,7 +1430,8 @@
             </div>
             <h3>Excel &amp; Financial Data Analysis</h3>
             <p>
-              Applying PivotTables and structured spreadsheet organization today while actively developing deeper expertise
+              Applying PivotTables and structured spreadsheet organization today while actively developing deeper
+              expertise
               in Excel analytics, Power Query, and Power BI for financial data workflows.
             </p>
           </article>
@@ -1011,9 +1477,12 @@
             <div class="vision-card">
               <h3>Continuous Growth &amp; AI Adaptation</h3>
               <p>
-                With the help of Allah Almighty, enduring professional success depends on continuously developing diverse
-                skills and adapting artificial intelligence technologies to serve one's specialization. Embracing AI tools
-                enhances performance, strengthens expertise, and preserves professional value in a rapidly evolving field
+                With the help of Allah Almighty, enduring professional success depends on continuously developing
+                diverse
+                skills and adapting artificial intelligence technologies to serve one's specialization. Embracing AI
+                tools
+                enhances performance, strengthens expertise, and preserves professional value in a rapidly evolving
+                field
                 where stagnation risks obsolescence.
               </p>
             </div>
@@ -1032,7 +1501,8 @@
             <p class="objective-statement">
               To continue strengthening my expertise in financial accounting and auditing while building advanced
               capabilities in financial analysis and data analytics—applying Microsoft Excel, Power BI, Power Query, and
-              practical AI workflows to elevate financial reporting quality, support sound business decisions, and empower
+              practical AI workflows to elevate financial reporting quality, support sound business decisions, and
+              empower
               new accounting graduates with job-ready practical skills.
             </p>
           </div>
@@ -1056,7 +1526,8 @@
           <span class="section-eyebrow">Get in Touch</span>
           <h2 class="section-title" id="contact-heading">Contact Me</h2>
           <p class="section-subtitle">
-            Connect directly for professional accounting inquiries, practical accounting training discussions, or collaboration.
+            Connect directly for professional accounting inquiries, practical accounting training discussions, or
+            collaboration.
           </p>
         </div>
 
@@ -1065,7 +1536,8 @@
           <div class="contact-info-card reveal">
             <h3>Direct Contact Channels</h3>
             <p class="contact-intro">
-              Based in Qena Governorate, Arab Republic of Egypt. Reach out via email, WhatsApp, or social platforms below.
+              Based in Qena Governorate, Arab Republic of Egypt. Reach out via email, WhatsApp, or social platforms
+              below.
             </p>
 
             <ul class="contact-methods">
@@ -1087,7 +1559,9 @@
               <li>
                 <span class="contact-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
                   </svg>
                 </span>
                 <div>
@@ -1098,6 +1572,17 @@
                   <span class="method-sub">
                     <a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer">Open WhatsApp Web</a>
                   </span>
+                  <div class="contact-whatsapp-wrap">
+                    <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer"
+                      class="btn btn-whatsapp btn-sm">
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path
+                          d="M12.04 2a9.93 9.93 0 0 0-8.48 15.14L2 22l5-1.31A9.94 9.94 0 1 0 12.04 2Zm5.8 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.18 0 .44-.07.68.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43Z">
+                        </path>
+                      </svg>
+                      Chat on WhatsApp (01001128864)
+                    </a>
+                  </div>
                 </div>
               </li>
 
@@ -1118,45 +1603,24 @@
             <div class="social-block">
               <h4>Social &amp; Professional Profiles</h4>
               <div class="social-links">
-                <a
-                  href="https://www.facebook.com/khaled.abd.elwahed.968695"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="social-pill"
-                >
+                <a href="https://www.facebook.com/khaled.abd.elwahed.968695" target="_blank" rel="noopener noreferrer"
+                  class="social-pill">
                   Facebook
                 </a>
-                <a
-                  href="https://x.com/khaledm16545723"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="social-pill"
-                >
+                <a href="https://x.com/khaledm16545723" target="_blank" rel="noopener noreferrer" class="social-pill">
                   X (Twitter)
                 </a>
                 <!-- Editable placeholders: replace href values when official profile URLs are ready -->
-                <a
-                  href="#linkedin-placeholder"
-                  class="social-pill social-placeholder"
-                  title="Editable placeholder — add your LinkedIn URL"
-                  aria-label="LinkedIn profile placeholder"
-                >
+                <a href="#linkedin-placeholder" class="social-pill social-placeholder"
+                  title="Editable placeholder — add your LinkedIn URL" aria-label="LinkedIn profile placeholder">
                   LinkedIn (Placeholder)
                 </a>
-                <a
-                  href="#youtube-placeholder"
-                  class="social-pill social-placeholder"
-                  title="Editable placeholder — add your YouTube URL"
-                  aria-label="YouTube channel placeholder"
-                >
+                <a href="#youtube-placeholder" class="social-pill social-placeholder"
+                  title="Editable placeholder — add your YouTube URL" aria-label="YouTube channel placeholder">
                   YouTube (Placeholder)
                 </a>
-                <a
-                  href="#github-placeholder"
-                  class="social-pill social-placeholder"
-                  title="Editable placeholder — add your GitHub URL"
-                  aria-label="GitHub profile placeholder"
-                >
+                <a href="#github-placeholder" class="social-pill social-placeholder"
+                  title="Editable placeholder — add your GitHub URL" aria-label="GitHub profile placeholder">
                   GitHub (Placeholder)
                 </a>
               </div>
@@ -1168,54 +1632,33 @@
             <h3>Send a Message</h3>
             <div class="form-demo-notice" role="note">
               <strong>Front-End Demonstration Only:</strong> This HTML contact form has no connected backend or email
-              service and will not transmit messages automatically. Please use the direct email or WhatsApp links to reach me.
+              service and will not transmit messages automatically. Please use the direct email or WhatsApp links to
+              reach me.
             </div>
 
             <form class="contact-form" id="contact-form" action="#contact" method="post" novalidate>
               <div class="form-group">
                 <label for="full-name">Full Name</label>
-                <input
-                  type="text"
-                  id="full-name"
-                  name="fullName"
-                  placeholder="Enter your full name"
-                  autocomplete="name"
-                  required
-                />
+                <input type="text" id="full-name" name="fullName" placeholder="Enter your full name" autocomplete="name"
+                  required />
               </div>
 
               <div class="form-group">
                 <label for="email-address">Email Address</label>
-                <input
-                  type="email"
-                  id="email-address"
-                  name="emailAddress"
-                  placeholder="you@example.com"
-                  autocomplete="email"
-                  required
-                />
+                <input type="email" id="email-address" name="emailAddress" placeholder="you@example.com"
+                  autocomplete="email" required />
               </div>
 
               <div class="form-group">
                 <label for="subject">Subject</label>
-                <input
-                  type="text"
-                  id="subject"
-                  name="subject"
-                  placeholder="Accounting inquiry or training question"
-                  required
-                />
+                <input type="text" id="subject" name="subject" placeholder="Accounting inquiry or training question"
+                  required />
               </div>
 
               <div class="form-group">
                 <label for="message">Message</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="5"
-                  placeholder="Write your message here..."
-                  required
-                ></textarea>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
+                  required></textarea>
               </div>
 
               <button type="submit" class="btn btn-primary btn-full">
@@ -1238,12 +1681,20 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <p class="footer-name">Khaled Abd Elwahed</p>
-        <p class="footer-role">Financial Accountant | Accounting Trainer</p>
+        <img src="images/site-logo.jpg" alt="KAE — Khaled Abd Elwahed Logo" class="footer-logo-img" />
+        <div>
+          <p class="footer-name">Accounting Training Academy</p>
+          <p class="footer-role">
+            <span lang="ar" dir="rtl">منصة خالد عبد الواحد للتدريب والتطوير المحاسبي</span>
+            <span aria-hidden="true"> &bull; </span>
+            <span>Learn Accounting &bull; Practice &bull; Develop &bull; Succeed</span>
+          </p>
+        </div>
       </div>
 
       <p class="footer-copy">
-        &copy; <span id="current-year"></span> Khaled Abd Elwahed. All rights reserved.
+        &copy; <span id="current-year"></span> Accounting Training Academy &mdash; Khaled Abd Elwahed. All rights
+        reserved.
       </p>
 
       <a href="#top" class="footer-top-link">
@@ -1255,14 +1706,25 @@
     </div>
   </footer>
 
+  <!-- Floating Direct WhatsApp Rectangular Contact Bar -->
+  <div class="whatsapp-float-bar" id="whatsapp-float" aria-label="Direct WhatsApp Contact">
+    <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="whatsapp-rect-btn"
+      aria-label="Contact Khaled Abd Elwahed directly on WhatsApp 01001128864" title="Direct WhatsApp: 01001128864">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path
+          d="M12.04 2a9.93 9.93 0 0 0-8.48 15.14L2 22l5-1.31A9.94 9.94 0 1 0 12.04 2Zm5.8 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.18 0 .44-.07.68.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43Z">
+        </path>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="whatsapp-rect-label" lang="ar"
+      dir="rtl">
+      تواصل مع الاستاذ / خالد عبد الواحد
+    </a>
+  </div>
+
   <!-- Floating Back-to-Top Button -->
-  <button
-    type="button"
-    class="back-to-top"
-    id="back-to-top"
-    aria-label="Scroll back to top"
-    title="Back to Top"
-  >
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Scroll back to top" title="Back to Top">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
       <path d="m18 15-6-6-6 6"></path>
     </svg>
@@ -1283,7 +1745,8 @@
       <h3 class="modal-title" id="modal-title">Project Title</h3>
       <p class="modal-description" id="modal-desc"></p>
       <p class="modal-note">
-        This entry is a portfolio concept / learning project placeholder. An external file, workbook, or dashboard link can be attached here once published.
+        This entry is a portfolio concept / learning project placeholder. An external file, workbook, or dashboard link
+        can be attached here once published.
       </p>
       <div class="modal-actions">
         <button type="button" class="btn btn-secondary" id="modal-dismiss">Close</button>
@@ -1291,6 +1754,365 @@
     </div>
   </div>
 
-  <script src="js/script.js"></script>
+  <!-- Document Viewer Modal (PDF / Word / Excel / Google Drive) -->
+  <div class="modal-backdrop" id="pdf-modal" hidden role="dialog" aria-modal="true" aria-labelledby="pdf-modal-title">
+    <div class="modal-dialog modal-dialog-pdf">
+      <div class="modal-header">
+        <span class="modal-badge" id="pdf-modal-badge">Document Viewer</span>
+        <button type="button" class="modal-close" id="pdf-modal-close" aria-label="Close document viewer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="pdf-modal-title">Document Preview</h3>
+      <div class="pdf-viewer-container" id="pdf-viewer-container">
+        <iframe id="pdf-viewer-frame" title="Document Preview" loading="lazy"></iframe>
+        <div class="pdf-missing-notice" id="pdf-missing-notice" hidden>
+          <p id="pdf-missing-message">
+            <strong>Preview Unavailable Inline:</strong> This file (<code id="pdf-missing-path"></code>) can be
+            downloaded
+            directly or opened in a new tab using the buttons below.
+          </p>
+        </div>
+      </div>
+      <div class="modal-actions modal-actions-split">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="pdf-open-tab">
+          Open in New Tab
+        </a>
+        <a href="#" download class="btn btn-primary" id="pdf-modal-download">
+          Download File
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="modal-backdrop" id="photo-modal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="photo-modal-title">
+    <div class="modal-dialog modal-dialog-media">
+      <div class="modal-header">
+        <span class="modal-badge">Activity Photo</span>
+        <button type="button" class="modal-close" data-modal-close="photo-modal" aria-label="Close photo viewer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="photo-modal-title">Activity Photo</h3>
+      <div class="media-modal-stage photo-stage" id="photo-modal-stage">
+        <img id="photo-modal-img" src="" alt="" hidden />
+        <div class="pdf-missing-notice" id="photo-missing-notice" hidden>
+          <p>
+            <strong>Photo Pending Upload:</strong> لم يتم رفع الصورة بعد أو تعذّر تحميلها (<code
+              id="photo-missing-path"></code>).
+          </p>
+        </div>
+      </div>
+      <p class="modal-description" id="photo-modal-desc"></p>
+      <div class="modal-actions modal-actions-split">
+        <div class="photo-modal-tools">
+          <button type="button" class="btn btn-secondary btn-sm" id="photo-zoom-btn" aria-pressed="false">
+            تكبير / Zoom
+          </button>
+          <a href="#" target="_blank" rel="noopener noreferrer" download class="btn btn-primary btn-sm"
+            id="photo-modal-download">
+            تحميل الصورة
+          </a>
+        </div>
+        <button type="button" class="btn btn-secondary" data-modal-close="photo-modal">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Video Player Modal -->
+  <div class="modal-backdrop" id="video-modal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="video-modal-title">
+    <div class="modal-dialog modal-dialog-media">
+      <div class="modal-header">
+        <span class="modal-badge">Training Video</span>
+        <button type="button" class="modal-close" data-modal-close="video-modal" aria-label="Close video player">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="video-modal-title">Training Video</h3>
+      <div class="media-modal-stage video-stage">
+        <video id="video-modal-player" controls playsinline hidden></video>
+        <iframe id="video-modal-embed" title="YouTube Video Player"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen hidden></iframe>
+        <div class="pdf-missing-notice" id="video-missing-notice" hidden>
+          <p>
+            <strong>Video Pending Upload:</strong> Place your MP4 video at <code id="video-missing-path"></code> (or
+            attach a YouTube link), or click <strong>Upload Video</strong> to preview a video file directly from your
+            device.
+          </p>
+        </div>
+      </div>
+      <p class="modal-description" id="video-modal-desc"></p>
+      <div class="modal-actions modal-actions-split">
+        <a href="#" target="_blank" rel="noopener noreferrer" download class="btn btn-primary btn-sm"
+          id="video-modal-download" hidden>
+          تحميل الفيديو
+        </a>
+        <button type="button" class="btn btn-secondary" data-modal-close="video-modal">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Members Reading Portal Modal -->
+  <div class="modal-backdrop" id="members-modal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="members-modal-title">
+    <div class="modal-dialog modal-dialog-media">
+      <div class="modal-header">
+        <span class="modal-badge">Members &amp; Trainees Reading Room</span>
+        <button type="button" class="modal-close" data-modal-close="members-modal" aria-label="Close Members Portal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="members-modal-title">Added Materials, Photos &amp; Videos</h3>
+      <p class="modal-description">
+        Welcome to the Knowledge &amp; Media Directory. Select any PDF guide, workshop photo, or training video below to
+        read, inspect, or watch immediately.
+      </p>
+      <div class="members-directory-list" id="members-directory-list"></div>
+      <div class="modal-actions modal-actions-split">
+        <a href="#resources" class="btn btn-primary" id="members-jump-hub">Jump to Full Library Section</a>
+        <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12.04 2a9.93 9.93 0 0 0-8.48 15.14L2 22l5-1.31A9.94 9.94 0 1 0 12.04 2Zm5.8 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.18 0 .44-.07.68.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43Z">
+            </path>
+          </svg>
+          WhatsApp: 01001128864
+        </a>
+        <button type="button" class="btn btn-secondary" data-modal-close="members-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Owner Add / Replace Media Modal -->
+  <div class="modal-backdrop" id="upload-modal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="upload-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <span class="modal-badge" id="upload-modal-badge">Owner Content Manager</span>
+        <button type="button" class="modal-close" data-modal-close="upload-modal" aria-label="Close upload dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="upload-modal-title">إضافة أو استبدال محتوى الموقع</h3>
+      <div class="form-demo-notice" role="note" lang="ar" dir="rtl">
+        <strong>رفع ملفات متعددة أو روابط كثيرة دفعة واحدة:</strong> يمكنك اختيار أكثر من ملف من جهازك في نفس الوقت
+        أو لصق عدة روابط من Google Drive (رابط في كل سطر) لإضافتها جميعاً داخل المجلد المختار.
+      </div>
+      <form class="contact-form" id="upload-media-form">
+        <input type="hidden" id="upload-edit-id" value="" />
+        <div class="form-group">
+          <label for="upload-kind">Content Type / نوع المحتوى</label>
+          <select id="upload-kind" name="kind">
+            <option value="pdf">PDF Document (.pdf)</option>
+            <option value="word">Word Document (.doc / .docx)</option>
+            <option value="excel">Excel Spreadsheet (.xls / .xlsx)</option>
+            <option value="photo">Activity Photo (.jpg, .png, .webp)</option>
+            <option value="video">Training Video (YouTube URL or Video File)</option>
+          </select>
+        </div>
+
+        <div class="form-group" id="upload-folder-group">
+          <label for="upload-folder" lang="ar" dir="rtl">المجلد المستهدف (Folder)</label>
+          <select id="upload-folder" name="folderId"></select>
+        </div>
+
+        <div class="form-group">
+          <label for="upload-title">Title / العنوان (اختياري عند رفع عدة ملفات)</label>
+          <input type="text" id="upload-title" name="title"
+            placeholder="يُستخدم اسم الملف تلقائياً عند اختيار عدة ملفات" />
+        </div>
+
+        <div class="form-group">
+          <label for="upload-desc">Short Description / وصف مختصر</label>
+          <input type="text" id="upload-desc" name="desc" placeholder="وصف مختصر يظهر للأعضاء والزوار" />
+        </div>
+
+        <div class="form-group" id="upload-category-group">
+          <label for="upload-category">Category / التصنيف للفلترة</label>
+          <select id="upload-category" name="category"></select>
+        </div>
+
+        <div class="form-group" id="upload-url-group">
+          <label for="upload-url" id="upload-url-label">Direct Free Links (Google Drive / URLs — رابط في كل سطر)</label>
+          <textarea id="upload-url" name="directUrl" rows="3"
+            placeholder="https://drive.google.com/file/d/.../view?usp=sharing&#10;أو: عنوان الملف | https://drive.google.com/file/d/.../view"></textarea>
+          <small class="field-help" id="upload-url-help" lang="ar" dir="rtl">
+            لرفع أكثر من رابط دفعة واحدة، ضع كل رابط في سطر جديد (ويمكنك كتابة: اسم الملف | الرابط).
+          </small>
+        </div>
+
+        <div class="form-group" id="upload-file-group">
+          <label for="upload-file" id="upload-file-label">Or Upload One or Many Files / أو اختر ملفاً أو عدة ملفات من
+            جهازك</label>
+          <input type="file" id="upload-file" name="file" accept=".pdf,application/pdf" multiple />
+          <div class="upload-selection-info" id="upload-selection-info" hidden></div>
+        </div>
+
+        <div class="upload-progress-wrap" id="upload-progress-wrap" hidden>
+          <div class="upload-progress-bar" id="upload-progress-bar"></div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="upload-submit-btn">حفظ ورفع للسحابة</button>
+        <p class="form-feedback" id="upload-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Folder Contents Viewer Modal -->
+  <div class="modal-backdrop" id="folder-modal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="folder-modal-title">
+    <div class="modal-dialog modal-dialog-media">
+      <div class="modal-header">
+        <span class="modal-badge" id="folder-modal-badge">مجلد المادة العلمية</span>
+        <button type="button" class="modal-close" data-modal-close="folder-modal" aria-label="Close folder viewer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="folder-modal-title">محتويات المجلد</h3>
+      <p class="modal-description" id="folder-modal-desc"></p>
+
+      <div class="folder-modal-toolbar">
+        <input type="search" id="folder-search-input" class="folder-search-input"
+          placeholder="ابحث داخل ملفات هذا المجلد..." aria-label="Search inside folder" />
+        <button type="button" class="btn btn-primary btn-sm owner-only" id="folder-modal-add-btn" hidden>
+          + إضافة ملفات متعددة لهذا المجلد
+        </button>
+      </div>
+
+      <div class="members-directory-list" id="folder-modal-list"></div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" data-modal-close="folder-modal">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Create / Edit Folder Modal (Owner Only) -->
+  <div class="modal-backdrop" id="folder-edit-modal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="folder-edit-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <span class="modal-badge">Folder Manager</span>
+        <button type="button" class="modal-close" data-modal-close="folder-edit-modal" aria-label="Close folder form">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="folder-edit-title" lang="ar" dir="rtl">إنشاء مجلد جديد</h3>
+      <form class="contact-form" id="folder-edit-form">
+        <input type="hidden" id="folder-edit-id" value="" />
+        <div class="form-group">
+          <label for="folder-name-input" lang="ar" dir="rtl">اسم المجلد</label>
+          <input type="text" id="folder-name-input" placeholder="مثال: شروحات معايير المحاسبة PDF" required />
+        </div>
+        <div class="form-group">
+          <label for="folder-category-input" lang="ar" dir="rtl">التصنيف</label>
+          <input type="text" id="folder-category-input" placeholder="مثال: Training Material أو IFRS" />
+        </div>
+        <div class="form-group">
+          <label for="folder-desc-input" lang="ar" dir="rtl">وصف المجلد</label>
+          <input type="text" id="folder-desc-input" placeholder="وصف مختصر للملفات داخل هذا المجلد" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="folder-edit-submit" lang="ar" dir="rtl">حفظ
+          المجلد</button>
+        <p class="form-feedback" id="folder-edit-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Owner Login Modal (GitHub Repository Token Authentication) -->
+  <div class="modal-backdrop" id="owner-login-modal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="owner-login-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <span class="modal-badge">GitHub Owner Authentication</span>
+        <button type="button" class="modal-close" data-modal-close="owner-login-modal" aria-label="Close owner login">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="owner-login-title" lang="ar" dir="rtl">دخول مالك الموقع (GitHub)</h3>
+      <p class="modal-description" lang="ar" dir="rtl">
+        أدخل رمز <strong>GitHub Personal Access Token</strong> المرتبط بمستودع <code>portfolio</code> ليتم حفظ كل ما ترفعه أو تعدّله أو تحذفه بشكل دائم في GitHub وظهوره لجميع الزوار.
+      </p>
+      <div class="form-demo-notice" role="note" lang="ar" dir="rtl">
+        <strong>طريقة استخراج الرمز (مرة واحدة فقط):</strong><br />
+        1. افتح <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;color:var(--accent-gold)">صفحة إنشاء الرمز في GitHub</a>.<br />
+        2. في <strong>Repository access</strong> اختر <strong>Only select repositories</strong> ثم حدّد <strong>portfolio</strong>.<br />
+        3. في <strong>Permissions &larr; Repository permissions</strong> اجعل <strong>Contents</strong> على <strong>Read and write</strong> ثم اضغط Generate token والصقه هنا.
+      </div>
+      <form class="contact-form" id="owner-login-form">
+        <div class="form-group">
+          <label for="owner-token-input" lang="ar" dir="rtl">رمز GitHub للمالك (Personal Access Token)</label>
+          <input type="password" id="owner-token-input" name="token" placeholder="github_pat_... أو ghp_..."
+            autocomplete="current-password" required />
+        </div>
+        <div class="form-group">
+          <label class="checkbox-inline" lang="ar" dir="rtl">
+            <input type="checkbox" id="owner-remember-token" checked />
+            <span>حفظ الرمز في هذا المتصفح فقط لعدم إدخاله كل مرة</span>
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="owner-login-submit" lang="ar" dir="rtl">تفعيل وضع
+          المالك والحفظ على GitHub</button>
+        <p class="form-feedback" id="owner-login-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Local Legacy Migration Modal -->
+  <div class="modal-backdrop" id="migrate-modal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="migrate-modal-title">
+    <div class="modal-dialog modal-dialog-media">
+      <div class="modal-header">
+        <span class="modal-badge">Local Browser Cache Migration</span>
+        <button type="button" class="modal-close" data-modal-close="migrate-modal" aria-label="Close migration modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="migrate-modal-title" lang="ar" dir="rtl">فحص ونقل الملفات المحلية القديمة إلى GitHub
+      </h3>
+      <p class="modal-description" lang="ar" dir="rtl">
+        هذه الملفات كانت محفوظة سابقاً على متصفحك فقط. يمكنك رفعها مباشرةً إلى مستودعك على GitHub أو تحميلها على جهازك.
+      </p>
+      <div class="members-directory-list" id="migrate-list"></div>
+      <div class="modal-actions modal-actions-split">
+        <button type="button" class="btn btn-primary btn-sm" id="migrate-upload-all-btn">رفع الكل إلى GitHub</button>
+        <button type="button" class="btn btn-secondary btn-sm" data-modal-close="migrate-modal">إغلاق</button>
+      </div>
+      <p class="form-feedback" id="migrate-feedback" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <script type="module" src="js/script.js"></script>
 </body>
+
 </html>
