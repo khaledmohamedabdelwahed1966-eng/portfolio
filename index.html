@@ -1608,85 +1608,96 @@
     <section class="section" id="contact" aria-labelledby="contact-heading">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-eyebrow">Get in Touch</span>
-          <h2 class="section-title" id="contact-heading">Contact Me</h2>
-          <p class="section-subtitle">
-            Connect directly for professional accounting inquiries, practical accounting training discussions, or
-            collaboration.
+          <span class="section-eyebrow" data-i18n="contact_eyebrow">تواصل مباشر واحترافي</span>
+          <h2 class="section-title" id="contact-heading">تواصل معي</h2>
+          <p class="section-subtitle" data-i18n="contact_subtitle">
+            منظومة تواصل مباشرة ومتكاملة للاستشارات المحاسبية والمراجعة، برامج التدريب العملي، وطلبات المواد العلمية.
           </p>
+          <div class="contact-status-pill" lang="ar" dir="rtl">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="contact_status_badge">متاح حالياً للاستشارات والتدريب المحاسبي • الرد السريع مباشرة</span>
+          </div>
         </div>
 
         <div class="contact-grid">
-          <!-- Direct Contact Details & Social Links -->
+          <!-- Direct Contact Details, One-Click Copy & Social Links -->
           <div class="contact-info-card reveal">
-            <h3>Direct Contact Channels</h3>
-            <p class="contact-intro">
-              Based in Qena Governorate, Arab Republic of Egypt. Reach out via email, WhatsApp, or social platforms
-              below.
+            <h3 data-i18n="contact_channels_title">قنوات التواصل المباشرة</h3>
+            <p class="contact-intro" data-i18n="contact_intro">
+              مقر العمل: محافظة قنا، جمهورية مصر العربية — تواصل مباشرة عبر واتساب، الاتصال الهاتفي، البريد الإلكتروني، أو منصات التواصل أدناه.
             </p>
 
             <ul class="contact-methods">
-              <li>
+              <li class="contact-method-card">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12.04 2a9.93 9.93 0 0 0-8.48 15.14L2 22l5-1.31A9.94 9.94 0 1 0 12.04 2Zm5.8 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.18 0 .44-.07.68.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43Z">
+                    </path>
+                  </svg>
+                </span>
+                <div class="contact-method-body">
+                  <span class="method-label" data-i18n="contact_lbl_whatsapp">واتساب واتصال مباشر</span>
+                  <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="method-value" dir="ltr">
+                    01001128864 (+20)
+                  </a>
+                  <div class="contact-quick-actions">
+                    <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer"
+                      class="btn btn-whatsapp btn-sm">
+                      <span data-i18n="contact_whatsapp_chat">محادثة واتساب فورية</span>
+                    </a>
+                    <a href="tel:+201001128864" class="btn btn-secondary btn-sm" data-i18n="contact_call_now">
+                      اتصال هاتفي
+                    </a>
+                    <button type="button" class="btn btn-secondary btn-sm copy-contact-btn"
+                      data-copy-value="01001128864" data-i18n="contact_copy_phone">
+                      نسخ الرقم
+                    </button>
+                  </div>
+                </div>
+              </li>
+
+              <li class="contact-method-card">
                 <span class="contact-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                     <rect width="20" height="16" x="2" y="4" rx="2"></rect>
                     <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                   </svg>
                 </span>
-                <div>
-                  <span class="method-label">Email</span>
-                  <a href="mailto:khaledmohamedabdelwahed1966@gmail.com" class="method-value">
+                <div class="contact-method-body">
+                  <span class="method-label" data-i18n="contact_lbl_email">البريد الإلكتروني الرسمي</span>
+                  <a href="mailto:khaledmohamedabdelwahed1966@gmail.com" class="method-value" dir="ltr">
                     khaledmohamedabdelwahed1966@gmail.com
                   </a>
-                </div>
-              </li>
-
-              <li>
-                <span class="contact-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <path
-                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                    </path>
-                  </svg>
-                </span>
-                <div>
-                  <span class="method-label">WhatsApp</span>
-                  <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="method-value">
-                    01001128864
-                  </a>
-                  <span class="method-sub">
-                    <a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer">Open WhatsApp Web</a>
-                  </span>
-                  <div class="contact-whatsapp-wrap">
-                    <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer"
-                      class="btn btn-whatsapp btn-sm">
-                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path
-                          d="M12.04 2a9.93 9.93 0 0 0-8.48 15.14L2 22l5-1.31A9.94 9.94 0 1 0 12.04 2Zm5.8 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.18 0 .44-.07.68.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43Z">
-                        </path>
-                      </svg>
-                      Chat on WhatsApp (01001128864)
+                  <div class="contact-quick-actions">
+                    <a href="mailto:khaledmohamedabdelwahed1966@gmail.com" class="btn btn-secondary btn-sm"
+                      data-i18n="contact_send_email_direct">
+                      إرسال بريد مباشر
                     </a>
+                    <button type="button" class="btn btn-secondary btn-sm copy-contact-btn"
+                      data-copy-value="khaledmohamedabdelwahed1966@gmail.com" data-i18n="contact_copy_email">
+                      نسخ البريد
+                    </button>
                   </div>
                 </div>
               </li>
 
-              <li>
+              <li class="contact-method-card">
                 <span class="contact-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                     <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
                     <circle cx="12" cy="10" r="3"></circle>
                   </svg>
                 </span>
-                <div>
-                  <span class="method-label">Location</span>
-                  <span class="method-value">Qena Governorate, Arab Republic of Egypt</span>
+                <div class="contact-method-body">
+                  <span class="method-label" data-i18n="contact_lbl_location">المقر الجغرافي</span>
+                  <span class="method-value" data-i18n="contact_location_val">محافظة قنا، جمهورية مصر العربية</span>
                 </div>
               </li>
             </ul>
 
             <div class="social-block">
-              <h4>Social &amp; Professional Profiles</h4>
+              <h4 data-i18n="contact_social_title">الحسابات والمنصات الرسمية</h4>
               <div class="social-links">
                 <a href="https://www.facebook.com/khaled.abd.elwahed.968695" target="_blank" rel="noopener noreferrer"
                   class="social-pill">
@@ -1695,67 +1706,138 @@
                 <a href="https://x.com/khaledm16545723" target="_blank" rel="noopener noreferrer" class="social-pill">
                   X (Twitter)
                 </a>
-                <!-- Editable placeholders: replace href values when official profile URLs are ready -->
-                <a href="#linkedin-placeholder" class="social-pill social-placeholder"
-                  title="Editable placeholder — add your LinkedIn URL" aria-label="LinkedIn profile placeholder">
-                  LinkedIn (Placeholder)
-                </a>
-                <a href="#youtube-placeholder" class="social-pill social-placeholder"
-                  title="Editable placeholder — add your YouTube URL" aria-label="YouTube channel placeholder">
-                  YouTube (Placeholder)
-                </a>
-                <a href="#github-placeholder" class="social-pill social-placeholder"
-                  title="Editable placeholder — add your GitHub URL" aria-label="GitHub profile placeholder">
-                  GitHub (Placeholder)
+                <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  WhatsApp Direct
                 </a>
               </div>
             </div>
           </div>
 
-          <!-- HTML-Only Front-End Demonstration Form -->
+          <!-- Interactive Multi-Channel Visitor Message System -->
           <div class="contact-form-card reveal">
-            <h3>Send a Message</h3>
-            <div class="form-demo-notice" role="note">
-              <strong>Front-End Demonstration Only:</strong> This HTML contact form has no connected backend or email
-              service and will not transmit messages automatically. Please use the direct email or WhatsApp links to
-              reach me.
+            <div class="contact-form-card-head">
+              <h3 data-i18n="contact_form_title">أرسل رسالتك مباشرة</h3>
+              <span class="contact-live-badge" data-i18n="contact_form_badge">توصيل فوري ومنسّق</span>
+            </div>
+
+            <div class="contact-topics-block">
+              <span class="contact-topics-label" data-i18n="contact_topics_label">اختر نوع الاستفسار لتجهيز الرسالة تلقائياً:</span>
+              <div class="contact-topic-chips" id="contact-topic-chips" role="group" aria-label="نوع الاستفسار">
+                <button type="button" class="topic-chip is-selected" data-topic-ar="استشارة محاسبية ومراجعة"
+                  data-topic-en="Accounting & Auditing Inquiry" data-i18n="topic_consulting">
+                  استشارة محاسبية ومراجعة
+                </button>
+                <button type="button" class="topic-chip" data-topic-ar="طلب برنامج تدريبي محاسبي"
+                  data-topic-en="Practical Accounting Training" data-i18n="topic_training">
+                  التدريب المحاسبي العملي
+                </button>
+                <button type="button" class="topic-chip" data-topic-ar="طلب ملف PDF أو مادة علمية"
+                  data-topic-en="Study Material / PDF Request" data-i18n="topic_materials">
+                  طلب مادة علمية / PDF
+                </button>
+                <button type="button" class="topic-chip" data-topic-ar="تعاون مهني أو فرصة عمل"
+                  data-topic-en="Professional Collaboration / Job" data-i18n="topic_collaboration">
+                  تعاون مهني / وظائف
+                </button>
+              </div>
             </div>
 
             <form class="contact-form" id="contact-form" action="#contact" method="post" novalidate>
-              <div class="form-group">
-                <label for="full-name">Full Name</label>
-                <input type="text" id="full-name" name="fullName" placeholder="Enter your full name" autocomplete="name"
-                  required />
+              <div class="contact-form-row">
+                <div class="form-group">
+                  <label for="full-name" data-i18n="lbl_full_name">الاسم الكامل *</label>
+                  <input type="text" id="full-name" name="fullName" placeholder="اكتب اسمك الكامل"
+                    data-i18n-placeholder="ph_full_name" autocomplete="name" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-phone" data-i18n="lbl_phone_opt">رقم الهاتف / الواتساب (اختياري)</label>
+                  <input type="tel" id="contact-phone" name="phoneNumber" placeholder="مثال: 010xxxxxxxx"
+                    data-i18n-placeholder="ph_phone_opt" autocomplete="tel" />
+                </div>
+              </div>
+
+              <div class="contact-form-row">
+                <div class="form-group">
+                  <label for="email-address" data-i18n="lbl_email_addr">البريد الإلكتروني *</label>
+                  <input type="email" id="email-address" name="emailAddress" placeholder="you@example.com"
+                    data-i18n-placeholder="ph_email_addr" autocomplete="email" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="subject" data-i18n="lbl_subject">موضوع الرسالة *</label>
+                  <input type="text" id="subject" name="subject" value="استشارة محاسبية ومراجعة"
+                    placeholder="استفسار محاسبي أو تدريب عملي" data-i18n-placeholder="ph_subject" required />
+                </div>
               </div>
 
               <div class="form-group">
-                <label for="email-address">Email Address</label>
-                <input type="email" id="email-address" name="emailAddress" placeholder="you@example.com"
-                  autocomplete="email" required />
+                <div class="form-label-row">
+                  <label for="message" data-i18n="lbl_message">تفاصيل الرسالة *</label>
+                  <span class="char-counter" id="contact-char-count">0 / 1000</span>
+                </div>
+                <textarea id="message" name="message" rows="4" maxlength="1000"
+                  placeholder="اكتب رسالتك أو استفسارك هنا ليصل مباشرة إلى الأستاذ خالد عبد الواحد..."
+                  data-i18n-placeholder="ph_message" required></textarea>
               </div>
 
               <div class="form-group">
-                <label for="subject">Subject</label>
-                <input type="text" id="subject" name="subject" placeholder="Accounting inquiry or training question"
-                  required />
+                <span class="contact-topics-label" data-i18n="lbl_send_channel">اختر وسيلة الإرسال المفضلة:</span>
+                <div class="channel-selector" role="radiogroup" aria-label="وسيلة الإرسال">
+                  <label class="channel-option">
+                    <input type="radio" name="sendChannel" value="whatsapp" checked />
+                    <span data-i18n="channel_whatsapp">إرسال فوري عبر واتساب (الأسرع)</span>
+                  </label>
+                  <label class="channel-option">
+                    <input type="radio" name="sendChannel" value="email" />
+                    <span data-i18n="channel_email">إرسال عبر البريد الإلكتروني</span>
+                  </label>
+                </div>
               </div>
 
-              <div class="form-group">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
-                  required></textarea>
+              <div class="contact-submit-row">
+                <button type="submit" class="btn btn-primary" id="contact-submit-btn">
+                  <span data-i18n="btn_send_now">إرسال الرسالة الآن</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z"></path>
+                    <path d="M22 2 11 13"></path>
+                  </svg>
+                </button>
+                <button type="button" class="btn btn-secondary" id="contact-copy-msg-btn" data-i18n="btn_copy_message">
+                  نسخ نص الرسالة
+                </button>
               </div>
-
-              <button type="submit" class="btn btn-primary btn-full">
-                Send Message
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="m22 2-7 20-4-9-9-4Z"></path>
-                  <path d="M22 2 11 13"></path>
-                </svg>
-              </button>
 
               <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
             </form>
+
+            <!-- Instant Delivery Confirmation & Multi-Channel Fallback Receipt -->
+            <div class="contact-receipt-card" id="contact-receipt" hidden>
+              <div class="receipt-head">
+                <span class="receipt-check" aria-hidden="true">✓</span>
+                <div>
+                  <h4 data-i18n="receipt_title">تم تجهيز رسالتك وفتح نافذة الإرسال!</h4>
+                  <p data-i18n="receipt_sub">إذا لم تفتح النافذة تلقائياً في متصفحك، يمكنك الإرسال أو النسخ مباشرة من الأزرار التالية:</p>
+                </div>
+              </div>
+              <pre class="receipt-preview" id="contact-receipt-preview"></pre>
+              <div class="receipt-actions">
+                <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-sm" id="receipt-wa-link" data-i18n="receipt_open_wa">
+                  إرسال عبر واتساب
+                </a>
+                <a href="mailto:khaledmohamedabdelwahed1966@gmail.com" class="btn btn-primary btn-sm"
+                  id="receipt-mail-link" data-i18n="receipt_open_mail">
+                  إرسال عبر البريد
+                </a>
+                <button type="button" class="btn btn-secondary btn-sm" id="receipt-copy-btn" data-i18n="receipt_copy_btn">
+                  نسخ الرسالة
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" id="receipt-reset-btn" data-i18n="receipt_new_msg">
+                  رسالة جديدة
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -1791,21 +1873,32 @@
     </div>
   </footer>
 
-  <!-- Floating Direct WhatsApp Rectangular Contact Bar -->
+  <!-- Floating Direct Quick-Contact Dock -->
   <div class="whatsapp-float-bar" id="whatsapp-float" aria-label="Direct WhatsApp Contact">
-    <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="whatsapp-rect-btn"
-      aria-label="Contact Khaled Abd Elwahed directly on WhatsApp 01001128864" title="Direct WhatsApp: 01001128864">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path
-          d="M12.04 2a9.93 9.93 0 0 0-8.48 15.14L2 22l5-1.31A9.94 9.94 0 1 0 12.04 2Zm5.8 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.18 0 .44-.07.68.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43Z">
-        </path>
-      </svg>
-      <span>WhatsApp</span>
-    </a>
-    <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="whatsapp-rect-label" lang="ar"
-      dir="rtl">
-      تواصل مع الاستاذ / خالد عبد الواحد
-    </a>
+    <div class="float-quick-menu" id="float-quick-menu" hidden>
+      <a href="tel:+201001128864" class="float-quick-item" data-i18n="float_call">اتصال هاتفي: 01001128864</a>
+      <a href="mailto:khaledmohamedabdelwahed1966@gmail.com" class="float-quick-item" data-i18n="float_email">مراسلة عبر البريد الإلكتروني</a>
+      <a href="#contact" class="float-quick-item" data-i18n="float_form">نموذج الاستفسار السريع</a>
+    </div>
+    <div class="float-dock-row">
+      <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="whatsapp-rect-btn"
+        aria-label="Contact Khaled Abd Elwahed directly on WhatsApp 01001128864" title="Direct WhatsApp: 01001128864">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path
+            d="M12.04 2a9.93 9.93 0 0 0-8.48 15.14L2 22l5-1.31A9.94 9.94 0 1 0 12.04 2Zm5.8 14.08c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.18 0 .44-.07.68.52.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.18 1.43Z">
+          </path>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+      <a href="https://wa.me/201001128864" target="_blank" rel="noopener noreferrer" class="whatsapp-rect-label" lang="ar"
+        dir="rtl">
+        تواصل مع الاستاذ / خالد عبد الواحد
+      </a>
+      <button type="button" class="float-more-btn" id="float-quick-toggle" aria-expanded="false"
+        aria-controls="float-quick-menu" title="خيارات تواصل إضافية">
+        <span data-i18n="float_quick_toggle">المزيد</span>
+      </button>
+    </div>
   </div>
 
   <!-- Floating Back-to-Top Button -->
