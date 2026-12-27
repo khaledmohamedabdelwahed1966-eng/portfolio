@@ -104,6 +104,53 @@ const I18N_UI = {
     btn_upload_pdfs: "رفع ونشر ملفات PDF للقسم",
     btn_cancel_replace: "إلغاء الاستبدال",
     btn_owner_logout: "تسجيل خروج المالك",
+    contact_eyebrow: "تواصل مباشر واحترافي",
+    contact_subtitle: "منظومة تواصل مباشرة ومتكاملة للاستشارات المحاسبية والمراجعة، برامج التدريب العملي، وطلبات المواد العلمية.",
+    contact_status_badge: "متاح حالياً للاستشارات والتدريب المحاسبي • الرد السريع مباشرة",
+    contact_channels_title: "قنوات التواصل المباشرة",
+    contact_intro: "مقر العمل: محافظة قنا، جمهورية مصر العربية — تواصل مباشرة عبر واتساب، الاتصال الهاتفي، البريد الإلكتروني، أو منصات التواصل أدناه.",
+    contact_lbl_whatsapp: "واتساب واتصال مباشر",
+    contact_whatsapp_chat: "محادثة واتساب فورية",
+    contact_call_now: "اتصال هاتفي",
+    contact_copy_phone: "نسخ الرقم",
+    contact_lbl_email: "البريد الإلكتروني الرسمي",
+    contact_send_email_direct: "إرسال بريد مباشر",
+    contact_copy_email: "نسخ البريد",
+    contact_lbl_location: "المقر الجغرافي",
+    contact_location_val: "محافظة قنا، جمهورية مصر العربية",
+    contact_social_title: "الحسابات والمنصات الرسمية",
+    contact_form_title: "أرسل رسالتك مباشرة",
+    contact_form_badge: "توصيل فوري ومنسّق",
+    contact_topics_label: "اختر نوع الاستفسار لتجهيز الرسالة تلقائياً:",
+    topic_consulting: "استشارة محاسبية ومراجعة",
+    topic_training: "التدريب المحاسبي العملي",
+    topic_materials: "طلب مادة علمية / PDF",
+    topic_collaboration: "تعاون مهني / وظائف",
+    lbl_full_name: "الاسم الكامل *",
+    ph_full_name: "اكتب اسمك الكامل",
+    lbl_phone_opt: "رقم الهاتف / الواتساب (اختياري)",
+    ph_phone_opt: "مثال: 010xxxxxxxx",
+    lbl_email_addr: "البريد الإلكتروني *",
+    ph_email_addr: "you@example.com",
+    lbl_subject: "موضوع الرسالة *",
+    ph_subject: "استفسار محاسبي أو تدريب عملي",
+    lbl_message: "تفاصيل الرسالة *",
+    ph_message: "اكتب رسالتك أو استفسارك هنا ليصل مباشرة إلى الأستاذ خالد عبد الواحد...",
+    lbl_send_channel: "اختر وسيلة الإرسال المفضلة:",
+    channel_whatsapp: "إرسال فوري عبر واتساب (الأسرع)",
+    channel_email: "إرسال عبر البريد الإلكتروني",
+    btn_send_now: "إرسال الرسالة الآن",
+    btn_copy_message: "نسخ نص الرسالة",
+    receipt_title: "تم تجهيز رسالتك وفتح نافذة الإرسال!",
+    receipt_sub: "إذا لم تفتح النافذة تلقائياً في متصفحك، يمكنك الإرسال أو النسخ مباشرة من الأزرار التالية:",
+    receipt_open_wa: "إرسال عبر واتساب",
+    receipt_open_mail: "إرسال عبر البريد",
+    receipt_copy_btn: "نسخ الرسالة",
+    receipt_new_msg: "رسالة جديدة",
+    float_call: "اتصال هاتفي: 01001128864",
+    float_email: "مراسلة عبر البريد الإلكتروني",
+    float_form: "نموذج الاستفسار السريع",
+    float_quick_toggle: "المزيد",
   },
   en: {
     nav_home: "Home",
@@ -131,6 +178,53 @@ const I18N_UI = {
     btn_upload_pdfs: "Upload & Publish PDF Files",
     btn_cancel_replace: "Cancel Replace",
     btn_owner_logout: "Owner Sign Out",
+    contact_eyebrow: "Direct & Professional Contact",
+    contact_subtitle: "Connect directly for accounting & auditing inquiries, practical training programs, or study material requests.",
+    contact_status_badge: "Available for Accounting Inquiries & Training • Fast Direct Reply",
+    contact_channels_title: "Direct Contact Channels",
+    contact_intro: "Based in Qena Governorate, Arab Republic of Egypt. Reach out via WhatsApp, phone call, official email, or social channels below.",
+    contact_lbl_whatsapp: "WhatsApp & Direct Call",
+    contact_whatsapp_chat: "Chat on WhatsApp",
+    contact_call_now: "Call Now",
+    contact_copy_phone: "Copy Number",
+    contact_lbl_email: "Official Email",
+    contact_send_email_direct: "Send Direct Email",
+    contact_copy_email: "Copy Email",
+    contact_lbl_location: "Location",
+    contact_location_val: "Qena Governorate, Arab Republic of Egypt",
+    contact_social_title: "Official Profiles",
+    contact_form_title: "Send a Direct Message",
+    contact_form_badge: "Instant Structured Delivery",
+    contact_topics_label: "Choose inquiry type to auto-prepare your message:",
+    topic_consulting: "Accounting & Auditing Inquiry",
+    topic_training: "Practical Accounting Training",
+    topic_materials: "Study Material / PDF Request",
+    topic_collaboration: "Collaboration / Career",
+    lbl_full_name: "Full Name *",
+    ph_full_name: "Enter your full name",
+    lbl_phone_opt: "Phone / WhatsApp Number (Optional)",
+    ph_phone_opt: "e.g. 010xxxxxxxx",
+    lbl_email_addr: "Email Address *",
+    ph_email_addr: "you@example.com",
+    lbl_subject: "Subject *",
+    ph_subject: "Accounting inquiry or practical training",
+    lbl_message: "Message Details *",
+    ph_message: "Write your inquiry here to reach Khaled Abd Elwahed directly...",
+    lbl_send_channel: "Preferred delivery channel:",
+    channel_whatsapp: "Send Instantly via WhatsApp (Fastest)",
+    channel_email: "Send via Email Client",
+    btn_send_now: "Send Message Now",
+    btn_copy_message: "Copy Message Text",
+    receipt_title: "Your message is ready and prepared!",
+    receipt_sub: "If the app did not open automatically, use any direct button below:",
+    receipt_open_wa: "Send via WhatsApp",
+    receipt_open_mail: "Send via Email",
+    receipt_copy_btn: "Copy Message",
+    receipt_new_msg: "New Message",
+    float_call: "Call Now: 01001128864",
+    float_email: "Email Us Directly",
+    float_form: "Quick Message Form",
+    float_quick_toggle: "More",
   },
 };
 
@@ -177,6 +271,13 @@ function applyLanguage(lang) {
     const key = el.getAttribute("data-i18n");
     if (key && dict[key]) {
       el.textContent = dict[key];
+    }
+  });
+
+  document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-placeholder");
+    if (key && dict[key]) {
+      el.placeholder = dict[key];
     }
   });
 
@@ -3494,45 +3595,222 @@ if (migrateUploadAllBtn && migrateFeedback) {
 }
 
 /* --------------------------------------------------------------------------
-   19. Contact Form Front-End Demonstration Feedback
+   19. Modern Interactive Visitor Contact System (WhatsApp / Email / Copy)
    -------------------------------------------------------------------------- */
 const contactForm = document.getElementById("contact-form");
 const formFeedback = document.getElementById("form-feedback");
+const contactTopicChips = document.getElementById("contact-topic-chips");
+const contactSubjectInput = document.getElementById("subject");
+const contactMessageInput = document.getElementById("message");
+const contactCharCount = document.getElementById("contact-char-count");
+const contactCopyMsgBtn = document.getElementById("contact-copy-msg-btn");
+const contactReceipt = document.getElementById("contact-receipt");
+const contactReceiptPreview = document.getElementById("contact-receipt-preview");
+const receiptWaLink = document.getElementById("receipt-wa-link");
+const receiptMailLink = document.getElementById("receipt-mail-link");
+const receiptCopyBtn = document.getElementById("receipt-copy-btn");
+const receiptResetBtn = document.getElementById("receipt-reset-btn");
+const floatQuickToggle = document.getElementById("float-quick-toggle");
+const floatQuickMenu = document.getElementById("float-quick-menu");
+
+const OWNER_WHATSAPP_INTL = "201001128864";
+const OWNER_EMAIL_ADDR = "khaledmohamedabdelwahed1966@gmail.com";
+let lastFormattedMessage = "";
+
+async function copyTextSafe(text) {
+  if (!text) return false;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch (_) {
+    // Fallback below
+  }
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    const ok = document.execCommand("copy");
+    document.body.removeChild(ta);
+    return ok;
+  } catch (_) {
+    return false;
+  }
+}
+
+document.querySelectorAll(".copy-contact-btn").forEach((btn) => {
+  btn.addEventListener("click", async () => {
+    const value = btn.dataset.copyValue || "";
+    const copied = await copyTextSafe(value);
+    if (!copied) return;
+    const orig = btn.textContent;
+    btn.textContent = t("تم النسخ ✓", "Copied ✓");
+    setTimeout(() => {
+      btn.textContent = orig;
+    }, 1800);
+  });
+});
+
+if (contactTopicChips && contactSubjectInput) {
+  contactTopicChips.addEventListener("click", (event) => {
+    const chip = event.target.closest(".topic-chip");
+    if (!chip) return;
+    contactTopicChips.querySelectorAll(".topic-chip").forEach((c) => c.classList.remove("is-selected"));
+    chip.classList.add("is-selected");
+    contactSubjectInput.value =
+      currentLang === "en" ? chip.dataset.topicEn || chip.textContent.trim() : chip.dataset.topicAr || chip.textContent.trim();
+  });
+}
+
+if (contactMessageInput && contactCharCount) {
+  const updateCharCounter = () => {
+    contactCharCount.textContent = `${contactMessageInput.value.length} / 1000`;
+  };
+  contactMessageInput.addEventListener("input", updateCharCounter);
+  updateCharCounter();
+}
+
+function buildVisitorInquiryPayload() {
+  if (!contactForm) return null;
+  const fullName = contactForm.elements.fullName.value.trim();
+  const phone = contactForm.elements.phoneNumber ? contactForm.elements.phoneNumber.value.trim() : "";
+  const email = contactForm.elements.emailAddress.value.trim();
+  const subject = contactForm.elements.subject.value.trim();
+  const message = contactForm.elements.message.value.trim();
+  const channelInput = contactForm.querySelector('input[name="sendChannel"]:checked');
+  const channel = channelInput ? channelInput.value : "whatsapp";
+
+  const formattedText = [
+    t("📩 رسالة جديدة من منصة خالد عبد الواحد المحاسبية", "📩 New Message from Accounting Training Academy"),
+    `${t("الاسم", "Name")}: ${fullName}`,
+    phone ? `${t("الهاتف / واتساب", "Phone / WhatsApp")}: ${phone}` : null,
+    `${t("البريد الإلكتروني", "Email")}: ${email}`,
+    `${t("الموضوع", "Subject")}: ${subject}`,
+    "--------------------",
+    message,
+  ]
+    .filter(Boolean)
+    .join("\n");
+
+  const waUrl = `https://wa.me/${OWNER_WHATSAPP_INTL}?text=${encodeURIComponent(formattedText)}`;
+  const mailtoUrl = `mailto:${OWNER_EMAIL_ADDR}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(formattedText)}`;
+
+  return { fullName, email, subject, message, channel, formattedText, waUrl, mailtoUrl };
+}
+
+function validateVisitorInquiry(payload) {
+  if (!payload || !formFeedback) return false;
+  formFeedback.className = "form-feedback";
+  if (!payload.fullName || !payload.email || !payload.subject || !payload.message) {
+    formFeedback.classList.add("is-error");
+    formFeedback.textContent = t(
+      "يرجى استكمال الاسم والبريد الإلكتروني والموضوع وتفاصيل الرسالة.",
+      "Please fill in your name, email, subject, and message."
+    );
+    return false;
+  }
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailPattern.test(payload.email)) {
+    formFeedback.classList.add("is-error");
+    formFeedback.textContent = t(
+      "يرجى إدخال بريد إلكتروني صحيح.",
+      "Please enter a valid email address."
+    );
+    return false;
+  }
+  return true;
+}
+
+if (contactCopyMsgBtn) {
+  contactCopyMsgBtn.addEventListener("click", async () => {
+    const payload = buildVisitorInquiryPayload();
+    if (!validateVisitorInquiry(payload)) return;
+    const ok = await copyTextSafe(payload.formattedText);
+    if (formFeedback) {
+      formFeedback.className = "form-feedback is-info";
+      formFeedback.textContent = ok
+        ? t("تم نسخ نص الرسالة منسقاً بنجاح ✓", "Formatted message copied to clipboard ✓")
+        : t("تعذر النسخ التلقائي — حدد النص من البطاقة بالأسفل.", "Could not copy automatically.");
+    }
+  });
+}
 
 if (contactForm && formFeedback) {
   contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
-    formFeedback.className = "form-feedback";
+    const payload = buildVisitorInquiryPayload();
+    if (!validateVisitorInquiry(payload)) return;
 
-    const fullName = contactForm.elements.fullName.value.trim();
-    const email = contactForm.elements.emailAddress.value.trim();
-    const subject = contactForm.elements.subject.value.trim();
-    const message = contactForm.elements.message.value.trim();
+    lastFormattedMessage = payload.formattedText;
+    if (contactReceiptPreview) contactReceiptPreview.textContent = payload.formattedText;
+    if (receiptWaLink) receiptWaLink.href = payload.waUrl;
+    if (receiptMailLink) receiptMailLink.href = payload.mailtoUrl;
+    if (contactReceipt) contactReceipt.hidden = false;
 
-    if (!fullName || !email || !subject || !message) {
-      formFeedback.classList.add("is-error");
+    if (payload.channel === "whatsapp") {
+      window.open(payload.waUrl, "_blank", "noopener,noreferrer");
+      formFeedback.classList.add("is-info");
       formFeedback.textContent = t(
-        "يرجى استكمال جميع الحقول المطلوبة.",
-        "Please complete all required fields before submitting."
+        "تم تجهيز الرسالة وفتح واتساب لإرسالها مباشرة للأستاذ خالد عبد الواحد.",
+        "Message prepared and WhatsApp opened for direct delivery."
       );
-      return;
-    }
-
-    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailPattern.test(email)) {
-      formFeedback.classList.add("is-error");
+    } else {
+      window.location.href = payload.mailtoUrl;
+      formFeedback.classList.add("is-info");
       formFeedback.textContent = t(
-        "يرجى إدخال بريد إلكتروني صحيح.",
-        "Please enter a valid email address."
+        "تم فتح تطبيق البريد الإلكتروني بالرسالة المنسّقة — ويمكنك أيضاً إرسالها بضغطة واحدة عبر واتساب أدناه.",
+        "Email client opened with your structured message — or send via WhatsApp below."
       );
-      return;
     }
+  });
+}
 
-    formFeedback.classList.add("is-info");
-    formFeedback.textContent = t(
-      "ملاحظة: نموذج الرسائل واجهة عرض فقط. للتواصل الفوري أرسل إلى khaledmohamedabdelwahed1966@gmail.com أو عبر زر واتساب (01001128864).",
-      "Demonstration Notice: This front-end form has no email backend. Please email khaledmohamedabdelwahed1966@gmail.com or message via WhatsApp (01001128864)."
-    );
+if (receiptCopyBtn) {
+  receiptCopyBtn.addEventListener("click", async () => {
+    const ok = await copyTextSafe(lastFormattedMessage);
+    if (!ok) return;
+    const orig = receiptCopyBtn.textContent;
+    receiptCopyBtn.textContent = t("تم النسخ ✓", "Copied ✓");
+    setTimeout(() => {
+      receiptCopyBtn.textContent = orig;
+    }, 1800);
+  });
+}
+
+if (receiptResetBtn && contactForm) {
+  receiptResetBtn.addEventListener("click", () => {
+    contactForm.reset();
+    if (contactCharCount) contactCharCount.textContent = "0 / 1000";
+    if (contactReceipt) contactReceipt.hidden = true;
+    if (formFeedback) {
+      formFeedback.className = "form-feedback";
+      formFeedback.textContent = "";
+    }
+  });
+}
+
+if (floatQuickToggle && floatQuickMenu) {
+  floatQuickToggle.addEventListener("click", (event) => {
+    event.stopPropagation();
+    const nextOpen = floatQuickMenu.hidden;
+    floatQuickMenu.hidden = !nextOpen;
+    floatQuickToggle.setAttribute("aria-expanded", String(nextOpen));
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!floatQuickMenu.hidden && !floatQuickMenu.contains(event.target) && !floatQuickToggle.contains(event.target)) {
+      floatQuickMenu.hidden = true;
+      floatQuickToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  floatQuickMenu.addEventListener("click", () => {
+    floatQuickMenu.hidden = true;
+    floatQuickToggle.setAttribute("aria-expanded", "false");
   });
 }
 
