@@ -2,6 +2,23 @@
   "customFolders": [],
   "items": [
     {
+      "id": "pdf-7ab99306-dfe4-4953-853f-58a8794db6b4",
+      "title": "مبادئ المحاسبة و التقرير المالي",
+      "description": "",
+      "sectionGroup": "accounts_pdf",
+      "sectionId": "financial-accounting",
+      "fileType": "pdf",
+      "fileName": "مبادئ المحاسبة و التقرير المالي.pdf",
+      "fileSize": 13383855,
+      "mimeType": "application/pdf",
+      "downloadUrl": "uploads/accounts_pdf/financial-accounting/1798401786253-1-مبادئ_المحاسبة_و_التقرير_المالي.pdf",
+      "storagePath": "uploads/accounts_pdf/financial-accounting/1798401786253-1-مبادئ_المحاسبة_و_التقرير_المالي.pdf",
+      "youtubeUrl": "",
+      "sourceKind": "upload",
+      "createdAt": "2026-12-27T20:03:41.095Z",
+      "updatedAt": "2026-12-27T20:03:41.095Z"
+    },
+    {
       "id": "builtin-doc-cv",
       "title": "السيرة الذاتية — خالد عبد الواحد (CV)",
       "description": "ملف السيرة الذاتية والمؤهلات العلمية والخبرات العملية للأستاذ خالد عبد الواحد.",
