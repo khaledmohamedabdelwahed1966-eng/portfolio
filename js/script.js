@@ -88,6 +88,8 @@ const I18N_UI = {
     nav_experience: "الخبرات",
     nav_services: "الخدمات",
     nav_contact: "تواصل معي",
+    btn_explore_sections: "استكشف الاقسام",
+    btn_close_menu: "إغلاق",
     btn_members_portal: "دخول الأعضاء",
     btn_back_home: "العودة للرئيسية",
     eyebrow_pdf_section: "مكتبة ملفات PDF المتخصصة",
@@ -113,6 +115,8 @@ const I18N_UI = {
     nav_experience: "Experience",
     nav_services: "Services",
     nav_contact: "Contact",
+    btn_explore_sections: "Explore Sections",
+    btn_close_menu: "Close",
     btn_members_portal: "Members Portal",
     btn_back_home: "Back to Home",
     eyebrow_pdf_section: "Specialized PDF Library",
@@ -222,6 +226,64 @@ const accountsDropdown = document.getElementById("accounts-dropdown");
 const accountsDropdownBtn = document.getElementById("accounts-dropdown-btn");
 const mobileAccountsToggle = document.getElementById("mobile-accounts-toggle");
 const mobileAccountsList = document.getElementById("mobile-accounts-list");
+const exploreHeaderBtn = document.getElementById("explore-sections-header-btn");
+const exploreHeroBtn = document.getElementById("explore-sections-hero-btn");
+const explorePanel = document.getElementById("explore-sections-panel");
+const exploreBackdrop = document.getElementById("explore-sections-backdrop");
+const exploreCloseBtn = document.getElementById("explore-sections-close");
+const exploreGrid = document.getElementById("explore-sections-grid");
+
+function setExplorePanelOpen(isOpen) {
+  if (!explorePanel || !exploreBackdrop) return;
+  explorePanel.hidden = !isOpen;
+  exploreBackdrop.hidden = !isOpen;
+  document.body.style.overflow = isOpen && window.innerWidth < 900 ? "hidden" : "";
+  if (exploreHeaderBtn) exploreHeaderBtn.setAttribute("aria-expanded", String(isOpen));
+  if (exploreHeroBtn) exploreHeroBtn.setAttribute("aria-expanded", String(isOpen));
+}
+
+[exploreHeaderBtn, exploreHeroBtn].forEach((triggerBtn) => {
+  if (!triggerBtn) return;
+  triggerBtn.addEventListener("click", (event) => {
+    event.stopPropagation();
+    const isCurrentlyOpen = explorePanel && !explorePanel.hidden;
+    setExplorePanelOpen(!isCurrentlyOpen);
+  });
+});
+
+if (exploreCloseBtn) {
+  exploreCloseBtn.addEventListener("click", () => setExplorePanelOpen(false));
+}
+
+if (exploreBackdrop) {
+  exploreBackdrop.addEventListener("click", () => setExplorePanelOpen(false));
+}
+
+if (explorePanel) {
+  document.addEventListener("click", (event) => {
+    if (explorePanel.hidden) return;
+    if (
+      explorePanel.contains(event.target) ||
+      (exploreHeaderBtn && exploreHeaderBtn.contains(event.target)) ||
+      (exploreHeroBtn && exploreHeroBtn.contains(event.target))
+    ) {
+      return;
+    }
+    setExplorePanelOpen(false);
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !explorePanel.hidden) {
+      setExplorePanelOpen(false);
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (explorePanel && !explorePanel.hidden) {
+      document.body.style.overflow = window.innerWidth < 900 ? "hidden" : "";
+    }
+  });
+}
 
 function setMobileMenuOpen(isOpen) {
   if (!navToggle || !mobileMenu) return;
@@ -239,12 +301,14 @@ if (navToggle && mobileMenu) {
   mobileMenu.addEventListener("click", (event) => {
     if (event.target.closest("a")) {
       setMobileMenuOpen(false);
+  setExplorePanelOpen(false);
     }
   });
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !mobileMenu.hidden) {
       setMobileMenuOpen(false);
+  setExplorePanelOpen(false);
       navToggle.focus();
     }
   });
@@ -252,6 +316,7 @@ if (navToggle && mobileMenu) {
   window.addEventListener("resize", () => {
     if (window.innerWidth >= 900 && !mobileMenu.hidden) {
       setMobileMenuOpen(false);
+  setExplorePanelOpen(false);
     }
   });
 }
@@ -605,20 +670,53 @@ const ACCOUNT_SECTIONS = [
   { id: "financial-accounting", num: 1, enTitle: "Financial Accounting", arTitle: "المحاسبة المالية" },
   { id: "intermediate-accounting", num: 2, enTitle: "Intermediate Accounting", arTitle: "المحاسبة المتوسطة" },
   { id: "advanced-accounting", num: 3, enTitle: "Advanced Accounting", arTitle: "المحاسبة المتقدمة" },
-  { id: "tax-accounting", num: 4, enTitle: "Tax Accounting", arTitle: "محاسبة الضرائب" },
+  { id: "tax-accounting", num: 4, enTitle: "Tax Accounting", arTitle: "المحاسبة الضريبية" },
   { id: "specialized-accounting", num: 5, enTitle: "Specialized Accounting", arTitle: "المحاسبة المتخصصة" },
   { id: "accounting-jobs", num: 6, enTitle: "Accounting Jobs", arTitle: "وظائف المحاسبة" },
-  { id: "accounting-interviews", num: 7, enTitle: "Accounting Interviews", arTitle: "مقابلات المحاسبة" },
+  { id: "accounting-interviews", num: 7, enTitle: "Accounting Interviews", arTitle: "مقابلات العمل المحاسبية" },
   { id: "finance-and-accounting", num: 8, enTitle: "Finance and Accounting", arTitle: "التمويل والمحاسبة" },
   { id: "accounting-systems", num: 9, enTitle: "Accounting Systems", arTitle: "النظم المحاسبية" },
-  { id: "accounting-dictionaries", num: 10, enTitle: "Accounting Dictionaries", arTitle: "قواميس المحاسبة" },
+  { id: "accounting-dictionaries", num: 10, enTitle: "Accounting Dictionaries", arTitle: "القواميس والمعاجم المحاسبية" },
   { id: "auditing", num: 11, enTitle: "Auditing", arTitle: "المراجعة والتدقيق" },
-  { id: "chartered-accountant", num: 12, enTitle: "Chartered Accountant", arTitle: "المحاسب القانوني" },
-  { id: "accounting-books", num: 13, enTitle: "Accounting Books", arTitle: "كتب المحاسبة" },
+  { id: "chartered-accountant", num: 12, enTitle: "Chartered Accountant", arTitle: "المحاسب القانوني المعتمد" },
+  { id: "accounting-books", num: 13, enTitle: "Accounting Books", arTitle: "الكتب والمراجع المحاسبية" },
   { id: "newly-graduated-library", num: 14, enTitle: "Library for Newly Graduated Accountants", arTitle: "مكتبة المحاسبين حديثي التخرج" },
   { id: "various-files", num: 15, enTitle: "Various Files", arTitle: "ملفات متنوعة" },
-  { id: "visitors-files", num: 16, enTitle: "Files for website Visitors", arTitle: "ملفات لزوار الموقع" },
+  { id: "visitors-files", num: 16, enTitle: "Files for website Visitors", arTitle: "ملفات زوار الموقع" },
 ];
+
+function renderExploreSectionsGrid() {
+  if (!exploreGrid) return;
+  exploreGrid.innerHTML = "";
+  ACCOUNT_SECTIONS.forEach((sec) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "explore-section-btn";
+    btn.dataset.accountSection = sec.id;
+
+    const enSpan = document.createElement("span");
+    enSpan.className = "sec-title-en";
+    enSpan.textContent = `${sec.num}. ${sec.enTitle}`;
+
+    const arSpan = document.createElement("span");
+    arSpan.className = "sec-title-ar";
+    arSpan.lang = "ar";
+    arSpan.dir = "rtl";
+    arSpan.textContent = sec.arTitle;
+
+    btn.append(enSpan, arSpan);
+    exploreGrid.appendChild(btn);
+  });
+}
+
+if (exploreGrid) {
+  renderExploreSectionsGrid();
+  exploreGrid.addEventListener("click", (event) => {
+    const btn = event.target.closest("[data-account-section]");
+    if (!btn) return;
+    openAccountSection(btn.dataset.accountSection);
+  });
+}
 
 const DEFAULT_MEDIA_FOLDERS = [
   {
@@ -1421,7 +1519,7 @@ function renderAccountSectionPage() {
     accountOwnerUploadBar.hidden = !ownerAuthenticated;
   }
 
-  document.querySelectorAll(".dropdown-section-btn").forEach((btn) => {
+  document.querySelectorAll(".dropdown-section-btn, .explore-section-btn").forEach((btn) => {
     btn.classList.toggle("is-active", btn.dataset.accountSection === sec.id);
   });
 
@@ -1550,6 +1648,7 @@ function openAccountSection(sectionId) {
     accountsDropdownBtn.setAttribute("aria-expanded", "false");
   }
   setMobileMenuOpen(false);
+  setExplorePanelOpen(false);
 
   const nextHash = `#section/${sec.id}`;
   if (window.location.hash !== nextHash && window.history && window.history.pushState) {
@@ -1565,7 +1664,7 @@ function closeAccountSectionView() {
   activeAccountSectionId = "";
   accountSectionView.hidden = true;
   document.body.classList.remove("is-section-page-active");
-  document.querySelectorAll(".dropdown-section-btn").forEach((btn) => {
+  document.querySelectorAll(".dropdown-section-btn, .explore-section-btn").forEach((btn) => {
     btn.classList.remove("is-active");
   });
 }
