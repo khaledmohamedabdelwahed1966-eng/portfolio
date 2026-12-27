@@ -8,8 +8,8 @@
     content="Accounting Training Academy — منصة خالد عبد الواحد للتدريب والتطوير المحاسبي — Learn Accounting • Practice • Develop • Succeed. Financial Accountant, Accounting Trainer, and practical accounting resources." />
   <meta name="author" content="Khaled Abd Elwahed" />
   <title>Accounting Training Academy | منصة خالد عبد الواحد للتدريب والتطوير المحاسبي</title>
-  <link rel="icon" type="image/jpeg" href="images/site-logo.jpg" />
-  <link rel="apple-touch-icon" href="images/site-logo.jpg" />
+  <link rel="icon" type="image/jpeg" href="images/site-logo.jpg?v=3" />
+  <link rel="apple-touch-icon" href="images/site-logo.jpg?v=3" />
 
   <!-- Google Fonts: Inter, Poppins (Latin) & Cairo (Arabic readability) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -28,13 +28,26 @@
   <!-- ==================== HEADER & NAVIGATION ==================== -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="#home" class="brand" aria-label="Accounting Training Academy - Home">
-        <img src="images/site-logo.jpg" alt="KAE — Khaled Abd Elwahed Logo" class="brand-logo-img" />
-        <span class="brand-text">
-          <span class="brand-name">Accounting Training Academy</span>
-          <span class="brand-role" lang="ar" dir="rtl">منصة خالد عبد الواحد للتدريب المحاسبي</span>
-        </span>
-      </a>
+      <div class="header-brand-group">
+        <a href="#home" class="brand" aria-label="Accounting Training Academy - Home">
+          <img src="images/site-logo.jpg?v=3" alt="Khaled Abd Elwahed — Official Logo" class="brand-logo-img" />
+          <span class="brand-text">
+            <span class="brand-name">Accounting Training Academy</span>
+            <span class="brand-role" lang="ar" dir="rtl">منصة خالد عبد الواحد للتدريب المحاسبي</span>
+          </span>
+        </a>
+
+        <button type="button" class="explore-sections-trigger" id="explore-sections-header-btn" aria-expanded="false"
+          aria-controls="explore-sections-panel" lang="ar" dir="rtl">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+          </svg>
+          <span data-i18n="btn_explore_sections">استكشف الاقسام</span>
+        </button>
+      </div>
 
       <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
         <ul class="nav-list">
@@ -52,38 +65,22 @@
               </svg>
             </button>
             <ul class="nav-dropdown-menu" id="accounts-dropdown-menu" role="menu">
-              <li><button type="button" class="dropdown-section-btn" data-account-section="financial-accounting">1.
-                  Financial Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="intermediate-accounting">2.
-                  Intermediate Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="advanced-accounting">3.
-                  Advanced Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="tax-accounting">4. Tax
-                  Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="specialized-accounting">5.
-                  Specialized Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-jobs">6.
-                  Accounting Jobs</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-interviews">7.
-                  Accounting Interviews</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="finance-and-accounting">8.
-                  Finance and Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-systems">9.
-                  Accounting Systems</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-dictionaries">10.
-                  Accounting Dictionaries</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="auditing">11.
-                  Auditing</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="chartered-accountant">12.
-                  Chartered Accountant</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-books">13.
-                  Accounting Books</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="newly-graduated-library">14.
-                  Library for Newly Graduated Accountants</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="various-files">15. Various
-                  Files</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="visitors-files">16. Files for
-                  website Visitors</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="financial-accounting"><span class="sec-title-en">1. Financial Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسبة المالية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="intermediate-accounting"><span class="sec-title-en">2. Intermediate Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسبة المتوسطة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="advanced-accounting"><span class="sec-title-en">3. Advanced Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسبة المتقدمة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="tax-accounting"><span class="sec-title-en">4. Tax Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسبة الضريبية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="specialized-accounting"><span class="sec-title-en">5. Specialized Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسبة المتخصصة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-jobs"><span class="sec-title-en">6. Accounting Jobs</span><span class="sec-title-ar" lang="ar" dir="rtl">وظائف المحاسبة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-interviews"><span class="sec-title-en">7. Accounting Interviews</span><span class="sec-title-ar" lang="ar" dir="rtl">مقابلات العمل المحاسبية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="finance-and-accounting"><span class="sec-title-en">8. Finance and Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">التمويل والمحاسبة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-systems"><span class="sec-title-en">9. Accounting Systems</span><span class="sec-title-ar" lang="ar" dir="rtl">النظم المحاسبية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-dictionaries"><span class="sec-title-en">10. Accounting Dictionaries</span><span class="sec-title-ar" lang="ar" dir="rtl">القواميس والمعاجم المحاسبية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="auditing"><span class="sec-title-en">11. Auditing</span><span class="sec-title-ar" lang="ar" dir="rtl">المراجعة والتدقيق</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="chartered-accountant"><span class="sec-title-en">12. Chartered Accountant</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسب القانوني المعتمد</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-books"><span class="sec-title-en">13. Accounting Books</span><span class="sec-title-ar" lang="ar" dir="rtl">الكتب والمراجع المحاسبية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="newly-graduated-library"><span class="sec-title-en">14. Library for Newly Graduated Accountants</span><span class="sec-title-ar" lang="ar" dir="rtl">مكتبة المحاسبين حديثي التخرج</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="various-files"><span class="sec-title-en">15. Various Files</span><span class="sec-title-ar" lang="ar" dir="rtl">ملفات متنوعة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="visitors-files"><span class="sec-title-en">16. Files for website Visitors</span><span class="sec-title-ar" lang="ar" dir="rtl">ملفات زوار الموقع</span></button></li>
             </ul>
           </li>
           <li><a href="#resources" class="nav-link" data-i18n="nav_media">مكتبة الوسائط</a></li>
@@ -158,38 +155,22 @@
               </svg>
             </button>
             <ul class="mobile-dropdown-list" id="mobile-accounts-list" hidden>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="financial-accounting">1.
-                  Financial Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="intermediate-accounting">2.
-                  Intermediate Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="advanced-accounting">3.
-                  Advanced Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="tax-accounting">4. Tax
-                  Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="specialized-accounting">5.
-                  Specialized Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-jobs">6.
-                  Accounting Jobs</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-interviews">7.
-                  Accounting Interviews</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="finance-and-accounting">8.
-                  Finance and Accounting</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-systems">9.
-                  Accounting Systems</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-dictionaries">10.
-                  Accounting Dictionaries</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="auditing">11.
-                  Auditing</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="chartered-accountant">12.
-                  Chartered Accountant</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-books">13.
-                  Accounting Books</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="newly-graduated-library">14.
-                  Library for Newly Graduated Accountants</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="various-files">15. Various
-                  Files</button></li>
-              <li><button type="button" class="dropdown-section-btn" data-account-section="visitors-files">16. Files for
-                  website Visitors</button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="financial-accounting"><span class="sec-title-en">1. Financial Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسبة المالية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="intermediate-accounting"><span class="sec-title-en">2. Intermediate Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسبة المتوسطة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="advanced-accounting"><span class="sec-title-en">3. Advanced Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسبة المتقدمة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="tax-accounting"><span class="sec-title-en">4. Tax Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسبة الضريبية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="specialized-accounting"><span class="sec-title-en">5. Specialized Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسبة المتخصصة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-jobs"><span class="sec-title-en">6. Accounting Jobs</span><span class="sec-title-ar" lang="ar" dir="rtl">وظائف المحاسبة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-interviews"><span class="sec-title-en">7. Accounting Interviews</span><span class="sec-title-ar" lang="ar" dir="rtl">مقابلات العمل المحاسبية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="finance-and-accounting"><span class="sec-title-en">8. Finance and Accounting</span><span class="sec-title-ar" lang="ar" dir="rtl">التمويل والمحاسبة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-systems"><span class="sec-title-en">9. Accounting Systems</span><span class="sec-title-ar" lang="ar" dir="rtl">النظم المحاسبية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-dictionaries"><span class="sec-title-en">10. Accounting Dictionaries</span><span class="sec-title-ar" lang="ar" dir="rtl">القواميس والمعاجم المحاسبية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="auditing"><span class="sec-title-en">11. Auditing</span><span class="sec-title-ar" lang="ar" dir="rtl">المراجعة والتدقيق</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="chartered-accountant"><span class="sec-title-en">12. Chartered Accountant</span><span class="sec-title-ar" lang="ar" dir="rtl">المحاسب القانوني المعتمد</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="accounting-books"><span class="sec-title-en">13. Accounting Books</span><span class="sec-title-ar" lang="ar" dir="rtl">الكتب والمراجع المحاسبية</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="newly-graduated-library"><span class="sec-title-en">14. Library for Newly Graduated Accountants</span><span class="sec-title-ar" lang="ar" dir="rtl">مكتبة المحاسبين حديثي التخرج</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="various-files"><span class="sec-title-en">15. Various Files</span><span class="sec-title-ar" lang="ar" dir="rtl">ملفات متنوعة</span></button></li>
+              <li><button type="button" class="dropdown-section-btn" data-account-section="visitors-files"><span class="sec-title-en">16. Files for website Visitors</span><span class="sec-title-ar" lang="ar" dir="rtl">ملفات زوار الموقع</span></button></li>
             </ul>
           </li>
           <li><a href="#resources" class="mobile-nav-link" data-i18n="nav_media">مكتبة الوسائط</a></li>
@@ -200,6 +181,26 @@
       </nav>
     </div>
   </header>
+
+  <!-- Explore 16 Sections Overlay / Panel (Desktop 2-Column Dropdown + Mobile Full-Screen Menu) -->
+  <div class="explore-sections-backdrop" id="explore-sections-backdrop" hidden></div>
+  <div class="explore-sections-panel" id="explore-sections-panel" hidden role="dialog" aria-modal="true"
+    aria-labelledby="explore-panel-title">
+    <div class="explore-panel-header">
+      <div class="explore-panel-title-wrap">
+        <h2 class="explore-panel-title" id="explore-panel-title" lang="ar" dir="rtl">استكشف الاقسام العلمية (16 قسماً)</h2>
+        <p class="explore-panel-subtitle">Financial Accounting and Auditing Accounts</p>
+      </div>
+      <button type="button" class="explore-sections-close" id="explore-sections-close" aria-label="إغلاق قائمة الأقسام">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+        <span data-i18n="btn_close_menu">إغلاق</span>
+      </button>
+    </div>
+    <div class="explore-sections-grid" id="explore-sections-grid"></div>
+  </div>
 
   <main id="main-content">
     <!-- ==================== DEDICATED PDF SECTION PAGE (16 ACCOUNTS DROPDOWN) ==================== -->
@@ -319,7 +320,7 @@
           </div>
 
           <figure class="hero-brand-logo">
-            <img src="images/site-logo.jpg" alt="KAE — Khaled Abd Elwahed Official Logo" />
+            <img src="images/site-logo.jpg?v=3" alt="Khaled Abd Elwahed — Official Logo" />
           </figure>
 
           <div class="hero-academy-badge">
@@ -349,6 +350,16 @@
           </p>
 
           <div class="hero-actions">
+            <button type="button" class="btn explore-sections-hero-btn" id="explore-sections-hero-btn"
+              aria-expanded="false" aria-controls="explore-sections-panel" lang="ar" dir="rtl">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+              </svg>
+              <span data-i18n="btn_explore_sections">استكشف الاقسام</span>
+            </button>
             <a href="#projects" class="btn btn-primary">
               Explore My Portfolio
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -1681,7 +1692,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="images/site-logo.jpg" alt="KAE — Khaled Abd Elwahed Logo" class="footer-logo-img" />
+        <img src="images/site-logo.jpg?v=3" alt="Khaled Abd Elwahed — Official Logo" class="footer-logo-img" />
         <div>
           <p class="footer-name">Accounting Training Academy</p>
           <p class="footer-role">
