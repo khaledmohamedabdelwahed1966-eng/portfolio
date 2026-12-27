@@ -912,8 +912,8 @@ textarea {
   border-radius: var(--radius-md);
   border: 1px solid var(--border-gold);
   background: var(--bg-secondary);
-  aspect-ratio: 6 / 7;
-  max-height: 360px;
+  aspect-ratio: 1 / 1;
+  max-height: 380px;
   width: 100%;
 }
 
@@ -1008,7 +1008,7 @@ textarea {
   border-radius: var(--radius-md);
   background-color: var(--bg-secondary);
   border: 1px solid var(--border-gold);
-  aspect-ratio: 6 / 7;
+  aspect-ratio: 1 / 1;
   width: 100%;
 }
 
