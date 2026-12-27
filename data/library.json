@@ -2,6 +2,23 @@
   "customFolders": [],
   "items": [
     {
+      "id": "pdf-bd261a69-8f98-4b72-93ab-479eef39ed62",
+      "title": "أصول المحاسبة المالية",
+      "description": "",
+      "sectionGroup": "accounts_pdf",
+      "sectionId": "financial-accounting",
+      "fileType": "pdf",
+      "fileName": "أصول المحاسبة المالية.pdf",
+      "fileSize": 6306290,
+      "mimeType": "application/pdf",
+      "downloadUrl": "uploads/accounts_pdf/financial-accounting/1798380961932-1-أصول_المحاسبة_المالية.pdf",
+      "storagePath": "uploads/accounts_pdf/financial-accounting/1798380961932-1-أصول_المحاسبة_المالية.pdf",
+      "youtubeUrl": "",
+      "sourceKind": "upload",
+      "createdAt": "2026-12-27T14:16:19.208Z",
+      "updatedAt": "2026-12-27T14:16:19.208Z"
+    },
+    {
       "id": "pdf-52eb4c1f-c38c-48dd-ad0a-700ef2627e9e",
       "title": "مبادئ المحاسبة و التقرير المالي",
       "description": "",
