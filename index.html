@@ -1235,6 +1235,9 @@
             <button type="button" class="btn btn-secondary btn-sm" id="owner-migrate-local-btn">
               نقل الملفات المحلية القديمة
             </button>
+            <a href="#owner-inquiries-panel" class="btn btn-primary btn-sm" data-i18n="btn_owner_reply_shortcut">
+              الرد على رسائل الزوار
+            </a>
             <button type="button" class="btn btn-danger btn-sm owner-logout-trigger" id="owner-logout-btn">
               تسجيل خروج المالك
             </button>
@@ -1818,6 +1821,10 @@
                 <div>
                   <h4 data-i18n="receipt_title">تم تجهيز رسالتك وفتح نافذة الإرسال!</h4>
                   <p data-i18n="receipt_sub">إذا لم تفتح النافذة تلقائياً في متصفحك، يمكنك الإرسال أو النسخ مباشرة من الأزرار التالية:</p>
+                  <div class="receipt-ref-row">
+                    <span data-i18n="receipt_ref_label">رقم متابعة الرد:</span>
+                    <code id="receipt-ref-badge" dir="ltr"></code>
+                  </div>
                 </div>
               </div>
               <pre class="receipt-preview" id="contact-receipt-preview"></pre>
@@ -1839,6 +1846,135 @@
               </div>
             </div>
           </div>
+        </div>
+
+        <!-- Visitor Auto-Reply Notification + Lookup + Published Replies Board -->
+        <div class="visitor-replies-board reveal" id="visitor-replies-board">
+          <!-- Automatically shown when a reply matches any Ref Code sent from this browser -->
+          <div class="my-reply-alert" id="visitor-my-reply-alert" hidden>
+            <div class="my-reply-alert-head">
+              <strong data-i18n="my_reply_alert_title">وصلَك رد جديد من الأستاذ / خالد عبد الواحد على رسالتك!</strong>
+              <span class="contact-live-badge" id="my-reply-count-pill"></span>
+            </div>
+            <div class="my-reply-items" id="visitor-my-reply-items"></div>
+          </div>
+
+          <div class="replies-board-header">
+            <div>
+              <h3 data-i18n="replies_board_title">لوحة الردود والاستشارات ومتابعة رسالتك</h3>
+              <p class="replies-board-sub" data-i18n="replies_board_sub">
+                تظهر هنا الردود الرسمية للأستاذ خالد عبد الواحد على استفسارات الزوار، كما يمكنك متابعة الرد برقم المتابعة عند فتح الموقع من أي جهاز.
+              </p>
+            </div>
+            <form class="lookup-bar" id="lookup-inquiry-form">
+              <input type="text" id="lookup-ref-input" placeholder="أدخل رقم المتابعة (مثال: KAE-XXXXXX)"
+                data-i18n-placeholder="ph_lookup_ref" dir="ltr" />
+              <button type="submit" class="btn btn-primary btn-sm" id="lookup-inquiry-btn" data-i18n="btn_lookup_reply">
+                عرض الرد
+              </button>
+            </form>
+          </div>
+
+          <div id="lookup-inquiry-result" class="lookup-result-wrap" hidden></div>
+
+          <div class="replies-public-toolbar">
+            <h4 data-i18n="public_replies_heading">الاستشارات والردود المنشورة للجميع</h4>
+            <input type="search" id="public-replies-search" class="folder-search-input"
+              placeholder="ابحث في الأسئلة والردود المنشورة..." data-i18n-placeholder="ph_search_replies" />
+          </div>
+          <div class="replies-qa-grid" id="public-replies-list"></div>
+        </div>
+
+        <!-- Owner-Only Visitor Replies Manager (Authenticated via GitHub Token) -->
+        <div class="owner-inquiries-panel owner-only reveal" id="owner-inquiries-panel" hidden>
+          <div class="owner-inquiries-head">
+            <div>
+              <span class="owner-active-pill" data-i18n="owner_inq_pill">إدارة الرد على رسائل الزوار (خاص بالمالك فقط)</span>
+              <h3 data-i18n="owner_inq_title">اكتب ردك على رسالة الزائر ليظهر له عند فتح الموقع</h3>
+              <p class="owner-status-note" data-i18n="owner_inq_note">
+                بعد قراءة رسالة الزائر على واتساب أو البريد، يمكنك لصقها بضغطة واحدة ثم كتابة ردك ونشره إما للجميع أو برقم المتابعة الخاص بالزائر فقط.
+              </p>
+            </div>
+            <div class="owner-inq-tools">
+              <button type="button" class="btn btn-secondary btn-sm" id="owner-paste-parse-btn" data-i18n="btn_parse_wa">
+                تعبئة تلقائية من الرسالة المنسوخة
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" id="owner-toggle-paste-box" data-i18n="btn_manual_paste_box">
+                لصق نص الرسالة يدوياً
+              </button>
+            </div>
+          </div>
+
+          <div class="owner-raw-paste-wrap" id="owner-raw-paste-wrap" hidden>
+            <textarea id="owner-raw-paste-input" rows="3"
+              placeholder="الصق هنا نص رسالة واتساب أو البريد التي وصلتك ثم اضغط استخراج البيانات..."
+              data-i18n-placeholder="ph_raw_paste"></textarea>
+            <button type="button" class="btn btn-primary btn-sm" id="owner-extract-paste-btn" data-i18n="btn_extract_paste">
+              استخراج البيانات للحقول
+            </button>
+          </div>
+
+          <form class="contact-form owner-inquiry-form" id="owner-inquiry-form">
+            <input type="hidden" id="owner-inq-edit-id" value="" />
+            <div class="contact-form-row">
+              <div class="form-group">
+                <label for="owner-inq-ref" data-i18n="lbl_inq_ref">رقم متابعة الزائر (Ref Code)</label>
+                <div class="ref-input-row">
+                  <input type="text" id="owner-inq-ref" placeholder="KAE-XXXXXX" dir="ltr" required />
+                  <button type="button" class="btn btn-secondary btn-sm" id="owner-inq-gen-ref" data-i18n="btn_gen_ref">
+                    توليد رقم
+                  </button>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="owner-inq-name" data-i18n="lbl_inq_name">اسم الزائر / السائل</label>
+                <input type="text" id="owner-inq-name" placeholder="مثال: أ. محمد علي"
+                  data-i18n-placeholder="ph_inq_name" required />
+              </div>
+            </div>
+
+            <div class="contact-form-row">
+              <div class="form-group">
+                <label for="owner-inq-topic" data-i18n="lbl_inq_topic">موضوع الاستفسار</label>
+                <input type="text" id="owner-inq-topic" placeholder="استشارة محاسبية / طلب مادة علمية"
+                  data-i18n-placeholder="ph_inq_topic" required />
+              </div>
+              <div class="form-group">
+                <label for="owner-inq-visibility" data-i18n="lbl_inq_visibility">نطاق ظهور الرد على الموقع</label>
+                <select id="owner-inq-visibility">
+                  <option value="public" data-i18n="opt_vis_public">عام (يظهر في لوحة الردود للجميع + إشعار الزائر)</option>
+                  <option value="private" data-i18n="opt_vis_private">خاص بالزائر (يظهر لصاحب رقم المتابعة فقط)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="owner-inq-question" data-i18n="lbl_inq_question">نص سؤال / رسالة الزائر</label>
+              <textarea id="owner-inq-question" rows="2" placeholder="اكتب ملخص رسالة أو سؤال الزائر هنا..."
+                data-i18n-placeholder="ph_inq_question" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="owner-inq-reply" data-i18n="lbl_inq_reply">رد المالك (الأستاذ / خالد عبد الواحد)</label>
+              <textarea id="owner-inq-reply" rows="3" placeholder="اكتب ردك التفصيلي ليظهر للزائر عند فتح الموقع..."
+                data-i18n-placeholder="ph_inq_reply" required></textarea>
+            </div>
+
+            <div class="contact-submit-row">
+              <button type="submit" class="btn btn-primary" id="owner-inq-submit" data-i18n="btn_publish_reply">
+                حفظ ونشر الرد للزائر على الموقع
+              </button>
+              <button type="button" class="btn btn-secondary" id="owner-inq-cancel" hidden data-i18n="btn_cancel_edit_reply">
+                إلغاء التعديل
+              </button>
+            </div>
+            <p class="form-feedback" id="owner-inq-feedback" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="owner-inquiries-saved-head">
+            <h4 data-i18n="owner_saved_replies_title">سجل الردود المنشورة (تعديل / حذف)</h4>
+          </div>
+          <div class="owner-inquiries-list" id="owner-inquiries-list"></div>
         </div>
       </div>
     </section>
