@@ -151,6 +151,38 @@ const I18N_UI = {
     float_email: "مراسلة عبر البريد الإلكتروني",
     float_form: "نموذج الاستفسار السريع",
     float_quick_toggle: "المزيد",
+    btn_owner_reply_shortcut: "الرد على رسائل الزوار",
+    receipt_ref_label: "رقم متابعة الرد:",
+    my_reply_alert_title: "وصلَك رد جديد من الأستاذ / خالد عبد الواحد على رسالتك!",
+    replies_board_title: "لوحة الردود والاستشارات ومتابعة رسالتك",
+    replies_board_sub: "تظهر هنا الردود الرسمية للأستاذ خالد عبد الواحد على استفسارات الزوار، كما يمكنك متابعة الرد برقم المتابعة عند فتح الموقع من أي جهاز.",
+    ph_lookup_ref: "أدخل رقم المتابعة (مثال: KAE-XXXXXX)",
+    btn_lookup_reply: "عرض الرد",
+    public_replies_heading: "الاستشارات والردود المنشورة للجميع",
+    ph_search_replies: "ابحث في الأسئلة والردود المنشورة...",
+    owner_inq_pill: "إدارة الرد على رسائل الزوار (خاص بالمالك فقط)",
+    owner_inq_title: "اكتب ردك على رسالة الزائر ليظهر له عند فتح الموقع",
+    owner_inq_note: "بعد قراءة رسالة الزائر على واتساب أو البريد، يمكنك لصقها بضغطة واحدة ثم كتابة ردك ونشره إما للجميع أو برقم المتابعة الخاص بالزائر فقط.",
+    btn_parse_wa: "تعبئة تلقائية من الرسالة المنسوخة",
+    btn_manual_paste_box: "لصق نص الرسالة يدوياً",
+    ph_raw_paste: "الصق هنا نص رسالة واتساب أو البريد التي وصلتك ثم اضغط استخراج البيانات...",
+    btn_extract_paste: "استخراج البيانات للحقول",
+    lbl_inq_ref: "رقم متابعة الزائر (Ref Code)",
+    btn_gen_ref: "توليد رقم",
+    lbl_inq_name: "اسم الزائر / السائل",
+    ph_inq_name: "مثال: أ. محمد علي",
+    lbl_inq_topic: "موضوع الاستفسار",
+    ph_inq_topic: "استشارة محاسبية / طلب مادة علمية",
+    lbl_inq_visibility: "نطاق ظهور الرد على الموقع",
+    opt_vis_public: "عام (يظهر في لوحة الردود للجميع + إشعار الزائر)",
+    opt_vis_private: "خاص بالزائر (يظهر لصاحب رقم المتابعة فقط)",
+    lbl_inq_question: "نص سؤال / رسالة الزائر",
+    ph_inq_question: "اكتب ملخص رسالة أو سؤال الزائر هنا...",
+    lbl_inq_reply: "رد المالك (الأستاذ / خالد عبد الواحد)",
+    ph_inq_reply: "اكتب ردك التفصيلي ليظهر للزائر عند فتح الموقع...",
+    btn_publish_reply: "حفظ ونشر الرد للزائر على الموقع",
+    btn_cancel_edit_reply: "إلغاء التعديل",
+    owner_saved_replies_title: "سجل الردود المنشورة (تعديل / حذف)",
   },
   en: {
     nav_home: "Home",
@@ -225,6 +257,38 @@ const I18N_UI = {
     float_email: "Email Us Directly",
     float_form: "Quick Message Form",
     float_quick_toggle: "More",
+    btn_owner_reply_shortcut: "Reply to Visitor Messages",
+    receipt_ref_label: "Reply Tracking Code:",
+    my_reply_alert_title: "New Reply from Khaled Abd Elwahed to your message!",
+    replies_board_title: "Official Replies Board & Message Tracking",
+    replies_board_sub: "Official answers from Khaled Abd Elwahed appear here for visitors, or track your personal reply with your Ref Code from any device.",
+    ph_lookup_ref: "Enter Tracking Code (e.g. KAE-XXXXXX)",
+    btn_lookup_reply: "View Reply",
+    public_replies_heading: "Published Answers & Inquiries",
+    ph_search_replies: "Search published questions & replies...",
+    owner_inq_pill: "Owner Visitor Reply Manager (Owner Only)",
+    owner_inq_title: "Write & Publish Replies to Visitor Inquiries",
+    owner_inq_note: "After reading a visitor message via WhatsApp or Email, paste it in one click, write your reply, and publish it publicly or privately by Ref Code.",
+    btn_parse_wa: "Auto-Fill from Copied Message",
+    btn_manual_paste_box: "Paste Message Manually",
+    ph_raw_paste: "Paste the received WhatsApp or Email message here then click Extract...",
+    btn_extract_paste: "Extract Fields",
+    lbl_inq_ref: "Visitor Tracking Code (Ref Code)",
+    btn_gen_ref: "Generate",
+    lbl_inq_name: "Visitor Name",
+    ph_inq_name: "e.g. Mohamed Ali",
+    lbl_inq_topic: "Inquiry Topic",
+    ph_inq_topic: "Accounting inquiry / PDF request",
+    lbl_inq_visibility: "Reply Visibility",
+    opt_vis_public: "Public (Visible on Replies Board + notifies sender)",
+    opt_vis_private: "Private (Visible only to matching Ref Code)",
+    lbl_inq_question: "Visitor Question / Message",
+    ph_inq_question: "Summarize the visitor question here...",
+    lbl_inq_reply: "Owner Reply (Khaled Abd Elwahed)",
+    ph_inq_reply: "Write your detailed reply so the visitor sees it on the site...",
+    btn_publish_reply: "Save & Publish Reply to Website",
+    btn_cancel_edit_reply: "Cancel Edit",
+    owner_saved_replies_title: "Published Replies History (Edit / Delete)",
   },
 };
 
@@ -938,6 +1002,7 @@ let ownerAuthenticated = false;
 
 let cloudItems = [...FALLBACK_BUILTIN_ITEMS];
 let customFolders = [];
+let cloudInquiries = [];
 const sessionPreviewUrls = new Map();
 
 let activeDocFilter = "all";
@@ -1168,6 +1233,7 @@ async function saveLibraryJsonToGitHub(commitMessage) {
   const payload = {
     customFolders,
     items: cloudItems,
+    inquiries: cloudInquiries,
   };
   const base64 = utf8ToBase64(JSON.stringify(payload, null, 2));
   await putFileToGitHub(LIBRARY_DATA_PATH, base64, commitMessage || "Update library catalog");
@@ -1189,6 +1255,7 @@ async function refreshCloudData() {
         if (Array.isArray(data.customFolders)) {
           customFolders = data.customFolders.map((f) => ({ ...f, isBuiltIn: false }));
         }
+        cloudInquiries = Array.isArray(data.inquiries) ? data.inquiries : [];
         renderAllViews();
         return;
       }
@@ -1201,6 +1268,7 @@ async function refreshCloudData() {
         if (Array.isArray(data.customFolders)) {
           customFolders = data.customFolders.map((f) => ({ ...f, isBuiltIn: false }));
         }
+        cloudInquiries = Array.isArray(data.inquiries) ? data.inquiries : [];
       }
     }
   } catch (err) {
@@ -2515,6 +2583,12 @@ function renderAllViews() {
   renderPhotos();
   renderVideos();
   renderFolderModalContents();
+  if (typeof renderVisitorRepliesBoard === "function") {
+    renderVisitorRepliesBoard();
+  }
+  if (typeof renderOwnerInquiriesList === "function") {
+    renderOwnerInquiriesList();
+  }
   if (membersModal && !membersModal.hidden) {
     buildMembersDirectory();
   }
@@ -3612,10 +3686,450 @@ const receiptCopyBtn = document.getElementById("receipt-copy-btn");
 const receiptResetBtn = document.getElementById("receipt-reset-btn");
 const floatQuickToggle = document.getElementById("float-quick-toggle");
 const floatQuickMenu = document.getElementById("float-quick-menu");
+const receiptRefBadge = document.getElementById("receipt-ref-badge");
+
+const visitorMyReplyAlert = document.getElementById("visitor-my-reply-alert");
+const visitorMyReplyItems = document.getElementById("visitor-my-reply-items");
+const myReplyCountPill = document.getElementById("my-reply-count-pill");
+const lookupInquiryForm = document.getElementById("lookup-inquiry-form");
+const lookupRefInput = document.getElementById("lookup-ref-input");
+const lookupInquiryResult = document.getElementById("lookup-inquiry-result");
+const publicRepliesSearch = document.getElementById("public-replies-search");
+const publicRepliesList = document.getElementById("public-replies-list");
+
+const ownerInquiryForm = document.getElementById("owner-inquiry-form");
+const ownerInqEditId = document.getElementById("owner-inq-edit-id");
+const ownerInqRef = document.getElementById("owner-inq-ref");
+const ownerInqGenRef = document.getElementById("owner-inq-gen-ref");
+const ownerInqName = document.getElementById("owner-inq-name");
+const ownerInqTopic = document.getElementById("owner-inq-topic");
+const ownerInqVisibility = document.getElementById("owner-inq-visibility");
+const ownerInqQuestion = document.getElementById("owner-inq-question");
+const ownerInqReply = document.getElementById("owner-inq-reply");
+const ownerInqSubmit = document.getElementById("owner-inq-submit");
+const ownerInqCancel = document.getElementById("owner-inq-cancel");
+const ownerInqFeedback = document.getElementById("owner-inq-feedback");
+const ownerInquiriesList = document.getElementById("owner-inquiries-list");
+const ownerPasteParseBtn = document.getElementById("owner-paste-parse-btn");
+const ownerTogglePasteBox = document.getElementById("owner-toggle-paste-box");
+const ownerRawPasteWrap = document.getElementById("owner-raw-paste-wrap");
+const ownerRawPasteInput = document.getElementById("owner-raw-paste-input");
+const ownerExtractPasteBtn = document.getElementById("owner-extract-paste-btn");
 
 const OWNER_WHATSAPP_INTL = "201001128864";
 const OWNER_EMAIL_ADDR = "khaledmohamedabdelwahed1966@gmail.com";
+const VISITOR_REFS_KEY = "ata-visitor-ref-codes";
 let lastFormattedMessage = "";
+let activeDraftRefCode = "";
+
+function generateInquiryRefCode() {
+  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+  let code = "";
+  for (let i = 0; i < 6; i += 1) {
+    code += chars[Math.floor(Math.random() * chars.length)];
+  }
+  return `KAE-${code}`;
+}
+
+function getVisitorSavedRefs() {
+  try {
+    const raw = window.localStorage.getItem(VISITOR_REFS_KEY);
+    const parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (_) {
+    return [];
+  }
+}
+
+function saveVisitorRefCode(refCode) {
+  const normalized = String(refCode || "").trim().toUpperCase();
+  if (!normalized) return;
+  try {
+    const existing = getVisitorSavedRefs().filter((c) => c !== normalized);
+    existing.unshift(normalized);
+    window.localStorage.setItem(VISITOR_REFS_KEY, JSON.stringify(existing.slice(0, 15)));
+  } catch (_) {
+    // Ignore storage limit
+  }
+}
+
+function formatInquiryDate(iso) {
+  if (!iso) return "";
+  try {
+    return new Date(iso).toLocaleDateString(currentLang === "ar" ? "ar-EG" : "en-US", {
+      year: "numeric",
+      month: "short",
+      day: "numeric",
+    });
+  } catch (_) {
+    return "";
+  }
+}
+
+function buildInquiryCardElement(entry, isHighlighted, showOwnerActions) {
+  const card = document.createElement("article");
+  card.className = `reply-qa-card${isHighlighted ? " is-highlighted" : ""}`;
+
+  const meta = document.createElement("div");
+  meta.className = "reply-qa-meta";
+
+  const leftInfo = document.createElement("span");
+  const topicText = entry.topic ? ` • ${entry.topic}` : "";
+  leftInfo.textContent = `${entry.visitorName || t("زائر كريم", "Visitor")}${topicText}`;
+
+  const rightGroup = document.createElement("span");
+  const refBadge = document.createElement("span");
+  refBadge.className = "reply-ref-pill";
+  refBadge.dir = "ltr";
+  refBadge.textContent = entry.refCode || "";
+  rightGroup.appendChild(refBadge);
+
+  const dateStr = formatInquiryDate(entry.repliedAt || entry.createdAt);
+  if (dateStr) {
+    const dateSpan = document.createElement("span");
+    dateSpan.textContent = ` • ${dateStr}`;
+    rightGroup.appendChild(dateSpan);
+  }
+  if (showOwnerActions && entry.visibility === "private") {
+    const privSpan = document.createElement("span");
+    privSpan.textContent = t(" (خاص برقم المتابعة)", " (Private)");
+    rightGroup.appendChild(privSpan);
+  }
+
+  meta.append(leftInfo, rightGroup);
+
+  const qBox = document.createElement("div");
+  qBox.className = "reply-question-box";
+  qBox.textContent = entry.question || "";
+
+  const aBox = document.createElement("div");
+  aBox.className = "reply-answer-box";
+  const aAuthor = document.createElement("span");
+  aAuthor.className = "reply-answer-author";
+  aAuthor.textContent = t("رد الأستاذ / خالد عبد الواحد:", "Reply by Khaled Abd Elwahed:");
+  const aText = document.createElement("span");
+  aText.textContent = entry.replyText || "";
+  aBox.append(aAuthor, aText);
+
+  card.append(meta, qBox, aBox);
+
+  if (showOwnerActions && ownerAuthenticated) {
+    const actions = document.createElement("div");
+    actions.className = "owner-card-actions";
+
+    const editBtn = document.createElement("button");
+    editBtn.type = "button";
+    editBtn.className = "btn btn-secondary btn-sm owner-inq-edit-btn";
+    editBtn.dataset.inqId = entry.id;
+    editBtn.textContent = t("تعديل الرد", "Edit Reply");
+
+    const delBtn = document.createElement("button");
+    delBtn.type = "button";
+    delBtn.className = "btn btn-danger btn-sm owner-inq-del-btn";
+    delBtn.dataset.inqId = entry.id;
+    delBtn.textContent = t("حذف", "Delete");
+
+    actions.append(editBtn, delBtn);
+    card.appendChild(actions);
+  }
+
+  return card;
+}
+
+function renderVisitorRepliesBoard() {
+  const savedRefs = getVisitorSavedRefs();
+  const matchedOwn = cloudInquiries.filter(
+    (inq) => inq.replyText && savedRefs.includes(String(inq.refCode || "").toUpperCase())
+  );
+
+  if (visitorMyReplyAlert && visitorMyReplyItems) {
+    visitorMyReplyItems.innerHTML = "";
+    if (matchedOwn.length > 0) {
+      visitorMyReplyAlert.hidden = false;
+      if (myReplyCountPill) {
+        myReplyCountPill.textContent = t(`${matchedOwn.length} رد`, `${matchedOwn.length} Reply`);
+      }
+      matchedOwn.forEach((inq) => {
+        visitorMyReplyItems.appendChild(buildInquiryCardElement(inq, true, false));
+      });
+    } else {
+      visitorMyReplyAlert.hidden = true;
+    }
+  }
+
+  if (publicRepliesList) {
+    const query = publicRepliesSearch ? publicRepliesSearch.value.trim().toLowerCase() : "";
+    const publicEntries = cloudInquiries.filter((inq) => {
+      if (inq.visibility === "private" || !inq.replyText) return false;
+      if (!query) return true;
+      return (
+        (inq.visitorName || "").toLowerCase().includes(query) ||
+        (inq.topic || "").toLowerCase().includes(query) ||
+        (inq.question || "").toLowerCase().includes(query) ||
+        (inq.replyText || "").toLowerCase().includes(query) ||
+        (inq.refCode || "").toLowerCase().includes(query)
+      );
+    });
+
+    publicRepliesList.innerHTML = "";
+    if (!publicEntries.length) {
+      const empty = document.createElement("div");
+      empty.className = "empty-grid-state";
+      empty.textContent = query
+        ? t("لا توجد ردود مطابقة لبحثك.", "No matching replies found.")
+        : t(
+            "سيتم نشر الاستشارات والردود الرسمية هنا فور إضافة المالك للردود.",
+            "Published inquiries and official owner replies will appear here."
+          );
+      publicRepliesList.appendChild(empty);
+    } else {
+      publicEntries.forEach((inq) => {
+        const isOwn = savedRefs.includes(String(inq.refCode || "").toUpperCase());
+        publicRepliesList.appendChild(buildInquiryCardElement(inq, isOwn, false));
+      });
+    }
+  }
+}
+
+function renderOwnerInquiriesList() {
+  if (!ownerInquiriesList) return;
+  ownerInquiriesList.innerHTML = "";
+  if (!ownerAuthenticated) return;
+
+  if (!cloudInquiries.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty-grid-state";
+    empty.textContent = t(
+      "لم يتم نشر أي ردود على رسائل الزوار بعد.",
+      "No published visitor replies yet."
+    );
+    ownerInquiriesList.appendChild(empty);
+    return;
+  }
+
+  cloudInquiries.forEach((inq) => {
+    ownerInquiriesList.appendChild(buildInquiryCardElement(inq, false, true));
+  });
+}
+
+function resetOwnerInquiryForm() {
+  if (!ownerInquiryForm) return;
+  ownerInquiryForm.reset();
+  if (ownerInqEditId) ownerInqEditId.value = "";
+  if (ownerInqCancel) ownerInqCancel.hidden = true;
+  if (ownerInqSubmit) {
+    ownerInqSubmit.textContent = t("حفظ ونشر الرد للزائر على الموقع", "Save & Publish Reply to Website");
+  }
+}
+
+function parseIncomingInquiryText(rawText) {
+  const text = String(rawText || "").trim();
+  if (!text) return false;
+
+  const refMatch = text.match(/KAE-[A-Z0-9]{4,10}/i);
+  const nameMatch = text.match(/(?:الاسم|Name)\s*:\s*([^\r\n]+)/i);
+  const topicMatch = text.match(/(?:الموضوع|Subject)\s*:\s*([^\r\n]+)/i);
+  const dividerIdx = text.indexOf("--------------------");
+  const questionBody =
+    dividerIdx !== -1 ? text.slice(dividerIdx + 20).trim() : text;
+
+  if (ownerInqRef) {
+    ownerInqRef.value = refMatch ? refMatch[0].toUpperCase() : ownerInqRef.value || generateInquiryRefCode();
+  }
+  if (ownerInqName && nameMatch) ownerInqName.value = nameMatch[1].trim();
+  if (ownerInqTopic && topicMatch) ownerInqTopic.value = topicMatch[1].trim();
+  if (ownerInqQuestion && questionBody) ownerInqQuestion.value = questionBody;
+  return true;
+}
+
+if (publicRepliesSearch) {
+  publicRepliesSearch.addEventListener("input", renderVisitorRepliesBoard);
+}
+
+if (lookupInquiryForm && lookupRefInput && lookupInquiryResult) {
+  lookupInquiryForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const code = lookupRefInput.value.trim().toUpperCase();
+    lookupInquiryResult.innerHTML = "";
+    if (!code) {
+      lookupInquiryResult.hidden = true;
+      return;
+    }
+    lookupInquiryResult.hidden = false;
+    const found = cloudInquiries.find(
+      (inq) => String(inq.refCode || "").toUpperCase() === code && inq.replyText
+    );
+    if (found) {
+      lookupInquiryResult.appendChild(buildInquiryCardElement(found, true, false));
+    } else {
+      const msg = document.createElement("div");
+      msg.className = "empty-grid-state";
+      msg.textContent = t(
+        `لم يُنشر رد بعد لرقم المتابعة (${code}). عند قيام الأستاذ خالد بنشر الرد سيظهر لك هنا تلقائياً.`,
+        `No published reply yet for (${code}). Once published by the owner, it will appear here automatically.`
+      );
+      lookupInquiryResult.appendChild(msg);
+    }
+  });
+}
+
+if (ownerInqGenRef && ownerInqRef) {
+  ownerInqGenRef.addEventListener("click", () => {
+    ownerInqRef.value = generateInquiryRefCode();
+  });
+}
+
+if (ownerTogglePasteBox && ownerRawPasteWrap) {
+  ownerTogglePasteBox.addEventListener("click", () => {
+    ownerRawPasteWrap.hidden = !ownerRawPasteWrap.hidden;
+  });
+}
+
+if (ownerExtractPasteBtn && ownerRawPasteInput && ownerInqFeedback) {
+  ownerExtractPasteBtn.addEventListener("click", () => {
+    const ok = parseIncomingInquiryText(ownerRawPasteInput.value);
+    ownerInqFeedback.className = `form-feedback ${ok ? "is-info" : "is-error"}`;
+    ownerInqFeedback.textContent = ok
+      ? t("تم استخراج بيانات رسالة الزائر بنجاح! اكتب ردك الآن ثم اضغط حفظ ونشر.", "Extracted visitor details! Write your reply and publish.")
+      : t("يرجى لصق نص الرسالة أولاً.", "Please paste message text first.");
+  });
+}
+
+if (ownerPasteParseBtn && ownerInqFeedback) {
+  ownerPasteParseBtn.addEventListener("click", async () => {
+    try {
+      const clip = navigator.clipboard && navigator.clipboard.readText ? await navigator.clipboard.readText() : "";
+      if (clip && parseIncomingInquiryText(clip)) {
+        ownerInqFeedback.className = "form-feedback is-info";
+        ownerInqFeedback.textContent = t(
+          "تم استخراج بيانات رسالة الزائر من الحافظة بنجاح!",
+          "Extracted visitor inquiry from clipboard!"
+        );
+        return;
+      }
+    } catch (_) {
+      // Clipboard read permission denied -> reveal manual paste textarea
+    }
+    if (ownerRawPasteWrap) ownerRawPasteWrap.hidden = false;
+    ownerInqFeedback.className = "form-feedback is-info";
+    ownerInqFeedback.textContent = t(
+      "الصق الرسالة داخل المربع الظاهر أدناه ثم اضغط «استخراج البيانات للحقول».",
+      "Paste the message into the box below and click Extract Fields."
+    );
+  });
+}
+
+if (ownerInqCancel) {
+  ownerInqCancel.addEventListener("click", resetOwnerInquiryForm);
+}
+
+if (ownerInquiryForm && ownerInqFeedback) {
+  ownerInquiryForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (!ownerAuthenticated || !githubToken) return;
+    ownerInqFeedback.className = "form-feedback";
+
+    const refCode = (ownerInqRef ? ownerInqRef.value.trim().toUpperCase() : "") || generateInquiryRefCode();
+    const visitorName = ownerInqName ? ownerInqName.value.trim() : "";
+    const topic = ownerInqTopic ? ownerInqTopic.value.trim() : "";
+    const visibility = ownerInqVisibility ? ownerInqVisibility.value : "public";
+    const question = ownerInqQuestion ? ownerInqQuestion.value.trim() : "";
+    const replyText = ownerInqReply ? ownerInqReply.value.trim() : "";
+
+    if (!visitorName || !topic || !question || !replyText) {
+      ownerInqFeedback.classList.add("is-error");
+      ownerInqFeedback.textContent = t(
+        "يرجى تعبئة اسم الزائر والموضوع ونص السؤال ونص الرد.",
+        "Please fill in visitor name, topic, question, and reply."
+      );
+      return;
+    }
+
+    if (ownerInqSubmit) ownerInqSubmit.disabled = true;
+    try {
+      const editId = ownerInqEditId ? ownerInqEditId.value.trim() : "";
+      const nowIso = new Date().toISOString();
+      if (editId) {
+        const idx = cloudInquiries.findIndex((i) => i.id === editId);
+        if (idx !== -1) {
+          cloudInquiries[idx] = {
+            ...cloudInquiries[idx],
+            refCode,
+            visitorName,
+            topic,
+            visibility,
+            question,
+            replyText,
+            repliedAt: nowIso,
+          };
+        }
+      } else {
+        cloudInquiries.unshift({
+          id: generateItemId("inq"),
+          refCode,
+          visitorName,
+          topic,
+          visibility,
+          question,
+          replyText,
+          createdAt: nowIso,
+          repliedAt: nowIso,
+        });
+      }
+
+      await saveLibraryJsonToGitHub(`Publish owner reply (${refCode})`);
+      resetOwnerInquiryForm();
+      renderVisitorRepliesBoard();
+      renderOwnerInquiriesList();
+      ownerInqFeedback.classList.add("is-info");
+      ownerInqFeedback.textContent = t(
+        `تم حفظ ونشر ردك بنجاح (${refCode})! سيظهر للزائر عند فتح الموقع خلال 30–60 ثانية.`,
+        `Reply published permanently (${refCode})! Visitors will see it within 30–60 seconds.`
+      );
+    } catch (err) {
+      ownerInqFeedback.classList.add("is-error");
+      ownerInqFeedback.textContent = err && err.message ? err.message : String(err);
+    } finally {
+      if (ownerInqSubmit) ownerInqSubmit.disabled = false;
+    }
+  });
+}
+
+if (ownerInquiriesList) {
+  ownerInquiriesList.addEventListener("click", async (event) => {
+    const editBtn = event.target.closest(".owner-inq-edit-btn");
+    if (editBtn) {
+      const entry = cloudInquiries.find((i) => i.id === editBtn.dataset.inqId);
+      if (!entry) return;
+      if (ownerInqEditId) ownerInqEditId.value = entry.id;
+      if (ownerInqRef) ownerInqRef.value = entry.refCode || "";
+      if (ownerInqName) ownerInqName.value = entry.visitorName || "";
+      if (ownerInqTopic) ownerInqTopic.value = entry.topic || "";
+      if (ownerInqVisibility) ownerInqVisibility.value = entry.visibility || "public";
+      if (ownerInqQuestion) ownerInqQuestion.value = entry.question || "";
+      if (ownerInqReply) ownerInqReply.value = entry.replyText || "";
+      if (ownerInqCancel) ownerInqCancel.hidden = false;
+      if (ownerInqSubmit) ownerInqSubmit.textContent = t("تحديث ونشر الرد", "Update Published Reply");
+      if (ownerInquiryForm) ownerInquiryForm.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+
+    const delBtn = event.target.closest(".owner-inq-del-btn");
+    if (delBtn) {
+      if (!ownerAuthenticated || !githubToken) return;
+      const inqId = delBtn.dataset.inqId;
+      const entry = cloudInquiries.find((i) => i.id === inqId);
+      if (!entry) return;
+      if (!window.confirm(t(`هل تريد حذف الرد (${entry.refCode}) نهائياً؟`, `Delete reply (${entry.refCode}) permanently?`))) {
+        return;
+      }
+      cloudInquiries = cloudInquiries.filter((i) => i.id !== inqId);
+      await saveLibraryJsonToGitHub(`Delete owner reply (${entry.refCode})`);
+      renderVisitorRepliesBoard();
+      renderOwnerInquiriesList();
+    }
+  });
+}
 
 async function copyTextSafe(text) {
   if (!text) return false;
@@ -3684,8 +4198,10 @@ function buildVisitorInquiryPayload() {
   const channelInput = contactForm.querySelector('input[name="sendChannel"]:checked');
   const channel = channelInput ? channelInput.value : "whatsapp";
 
+  if (!activeDraftRefCode) activeDraftRefCode = generateInquiryRefCode();
+  const refCode = activeDraftRefCode;
   const formattedText = [
-    t("📩 رسالة جديدة من منصة خالد عبد الواحد المحاسبية", "📩 New Message from Accounting Training Academy"),
+    t(`📩 رسالة جديدة من منصة خالد عبد الواحد المحاسبية [${refCode}]`, `📩 New Message from Accounting Training Academy [${refCode}]`),
     `${t("الاسم", "Name")}: ${fullName}`,
     phone ? `${t("الهاتف / واتساب", "Phone / WhatsApp")}: ${phone}` : null,
     `${t("البريد الإلكتروني", "Email")}: ${email}`,
@@ -3697,9 +4213,9 @@ function buildVisitorInquiryPayload() {
     .join("\n");
 
   const waUrl = `https://wa.me/${OWNER_WHATSAPP_INTL}?text=${encodeURIComponent(formattedText)}`;
-  const mailtoUrl = `mailto:${OWNER_EMAIL_ADDR}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(formattedText)}`;
+  const mailtoUrl = `mailto:${OWNER_EMAIL_ADDR}?subject=${encodeURIComponent(`[${refCode}] ${subject}`)}&body=${encodeURIComponent(formattedText)}`;
 
-  return { fullName, email, subject, message, channel, formattedText, waUrl, mailtoUrl };
+  return { refCode, fullName, email, subject, message, channel, formattedText, waUrl, mailtoUrl };
 }
 
 function validateVisitorInquiry(payload) {
@@ -3729,6 +4245,8 @@ if (contactCopyMsgBtn) {
   contactCopyMsgBtn.addEventListener("click", async () => {
     const payload = buildVisitorInquiryPayload();
     if (!validateVisitorInquiry(payload)) return;
+    saveVisitorRefCode(payload.refCode);
+    if (receiptRefBadge) receiptRefBadge.textContent = payload.refCode;
     const ok = await copyTextSafe(payload.formattedText);
     if (formFeedback) {
       formFeedback.className = "form-feedback is-info";
@@ -3746,6 +4264,8 @@ if (contactForm && formFeedback) {
     if (!validateVisitorInquiry(payload)) return;
 
     lastFormattedMessage = payload.formattedText;
+    saveVisitorRefCode(payload.refCode);
+    if (receiptRefBadge) receiptRefBadge.textContent = payload.refCode;
     if (contactReceiptPreview) contactReceiptPreview.textContent = payload.formattedText;
     if (receiptWaLink) receiptWaLink.href = payload.waUrl;
     if (receiptMailLink) receiptMailLink.href = payload.mailtoUrl;
@@ -3784,6 +4304,7 @@ if (receiptCopyBtn) {
 if (receiptResetBtn && contactForm) {
   receiptResetBtn.addEventListener("click", () => {
     contactForm.reset();
+    activeDraftRefCode = "";
     if (contactCharCount) contactCharCount.textContent = "0 / 1000";
     if (contactReceipt) contactReceipt.hidden = true;
     if (formFeedback) {
