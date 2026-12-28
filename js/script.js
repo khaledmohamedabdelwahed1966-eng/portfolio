@@ -1870,6 +1870,8 @@ document.addEventListener("click", (event) => {
   if (document.body.classList.contains("is-section-page-active")) {
     closeAccountSectionView();
   }
+  setExplorePanelOpen(false);
+  setMobileMenuOpen(false);
 
   const target = document.querySelector(hash);
   if (!target) return;
@@ -1897,6 +1899,8 @@ function syncHashRoute() {
   if (document.body.classList.contains("is-section-page-active")) {
     closeAccountSectionView();
   }
+  setExplorePanelOpen(false);
+  setMobileMenuOpen(false);
 }
 
 window.addEventListener("hashchange", syncHashRoute);
