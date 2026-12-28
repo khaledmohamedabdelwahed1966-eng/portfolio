@@ -51,7 +51,16 @@
 
       <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li><a href="#home" class="nav-link is-active" data-i18n="nav_home">الرئيسية</a></li>
+          <li>
+            <a href="#home" class="nav-link nav-home-link is-active" aria-label="العودة إلى الصفحة الرئيسية">
+              <svg class="home-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+                <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              </svg>
+              <span data-i18n="nav_home">الرئيسية</span>
+            </a>
+          </li>
           <li><a href="#about" class="nav-link" data-i18n="nav_about">من أنا</a></li>
           <li><a href="#skills" class="nav-link" data-i18n="nav_skills">المهارات</a></li>
           <li><a href="#training" class="nav-link" data-i18n="nav_training">التدريب</a></li>
@@ -126,6 +135,15 @@
       </nav>
 
       <div class="header-actions">
+        <a href="#home" class="header-home-icon-btn" id="header-home-btn" aria-label="العودة إلى الصفحة الرئيسية"
+          title="العودة إلى الصفحة الرئيسية / Home">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+            <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+          </svg>
+        </a>
+
         <button type="button" class="members-access-btn" id="open-members-portal"
           title="دخول الأعضاء — تصفح جميع الملفات والصور والفيديوهات">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
@@ -176,7 +194,16 @@
     <div class="mobile-menu" id="mobile-menu" hidden>
       <nav aria-label="Mobile Navigation">
         <ul class="mobile-nav-list">
-          <li><a href="#home" class="mobile-nav-link is-active" data-i18n="nav_home">الرئيسية</a></li>
+          <li>
+            <a href="#home" class="mobile-nav-link nav-home-link is-active">
+              <svg class="home-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+                <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              </svg>
+              <span data-i18n="nav_home">الرئيسية</span>
+            </a>
+          </li>
           <li><a href="#about" class="mobile-nav-link" data-i18n="nav_about">من أنا</a></li>
           <li><a href="#skills" class="mobile-nav-link" data-i18n="nav_skills">المهارات</a></li>
           <li><a href="#training" class="mobile-nav-link" data-i18n="nav_training">التدريب</a></li>
