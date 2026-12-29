@@ -84,6 +84,8 @@ const I18N_UI = {
     nav_skills: "المهارات",
     nav_training: "التدريب",
     nav_projects: "المشاريع",
+    nav_articles: "المقالات",
+    badge_new: "جديد",
     nav_media: "مكتبة الوسائط",
     nav_experience: "الخبرات",
     nav_services: "الخدمات",
@@ -152,6 +154,25 @@ const I18N_UI = {
     float_form: "نموذج الاستفسار السريع",
     float_quick_toggle: "المزيد",
     btn_owner_reply_shortcut: "الرد على رسائل الزوار",
+    btn_owner_articles_shortcut: "+ إضافة / إدارة المقالات",
+    articles_eyebrow: "مقالات ودراسات متخصصة",
+    articles_subtitle: "مقالات تطبيقية وبحثية متجددة في المحاسبة والمراجعة والمواد المالية والموضوعات العامة متاحة للقراءة والتحميل المباشر لجميع الزوار.",
+    owner_art_pill: "لوحة المالك: كتابة أو رفع مقالات (نص مباشر أو ملفات PDF متعددة)",
+    owner_art_note: "يمكنك كتابة مقال مباشرة داخل الموقع أو رفع ملف PDF واحد أو عدة ملفات معاً (ويُؤخذ العنوان تلقائياً من اسم الملف)، لتظهر للزوار على الكمبيوتر والهاتف.",
+    lbl_art_category: "قسم المقال *",
+    lbl_art_title: "عنوان المقال (يُؤخذ من اسم الملف تلقائياً عند رفع PDF)",
+    ph_art_title: "اكتب عنوان المقال أو اتركه فارغاً لاستخدام اسم ملف PDF",
+    lbl_art_body: "نص المقال أو ملخصه (مطلوب عند كتابة مقال بدون ملف PDF)",
+    ph_art_body: "اكتب محتوى المقال الكامل هنا أو أضف نبذة مختصرة للمقال المرفوع...",
+    lbl_art_pdf: "أو اختر ملف PDF واحد أو عدة ملفات PDF من جهازك",
+    btn_publish_article: "نشر المقال / رفع المقالات",
+    art_cat_all: "الكل",
+    art_cat_accounting: "المحاسبة",
+    art_cat_auditing: "المراجعة",
+    art_cat_financial: "المواد المالية",
+    art_cat_general: "عامة",
+    ph_art_search: "ابحث بعنوان المقال...",
+    btn_download_article: "تحميل المقال",
     receipt_ref_label: "رقم متابعة الرد:",
     my_reply_alert_title: "وصلَك رد جديد من الأستاذ / خالد عبد الواحد على رسالتك!",
     replies_board_title: "لوحة الردود والاستشارات ومتابعة رسالتك",
@@ -190,6 +211,8 @@ const I18N_UI = {
     nav_skills: "Skills",
     nav_training: "Training",
     nav_projects: "Projects",
+    nav_articles: "Articles",
+    badge_new: "NEW",
     nav_media: "Media Hub",
     nav_experience: "Experience",
     nav_services: "Services",
@@ -258,6 +281,25 @@ const I18N_UI = {
     float_form: "Quick Message Form",
     float_quick_toggle: "More",
     btn_owner_reply_shortcut: "Reply to Visitor Messages",
+    btn_owner_articles_shortcut: "+ Add / Manage Articles",
+    articles_eyebrow: "Specialized Articles & Studies",
+    articles_subtitle: "Practical and research articles in Accounting, Auditing, Financial Materials, and General topics — ready to read and download on any device.",
+    owner_art_pill: "Owner Panel: Write or Upload Articles (Text or Multiple PDFs)",
+    owner_art_note: "Write an article directly or upload one/multiple PDF files (title auto-extracted from filename) to publish immediately for all visitors.",
+    lbl_art_category: "Article Category *",
+    lbl_art_title: "Article Title (auto-set from PDF filename if omitted)",
+    ph_art_title: "Enter article title or leave blank for PDF filename",
+    lbl_art_body: "Article Body / Summary (required if publishing without a PDF)",
+    ph_art_body: "Write full article content here or add a short summary...",
+    lbl_art_pdf: "Or Choose One or Multiple PDF Files",
+    btn_publish_article: "Publish Article(s)",
+    art_cat_all: "All",
+    art_cat_accounting: "Accounting",
+    art_cat_auditing: "Auditing",
+    art_cat_financial: "Financial Materials",
+    art_cat_general: "General",
+    ph_art_search: "Search by article title...",
+    btn_download_article: "Download Article",
     receipt_ref_label: "Reply Tracking Code:",
     my_reply_alert_title: "New Reply from Khaled Abd Elwahed to your message!",
     replies_board_title: "Official Replies Board & Message Tracking",
@@ -297,6 +339,7 @@ const SECTION_HEADINGS_I18N = {
   "#skills-heading": { ar: "المهارات المحاسبية والمالية والرقمية", en: "Accounting, Financial & Digital Skills" },
   "#training-heading": { ar: "التدريب والتطوير المحاسبي", en: "Accounting Training & Development" },
   "#projects-heading": { ar: "المشاريع والنماذج التطبيقية", en: "Projects & Professional Work" },
+  "#articles-heading": { ar: "قسم المقالات المحاسبية والمالية", en: "Accounting & Financial Articles" },
   "#resources-heading": { ar: "المكتبة العلمية، الصور والفيديوهات", en: "Scientific Library, Photos & Videos" },
   "#experience-heading": { ar: "الخبرات المهنية", en: "Professional Experience" },
   "#services-heading": { ar: "الخدمات المهنية والتدريبية", en: "Professional Services" },
@@ -1003,6 +1046,7 @@ let ownerAuthenticated = false;
 let cloudItems = [...FALLBACK_BUILTIN_ITEMS];
 let customFolders = [];
 let cloudInquiries = [];
+let cloudArticles = [];
 const sessionPreviewUrls = new Map();
 
 let activeDocFilter = "all";
@@ -1232,8 +1276,9 @@ async function saveLibraryJsonToGitHub(commitMessage) {
   }
   const payload = {
     customFolders,
-    items: cloudItems,
     inquiries: cloudInquiries,
+    articles: cloudArticles,
+    items: cloudItems,
   };
   const base64 = utf8ToBase64(JSON.stringify(payload, null, 2));
   await putFileToGitHub(LIBRARY_DATA_PATH, base64, commitMessage || "Update library catalog");
@@ -1256,6 +1301,7 @@ async function refreshCloudData() {
           customFolders = data.customFolders.map((f) => ({ ...f, isBuiltIn: false }));
         }
         cloudInquiries = Array.isArray(data.inquiries) ? data.inquiries : [];
+        cloudArticles = Array.isArray(data.articles) ? data.articles : [];
         renderAllViews();
         return;
       }
@@ -1269,6 +1315,7 @@ async function refreshCloudData() {
           customFolders = data.customFolders.map((f) => ({ ...f, isBuiltIn: false }));
         }
         cloudInquiries = Array.isArray(data.inquiries) ? data.inquiries : [];
+        cloudArticles = Array.isArray(data.articles) ? data.articles : [];
       }
     }
   } catch (err) {
@@ -1447,8 +1494,11 @@ function findDocumentById(docId) {
   return cloudItems.find((entry) => entry.id === docId) || null;
 }
 
-async function openDocumentViewer(itemId, trigger) {
-  const doc = findDocumentById(itemId);
+function isMobilePdfEnvironment() {
+  return window.innerWidth < 768 || /Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent || "");
+}
+
+async function openPdfResource(doc, trigger) {
   if (!doc || !pdfModal || !pdfModalTitle || !pdfViewerFrame) return;
 
   const fileType = doc.fileType || "pdf";
@@ -1459,6 +1509,11 @@ async function openDocumentViewer(itemId, trigger) {
   const previewUrl = drive ? drive.previewUrl : rawUrl;
   const downloadUrl = drive ? drive.downloadUrl : rawUrl;
   const openUrl = drive ? drive.openUrl : rawUrl;
+
+  if (fileType === "pdf" && !drive && openUrl && isMobilePdfEnvironment()) {
+    const newWin = window.open(openUrl, "_blank", "noopener,noreferrer");
+    if (newWin) return;
+  }
 
   if (pdfModalBadge) pdfModalBadge.textContent = `${fmt.badge} Viewer`;
   pdfModalTitle.textContent = doc.title;
@@ -1512,6 +1567,11 @@ async function openDocumentViewer(itemId, trigger) {
   if (exists && rawUrl) {
     if (pdfMissingNotice) pdfMissingNotice.hidden = true;
     pdfViewerFrame.hidden = false;
+    pdfViewerFrame.onerror = () => {
+      if (openUrl) window.open(openUrl, "_blank", "noopener,noreferrer");
+      pdfViewerFrame.hidden = true;
+      if (pdfMissingNotice) pdfMissingNotice.hidden = false;
+    };
     pdfViewerFrame.setAttribute("src", previewUrl);
   } else {
     pdfViewerFrame.hidden = true;
@@ -1524,6 +1584,12 @@ async function openDocumentViewer(itemId, trigger) {
     }
     if (pdfMissingNotice) pdfMissingNotice.hidden = false;
   }
+}
+
+async function openDocumentViewer(itemId, trigger) {
+  const doc = findDocumentById(itemId);
+  if (!doc) return;
+  return openPdfResource(doc, trigger);
 }
 
 if (pdfModalClose) pdfModalClose.addEventListener("click", () => closeModal(pdfModal));
@@ -2592,6 +2658,9 @@ function renderAllViews() {
   }
   if (typeof renderOwnerInquiriesList === "function") {
     renderOwnerInquiriesList();
+  }
+  if (typeof renderArticles === "function") {
+    renderArticles();
   }
   if (membersModal && !membersModal.hidden) {
     buildMembersDirectory();
@@ -4336,6 +4405,472 @@ if (floatQuickToggle && floatQuickMenu) {
   floatQuickMenu.addEventListener("click", () => {
     floatQuickMenu.hidden = true;
     floatQuickToggle.setAttribute("aria-expanded", "false");
+  });
+}
+
+/* --------------------------------------------------------------------------
+   20. Articles Section (Accounting, Auditing, Financial, General + Mobile PDF Fallback)
+   -------------------------------------------------------------------------- */
+const articlesGrid = document.getElementById("articles-grid");
+const articlesSearchInput = document.getElementById("articles-search");
+const articlesFilterButtons = document.querySelectorAll(".filter-tab[data-article-cat]");
+const ownerArticleForm = document.getElementById("owner-article-form");
+const articleCategorySelect = document.getElementById("article-category-select");
+const articleTitleInput = document.getElementById("article-title-input");
+const articleBodyInput = document.getElementById("article-body-input");
+const articlePdfFiles = document.getElementById("article-pdf-files");
+const articleSubmitBtn = document.getElementById("article-submit-btn");
+const articleUploadFeedback = document.getElementById("article-upload-feedback");
+
+const headerArticlesNewPill = document.getElementById("header-articles-new-pill");
+const mobileArticlesNewPill = document.getElementById("mobile-articles-new-pill");
+const articlesVisitorAlertBtn = document.getElementById("articles-visitor-alert-btn");
+const articlesAlertBtnLabel = document.getElementById("articles-alert-btn-label");
+const articlesSectionAlert = document.getElementById("articles-section-alert");
+const articlesSectionAlertText = document.getElementById("articles-section-alert-text");
+
+const articleReaderModal = document.getElementById("article-reader-modal");
+const articleReaderCategory = document.getElementById("article-reader-category");
+const articleReaderTitle = document.getElementById("article-reader-title");
+const articleReaderDate = document.getElementById("article-reader-date");
+const articleReaderBody = document.getElementById("article-reader-body");
+const articleReaderDownload = document.getElementById("article-reader-download");
+
+const ARTICLE_CATEGORY_LABELS = {
+  accounting: { ar: "المحاسبة", en: "Accounting" },
+  auditing: { ar: "المراجعة", en: "Auditing" },
+  financial: { ar: "المواد المالية", en: "Financial Materials" },
+  general: { ar: "عامة", en: "General" },
+};
+const ARTICLES_SEEN_KEY = "ata-seen-articles-at";
+let activeArticleCategory = "all";
+let activeReaderArticle = null;
+
+function getArticleCategoryLabel(catKey) {
+  const entry = ARTICLE_CATEGORY_LABELS[catKey] || ARTICLE_CATEGORY_LABELS.general;
+  return currentLang === "en" ? entry.en : entry.ar;
+}
+
+function deriveTitleFromPdfFilename(name) {
+  return String(name || "مقال جديد")
+    .replace(/\.pdf$/i, "")
+    .replace(/[_]+/g, " ")
+    .trim();
+}
+
+function formatArticleDate(iso) {
+  if (!iso) return "";
+  try {
+    return new Date(iso).toLocaleDateString(currentLang === "en" ? "en-US" : "ar-EG", {
+      year: "numeric",
+      month: "short",
+      day: "numeric",
+    });
+  } catch (_) {
+    return "";
+  }
+}
+
+function getLatestArticleIso() {
+  if (!cloudArticles.length) return "";
+  return cloudArticles.reduce((latest, art) => {
+    const dt = art.createdAt || "";
+    return dt > latest ? dt : latest;
+  }, "");
+}
+
+function markArticlesSeen() {
+  const latest = getLatestArticleIso();
+  if (!latest) return;
+  try {
+    window.localStorage.setItem(ARTICLES_SEEN_KEY, latest);
+  } catch (_) {
+    // Ignore storage limit
+  }
+}
+
+function updateArticlesAlertUI() {
+  const count = cloudArticles.length;
+  const hasArticles = count > 0;
+  let hasUnread = false;
+  if (hasArticles) {
+    try {
+      const seenAt = window.localStorage.getItem(ARTICLES_SEEN_KEY) || "";
+      hasUnread = getLatestArticleIso() > seenAt;
+    } catch (_) {
+      hasUnread = true;
+    }
+  }
+
+  if (headerArticlesNewPill) headerArticlesNewPill.hidden = !hasArticles;
+  if (mobileArticlesNewPill) mobileArticlesNewPill.hidden = !hasArticles;
+
+  if (articlesVisitorAlertBtn) {
+    articlesVisitorAlertBtn.hidden = !hasArticles;
+    if (hasArticles && articlesAlertBtnLabel) {
+      articlesAlertBtnLabel.textContent = hasUnread
+        ? t(
+            `تنبيه للزوار: توجد مقالات جديدة (${count}) — اضغط للقراءة`,
+            `New Articles Available (${count}) — Click to Read`
+          )
+        : t(
+            `قسم المقالات: ${count} مقال متاح للقراءة والتحميل`,
+            `Articles Library: ${count} article(s) ready to read`
+          );
+    }
+  }
+
+  if (articlesSectionAlert) {
+    articlesSectionAlert.hidden = !hasArticles;
+    if (hasArticles && articlesSectionAlertText) {
+      articlesSectionAlertText.textContent = t(
+        `تنبيه للزوار: توجد (${count}) مقالات جديدة منشورة في المحاسبة والمراجعة والمواد المالية — اضغط "قراءة" أو "تحميل".`,
+        `Visitor Notice: ${count} article(s) published — click Read or Download.`
+      );
+    }
+  }
+}
+
+function escapeHtmlSafe(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function downloadWrittenArticle(article) {
+  if (!article) return;
+  const catLabel = getArticleCategoryLabel(article.category);
+  const dateLabel = formatArticleDate(article.createdAt);
+  const htmlDoc = `<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<title>${escapeHtmlSafe(article.title)}</title>
+<style>
+  body { font-family: Tahoma, Arial, sans-serif; line-height: 1.9; max-width: 780px; margin: 36px auto; padding: 0 20px; color: #0f172a; }
+  h1 { color: #0b1930; margin-bottom: 8px; }
+  .meta { color: #64748b; font-size: 14px; margin-bottom: 24px; border-bottom: 2px solid #c9a84c; padding-bottom: 10px; }
+  .body { white-space: pre-wrap; font-size: 17px; }
+</style>
+</head>
+<body>
+  <h1>${escapeHtmlSafe(article.title)}</h1>
+  <div class="meta">${escapeHtmlSafe(catLabel)} • ${escapeHtmlSafe(dateLabel)} • منصة خالد عبد الواحد للتدريب المحاسبي</div>
+  <div class="body">${escapeHtmlSafe(article.body || article.excerpt || "")}</div>
+</body>
+</html>`;
+  const blob = new Blob([htmlDoc], { type: "text/html;charset=utf-8" });
+  const blobUrl = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = blobUrl;
+  a.download = `${sanitizeFilename(article.title || "article")}.html`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(blobUrl), 2500);
+}
+
+function openArticleReader(article, trigger) {
+  if (!article) return;
+  markArticlesSeen();
+  updateArticlesAlertUI();
+
+  if (article.downloadUrl) {
+    openPdfResource(
+      {
+        title: article.title,
+        fileName: article.fileName || `${sanitizeFilename(article.title)}.pdf`,
+        downloadUrl: article.downloadUrl,
+        fileType: "pdf",
+      },
+      trigger
+    );
+    return;
+  }
+
+  if (!articleReaderModal) return;
+  activeReaderArticle = article;
+  if (articleReaderCategory) articleReaderCategory.textContent = getArticleCategoryLabel(article.category);
+  if (articleReaderTitle) articleReaderTitle.textContent = article.title;
+  if (articleReaderDate) {
+    const dt = formatArticleDate(article.createdAt);
+    articleReaderDate.textContent = dt ? `${t("تاريخ الإضافة: ", "Added: ")}${dt}` : "";
+  }
+  if (articleReaderBody) articleReaderBody.textContent = article.body || "";
+  openModal(articleReaderModal, trigger);
+}
+
+if (articleReaderDownload) {
+  articleReaderDownload.addEventListener("click", () => {
+    if (activeReaderArticle) downloadWrittenArticle(activeReaderArticle);
+  });
+}
+
+function renderArticles() {
+  updateArticlesAlertUI();
+  if (!articlesGrid) return;
+
+  const query = articlesSearchInput ? articlesSearchInput.value.trim().toLowerCase() : "";
+  const categoryItems = cloudArticles.filter(
+    (art) => activeArticleCategory === "all" || art.category === activeArticleCategory
+  );
+  const filtered = categoryItems.filter(
+    (art) => !query || (art.title || "").toLowerCase().includes(query)
+  );
+
+  articlesGrid.innerHTML = "";
+
+  if (!categoryItems.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty-grid-state";
+    empty.textContent = t("لا توجد مقالات بعد", "No articles yet.");
+    articlesGrid.appendChild(empty);
+    return;
+  }
+
+  if (!filtered.length) {
+    const emptySearch = document.createElement("div");
+    emptySearch.className = "empty-grid-state";
+    emptySearch.textContent = t("لا توجد مقالات مطابقة للبحث في هذا القسم.", "No matching articles found.");
+    articlesGrid.appendChild(emptySearch);
+    return;
+  }
+
+  filtered.forEach((art, idx) => {
+    const card = document.createElement("article");
+    card.className = `article-card reveal is-visible${idx < 2 ? " is-recent-article" : ""}`;
+
+    const top = document.createElement("div");
+    top.className = "article-card-top";
+
+    const catBadge = document.createElement("span");
+    catBadge.className = "article-cat-badge";
+    catBadge.textContent = getArticleCategoryLabel(art.category);
+
+    const dateSpan = document.createElement("span");
+    dateSpan.className = "article-date-meta";
+    const dateTxt = formatArticleDate(art.createdAt);
+    dateSpan.textContent = dateTxt ? `${t("تاريخ الإضافة:", "Added:")} ${dateTxt}` : "";
+
+    top.append(catBadge, dateSpan);
+
+    const titleEl = document.createElement("h3");
+    titleEl.className = "article-card-title";
+    titleEl.textContent = art.title;
+
+    const excerptEl = document.createElement("p");
+    excerptEl.className = "article-card-excerpt";
+    if (art.body) {
+      const cleanBody = art.body.trim();
+      excerptEl.textContent = cleanBody.length > 150 ? `${cleanBody.slice(0, 150)}...` : cleanBody;
+    } else if (art.fileName) {
+      excerptEl.textContent = `${t("مقال PDF:", "PDF Article:")} ${art.fileName}`;
+    } else {
+      excerptEl.textContent = t("مقال متاح للقراءة والتحميل.", "Article ready to read and download.");
+    }
+
+    const actions = document.createElement("div");
+    actions.className = "article-card-actions";
+
+    const readBtn = document.createElement("button");
+    readBtn.type = "button";
+    readBtn.className = "btn btn-primary btn-sm article-read-btn";
+    readBtn.dataset.articleId = art.id;
+    readBtn.textContent = t("قراءة", "Read");
+
+    actions.appendChild(readBtn);
+
+    if (art.downloadUrl) {
+      const dlLink = document.createElement("a");
+      dlLink.href = resolveViewerUrl(art.downloadUrl);
+      dlLink.setAttribute("target", "_blank");
+      dlLink.setAttribute("rel", "noopener noreferrer");
+      dlLink.setAttribute("download", art.fileName || `${sanitizeFilename(art.title)}.pdf`);
+      dlLink.className = "btn btn-secondary btn-sm";
+      dlLink.textContent = t("تحميل", "Download");
+      actions.appendChild(dlLink);
+    } else {
+      const dlBtn = document.createElement("button");
+      dlBtn.type = "button";
+      dlBtn.className = "btn btn-secondary btn-sm article-download-btn";
+      dlBtn.dataset.articleId = art.id;
+      dlBtn.textContent = t("تحميل", "Download");
+      actions.appendChild(dlBtn);
+    }
+
+    if (ownerAuthenticated) {
+      const delBtn = document.createElement("button");
+      delBtn.type = "button";
+      delBtn.className = "btn btn-danger btn-sm article-delete-btn";
+      delBtn.dataset.articleId = art.id;
+      delBtn.textContent = t("حذف", "Delete");
+      actions.appendChild(delBtn);
+    }
+
+    card.append(top, titleEl, excerptEl, actions);
+    articlesGrid.appendChild(card);
+  });
+}
+
+articlesFilterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    activeArticleCategory = btn.dataset.articleCat || "all";
+    articlesFilterButtons.forEach((other) => {
+      const active = other === btn;
+      other.classList.toggle("is-active", active);
+      other.setAttribute("aria-selected", String(active));
+    });
+    renderArticles();
+  });
+});
+
+if (articlesSearchInput) {
+  articlesSearchInput.addEventListener("input", renderArticles);
+}
+
+if (articlesVisitorAlertBtn) {
+  articlesVisitorAlertBtn.addEventListener("click", () => {
+    markArticlesSeen();
+    updateArticlesAlertUI();
+  });
+}
+
+document.querySelectorAll(".nav-articles-link").forEach((link) => {
+  link.addEventListener("click", () => {
+    markArticlesSeen();
+    updateArticlesAlertUI();
+  });
+});
+
+if (articlesGrid) {
+  articlesGrid.addEventListener("click", async (event) => {
+    const readBtn = event.target.closest(".article-read-btn");
+    if (readBtn) {
+      const art = cloudArticles.find((a) => a.id === readBtn.dataset.articleId);
+      if (art) openArticleReader(art, readBtn);
+      return;
+    }
+
+    const dlBtn = event.target.closest(".article-download-btn");
+    if (dlBtn) {
+      const art = cloudArticles.find((a) => a.id === dlBtn.dataset.articleId);
+      if (art) downloadWrittenArticle(art);
+      return;
+    }
+
+    const delBtn = event.target.closest(".article-delete-btn");
+    if (delBtn) {
+      if (!ownerAuthenticated || !githubToken) return;
+      const art = cloudArticles.find((a) => a.id === delBtn.dataset.articleId);
+      if (!art) return;
+      if (!window.confirm(t(`هل تريد حذف المقال "${art.title}" نهائياً؟`, `Delete article "${art.title}" permanently?`))) {
+        return;
+      }
+      delBtn.disabled = true;
+      try {
+        if (art.storagePath) {
+          await removeFromCloudStorage(art.storagePath);
+        }
+        cloudArticles = cloudArticles.filter((a) => a.id !== art.id);
+        await saveLibraryJsonToGitHub(`Delete article: ${art.title}`);
+        renderArticles();
+      } catch (err) {
+        window.alert(err && err.message ? err.message : String(err));
+      } finally {
+        delBtn.disabled = false;
+      }
+    }
+  });
+}
+
+if (ownerArticleForm && articleUploadFeedback) {
+  ownerArticleForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (!ownerAuthenticated || !githubToken) return;
+    articleUploadFeedback.className = "form-feedback";
+
+    const category = articleCategorySelect ? articleCategorySelect.value : "accounting";
+    const titleText = articleTitleInput ? articleTitleInput.value.trim() : "";
+    const bodyText = articleBodyInput ? articleBodyInput.value.trim() : "";
+    const files = articlePdfFiles && articlePdfFiles.files ? Array.from(articlePdfFiles.files) : [];
+
+    if (!files.length && (!titleText || !bodyText)) {
+      articleUploadFeedback.classList.add("is-error");
+      articleUploadFeedback.textContent = t(
+        "أدخل عنوان المقال ونصه لكتابته مباشرة، أو اختر ملف PDF واحد أو عدة ملفات لرفعها.",
+        "Enter article title and body, or choose PDF file(s) to upload."
+      );
+      return;
+    }
+
+    for (const file of files) {
+      if (!isPdfFile(file, file.name)) {
+        articleUploadFeedback.classList.add("is-error");
+        articleUploadFeedback.textContent = t(
+          `الملف "${file.name}" ليس بصيغة PDF. يرجى اختيار ملفات PDF فقط.`,
+          `File "${file.name}" is not a PDF.`
+        );
+        return;
+      }
+    }
+
+    if (articleSubmitBtn) articleSubmitBtn.disabled = true;
+    try {
+      const nowIso = new Date().toISOString();
+      let publishedCount = 0;
+
+      if (files.length > 0) {
+        for (let i = 0; i < files.length; i += 1) {
+          const file = files[i];
+          const derivedTitle =
+            files.length === 1 && titleText ? titleText : deriveTitleFromPdfFilename(file.name);
+          const safeName = sanitizeFilename(file.name);
+          const subPath = `articles/${category}/${Date.now()}-${i + 1}-${safeName}`;
+          const uploaded = await uploadBlobToCloudStorage(subPath, file);
+          cloudArticles.unshift({
+            id: generateItemId("art"),
+            title: derivedTitle,
+            category,
+            body: bodyText,
+            fileName: file.name,
+            fileSize: file.size || 0,
+            downloadUrl: uploaded.downloadUrl,
+            storagePath: uploaded.storagePath,
+            createdAt: nowIso,
+          });
+          publishedCount += 1;
+        }
+      } else {
+        cloudArticles.unshift({
+          id: generateItemId("art"),
+          title: titleText,
+          category,
+          body: bodyText,
+          fileName: "",
+          fileSize: 0,
+          downloadUrl: "",
+          storagePath: "",
+          createdAt: nowIso,
+        });
+        publishedCount = 1;
+      }
+
+      await saveLibraryJsonToGitHub(`Publish ${publishedCount} article(s) in ${category}`);
+      ownerArticleForm.reset();
+      renderArticles();
+      articleUploadFeedback.classList.add("is-info");
+      articleUploadFeedback.textContent = t(
+        `تم نشر (${publishedCount}) مقال بنجاح على GitHub! سيظهر للزوار تلقائياً خلال 30–60 ثانية.`,
+        `Published ${publishedCount} article(s) to GitHub! Visitors will see them within 30–60 seconds.`
+      );
+    } catch (err) {
+      articleUploadFeedback.classList.add("is-error");
+      articleUploadFeedback.textContent = err && err.message ? err.message : String(err);
+    } finally {
+      if (articleSubmitBtn) articleSubmitBtn.disabled = false;
+    }
   });
 }
 
