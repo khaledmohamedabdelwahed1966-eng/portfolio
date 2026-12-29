@@ -65,6 +65,12 @@
           <li><a href="#skills" class="nav-link" data-i18n="nav_skills">المهارات</a></li>
           <li><a href="#training" class="nav-link" data-i18n="nav_training">التدريب</a></li>
           <li><a href="#projects" class="nav-link" data-i18n="nav_projects">المشاريع</a></li>
+          <li>
+            <a href="#articles" class="nav-link nav-articles-link">
+              <span data-i18n="nav_articles">المقالات</span>
+              <span class="nav-new-pill" id="header-articles-new-pill" hidden data-i18n="badge_new">جديد</span>
+            </a>
+          </li>
           <li class="nav-dropdown" id="accounts-dropdown">
             <button type="button" class="nav-link nav-dropdown-trigger" id="accounts-dropdown-btn" aria-expanded="false"
               aria-haspopup="true">
@@ -208,6 +214,12 @@
           <li><a href="#skills" class="mobile-nav-link" data-i18n="nav_skills">المهارات</a></li>
           <li><a href="#training" class="mobile-nav-link" data-i18n="nav_training">التدريب</a></li>
           <li><a href="#projects" class="mobile-nav-link" data-i18n="nav_projects">المشاريع</a></li>
+          <li>
+            <a href="#articles" class="mobile-nav-link nav-articles-link">
+              <span data-i18n="nav_articles">المقالات</span>
+              <span class="nav-new-pill" id="mobile-articles-new-pill" hidden data-i18n="badge_new">جديد</span>
+            </a>
+          </li>
           <li class="mobile-dropdown">
             <button type="button" class="mobile-nav-link mobile-dropdown-toggle" id="mobile-accounts-toggle"
               aria-expanded="false">
@@ -458,6 +470,10 @@
               </svg>
               <span data-i18n="btn_explore_sections">استكشف الاقسام</span>
             </button>
+            <a href="#articles" class="btn btn-articles-alert" id="articles-visitor-alert-btn" hidden lang="ar" dir="rtl">
+              <span class="alert-pulse-dot" aria-hidden="true"></span>
+              <span id="articles-alert-btn-label">تنبيه للزوار: توجد مقالات جديدة للقراءة</span>
+            </a>
             <a href="#projects" class="btn btn-primary">
               Explore My Portfolio
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -1177,6 +1193,105 @@
       </div>
     </section>
 
+    <!-- ==================== ARTICLES SECTION (ACCOUNTING, AUDITING, FINANCIAL, GENERAL) ==================== -->
+    <section class="section" id="articles" aria-labelledby="articles-heading" lang="ar" dir="rtl">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="articles_eyebrow">مقالات ودراسات متخصصة</span>
+          <h2 class="section-title" id="articles-heading">قسم المقالات المحاسبية والمالية</h2>
+          <p class="section-subtitle" data-i18n="articles_subtitle">
+            مقالات تطبيقية وبحثية متجددة في المحاسبة والمراجعة والمواد المالية والموضوعات العامة متاحة للقراءة والتحميل المباشر لجميع الزوار.
+          </p>
+          <div class="articles-alert-strip" id="articles-section-alert" hidden>
+            <span class="alert-pulse-dot" aria-hidden="true"></span>
+            <span id="articles-section-alert-text">توجد مقالات جديدة منشورة — تصفح أحدث المقالات واقرأها أو حمّلها الآن!</span>
+          </div>
+        </div>
+
+        <!-- Owner-Only Article Writer & Multi-PDF Uploader -->
+        <div class="owner-control-bar owner-articles-panel owner-only" id="owner-articles-panel" hidden>
+          <div class="owner-status-info">
+            <span class="owner-active-pill" data-i18n="owner_art_pill">لوحة المالك: كتابة أو رفع مقالات (نص مباشر أو ملفات PDF متعددة)</span>
+            <p class="owner-status-note" data-i18n="owner_art_note">
+              يمكنك كتابة مقال مباشرة داخل الموقع أو رفع ملف PDF واحد أو عدة ملفات معاً (ويُؤخذ العنوان تلقائياً من اسم الملف)، لتظهر للزوار على الكمبيوتر والهاتف.
+            </p>
+          </div>
+          <form class="contact-form owner-article-form" id="owner-article-form">
+            <div class="contact-form-row">
+              <div class="form-group">
+                <label for="article-category-select" data-i18n="lbl_art_category">قسم المقال *</label>
+                <select id="article-category-select" required>
+                  <option value="accounting" data-i18n="art_cat_accounting">المحاسبة</option>
+                  <option value="auditing" data-i18n="art_cat_auditing">المراجعة</option>
+                  <option value="financial" data-i18n="art_cat_financial">المواد المالية</option>
+                  <option value="general" data-i18n="art_cat_general">عامة</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="article-title-input" data-i18n="lbl_art_title">عنوان المقال (يُؤخذ من اسم الملف تلقائياً عند رفع PDF)</label>
+                <input type="text" id="article-title-input"
+                  placeholder="اكتب عنوان المقال أو اتركه فارغاً لاستخدام اسم ملف PDF"
+                  data-i18n-placeholder="ph_art_title" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="article-body-input" data-i18n="lbl_art_body">نص المقال أو ملخصه (مطلوب عند كتابة مقال بدون ملف PDF)</label>
+              <textarea id="article-body-input" rows="4"
+                placeholder="اكتب محتوى المقال الكامل هنا أو أضف نبذة مختصرة للمقال المرفوع..."
+                data-i18n-placeholder="ph_art_body"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="article-pdf-files" data-i18n="lbl_art_pdf">أو اختر ملف PDF واحد أو عدة ملفات PDF من جهازك</label>
+              <input type="file" id="article-pdf-files" accept="application/pdf,.pdf" multiple />
+            </div>
+
+            <div class="contact-submit-row">
+              <button type="submit" class="btn btn-primary" id="article-submit-btn" data-i18n="btn_publish_article">
+                نشر المقال / رفع المقالات
+              </button>
+            </div>
+            <p class="form-feedback" id="article-upload-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- Category Filter & Title Search Toolbar -->
+        <div class="articles-toolbar reveal">
+          <div class="media-filter-bar articles-filter-bar" id="articles-filter-bar" role="tablist"
+            aria-label="تصفية المقالات حسب القسم">
+            <button type="button" class="filter-tab is-active" data-article-cat="all" role="tab" aria-selected="true"
+              data-i18n="art_cat_all">
+              الكل
+            </button>
+            <button type="button" class="filter-tab" data-article-cat="accounting" role="tab" aria-selected="false"
+              data-i18n="art_cat_accounting">
+              المحاسبة
+            </button>
+            <button type="button" class="filter-tab" data-article-cat="auditing" role="tab" aria-selected="false"
+              data-i18n="art_cat_auditing">
+              المراجعة
+            </button>
+            <button type="button" class="filter-tab" data-article-cat="financial" role="tab" aria-selected="false"
+              data-i18n="art_cat_financial">
+              المواد المالية
+            </button>
+            <button type="button" class="filter-tab" data-article-cat="general" role="tab" aria-selected="false"
+              data-i18n="art_cat_general">
+              عامة
+            </button>
+          </div>
+
+          <div class="articles-search-wrap">
+            <input type="search" id="articles-search" class="folder-search-input"
+              placeholder="ابحث بعنوان المقال..." data-i18n-placeholder="ph_art_search" />
+          </div>
+        </div>
+
+        <div class="articles-grid" id="articles-grid"></div>
+      </div>
+    </section>
+
     <!-- ==================== MEMBERS KNOWLEDGE & MEDIA HUB (PDF, WORD, EXCEL, PHOTOS, VIDEOS) ==================== -->
     <section class="section section-alt" id="resources" aria-labelledby="resources-heading">
       <div class="container">
@@ -1264,6 +1379,9 @@
             </button>
             <a href="#owner-inquiries-panel" class="btn btn-primary btn-sm" data-i18n="btn_owner_reply_shortcut">
               الرد على رسائل الزوار
+            </a>
+            <a href="#articles" class="btn btn-secondary btn-sm" data-i18n="btn_owner_articles_shortcut">
+              + إضافة / إدارة المقالات
             </a>
             <button type="button" class="btn btn-danger btn-sm owner-logout-trigger" id="owner-logout-btn">
               تسجيل خروج المالك
@@ -2381,6 +2499,35 @@
           المجلد</button>
         <p class="form-feedback" id="folder-edit-feedback" role="status" aria-live="polite"></p>
       </form>
+    </div>
+  </div>
+
+  <!-- Written Article Reader Modal -->
+  <div class="modal-backdrop" id="article-reader-modal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="article-reader-title">
+    <div class="modal-dialog article-reader-dialog" lang="ar" dir="rtl">
+      <div class="modal-header">
+        <span class="modal-badge" id="article-reader-category">المحاسبة</span>
+        <button type="button" class="modal-close" data-modal-close="article-reader-modal" aria-label="إغلاق المقال">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="article-reader-title">عنوان المقال</h3>
+      <div class="article-reader-meta">
+        <span id="article-reader-date"></span>
+      </div>
+      <div class="article-reader-body" id="article-reader-body"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="article-reader-download" data-i18n="btn_download_article">
+          تحميل المقال
+        </button>
+        <button type="button" class="btn btn-secondary" data-modal-close="article-reader-modal" data-i18n="btn_close_menu">
+          إغلاق
+        </button>
+      </div>
     </div>
   </div>
 
