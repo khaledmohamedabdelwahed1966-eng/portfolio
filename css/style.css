@@ -4184,3 +4184,207 @@ body.is-section-page-active main > section:not(#account-section-view) {
     display: none;
   }
 }
+
+/* ==========================================================================
+   Articles Section, Alert Badge & Mobile-Friendly Reader Modal
+   ========================================================================== */
+.nav-articles-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-new-pill {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background-color: #22c55e;
+  color: #05200e;
+  font-size: 0.7rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.btn-articles-alert {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1.5px solid #22c55e;
+  background-color: rgba(34, 197, 94, 0.16);
+  color: #4ade80;
+  font-weight: 800;
+  font-family: var(--font-arabic);
+}
+
+[data-theme="light"] .btn-articles-alert {
+  color: #15803d;
+  background-color: rgba(21, 128, 61, 0.12);
+}
+
+.btn-articles-alert:hover {
+  background-color: #22c55e;
+  color: #05200e;
+}
+
+.alert-pulse-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #22c55e;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.28);
+  flex-shrink: 0;
+}
+
+.articles-alert-strip {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 14px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background-color: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.45);
+  color: #4ade80;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+[data-theme="light"] .articles-alert-strip {
+  color: #15803d;
+  background-color: rgba(21, 128, 61, 0.1);
+}
+
+.owner-articles-panel {
+  margin-bottom: 24px;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.owner-article-form {
+  margin-top: 10px;
+}
+
+.articles-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.articles-filter-bar {
+  margin-bottom: 0;
+}
+
+.articles-search-wrap {
+  flex: 1 1 240px;
+  max-width: 340px;
+}
+
+.articles-grid {
+  display: grid;
+  gap: 18px;
+}
+
+@media (min-width: 720px) {
+  .articles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.article-card {
+  padding: 22px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.article-card:hover {
+  border-color: var(--border-gold);
+  transform: translateY(-2px);
+}
+
+.article-card.is-recent-article {
+  border-color: rgba(34, 197, 94, 0.55);
+}
+
+.article-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.article-cat-badge {
+  padding: 4px 11px;
+  border-radius: 999px;
+  background-color: var(--accent-gold-subtle);
+  border: 1px solid var(--border-gold);
+  color: var(--accent-gold);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.article-date-meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.article-card-title {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.45;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+.article-card-excerpt {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.article-card-actions {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.article-reader-dialog {
+  max-width: 780px;
+  width: min(94vw, 780px);
+}
+
+.article-reader-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 14px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.article-reader-body {
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  font-family: var(--font-arabic);
+  font-size: 1.03rem;
+  line-height: 1.95;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 58vh;
+  overflow-y: auto;
+}
